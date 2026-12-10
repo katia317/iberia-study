@@ -10,8 +10,9 @@ import {
 } from "./dictionary.js?v=4";
 import { createDeleController } from "./dele.js";
 import { createFlashcards } from "./flashcards.js?v=6";
-import { languages, resolveRoute, switchLanguagePath } from "./routes.js?v=6";
+import { languages, resolveRoute, switchLanguagePath } from "./routes.js?v=7";
 import { portugueseLevels, celpeBrasSource } from "./vocab-pt.js";
+import { mountBrazilDictionary, renderPortugueseSources } from "./brasil-dictionary.js?v=1";
 
 const app = document.getElementById("app");
 const nav = document.querySelector(".nav");
@@ -24,6 +25,7 @@ const cache = {
   ptDecks: {},
   mdxEs: null,
   mdxPt: null,
+  brasil: null,
   deleB2: null,
   deleC1: null,
   vocabB2: null,
@@ -103,7 +105,7 @@ function renderNavigation(route) {
     </nav>` : "";
   document.querySelector(".site-footer p").textContent = lang === "es"
     ? "Iberia · 西班牙语 · 西汉 / 汉西词典 · 分级背词 · DELE 练习"
-    : lang === "pt" ? "Iberia · 葡萄牙语 · 葡汉词典 · Celpe-Bras 分级背词"
+    : lang === "pt" ? "Iberia · 葡萄牙语 · 葡汉词典 · 巴西口语 · Celpe-Bras 分级背词"
       : "Iberia · 一起探索西班牙语与葡萄牙语";
 }
 
@@ -142,7 +144,7 @@ function renderHome() {
         <span class="eyebrow" lang="pt">Olá · Português</span>
         <h2>葡萄牙语</h2>
         <p>从葡汉查词与日常表达，慢慢积累。</p>
-        <div class="language-features"><span>葡汉词典</span><span>动词变位</span><span>Celpe-Bras 背词</span></div>
+        <div class="language-features"><span>葡汉词典</span><span>巴西口语与新词</span><span>Celpe-Bras 背词</span></div>
         <span class="language-enter">进入葡语学习 <span aria-hidden="true">↗</span></span>
       </a>
     </section>
@@ -161,6 +163,7 @@ function renderDictShell(lang) {
       </label>
       <p>识别${info.name}阴阳性与单复数；输入变位形式（如 ${lang === "es" ? "habló" : "falou"}）可回到不定式并显示变位表。</p>
     </div>
+    ${lang === "pt" ? renderPortugueseSources(false) : ""}
     <div class="toolbar">
       <label class="search-box">
         <span aria-hidden="true">⌕</span>
@@ -405,6 +408,12 @@ async function router() {
   renderNavigation(route);
   const { lang, view, level } = route;
   if (!lang) renderHome();
+  else if (view === "dict" && lang === "pt" && level === "brasil") {
+    dictController = mountBrazilDictionary({ root: app, isCurrent, loadData: () => {
+      cache.brasil ??= loadJson("data/dictionary-pt-brasil.json?v=1").catch((error) => { cache.brasil = null; throw error; });
+      return cache.brasil;
+    } });
+  }
   else if (view === "dict") await mountDictionary(lang, isCurrent);
   else if (view === "vocab" && level) await mountVocab(lang, level, isCurrent);
   else if (view === "vocab") renderVocabPicker(lang);

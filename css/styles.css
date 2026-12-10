@@ -1082,3 +1082,65 @@ a.level-pick { color: var(--ink); text-decoration: none; }
   .celpe-level-card { padding: 1.2rem; }
   .grade-row .btn { padding: 0.8rem 0.5rem; }
 }
+
+/* Brazilian colloquial dictionary */
+.dictionary-sources { display: flex; gap: 0.35rem; flex-wrap: wrap; margin: 0 0 1.25rem; padding: 0.3rem; width: fit-content; max-width: 100%; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,0.58); }
+.dictionary-sources a { display: flex; align-items: center; gap: 0.6rem; padding: 0.65rem 1rem; border-radius: 10px; color: var(--ink-soft); text-decoration: none; font-weight: 480; }
+.dictionary-sources a[aria-current] { background: var(--sea-deep); color: white; }
+.dictionary-sources a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.dictionary-sources a span { font-size: 0.75rem; opacity: 0.75; }
+.brasil-page-head { margin-bottom: 1.25rem; }
+.brasil-page-head .eyebrow { font-size: 0.76rem; color: var(--sea); }
+.brasil-toolbar { display: grid; grid-template-columns: minmax(0, 1fr) 155px 155px; gap: 0.8rem; align-items: end; }
+.brasil-toolbar .search-box { min-width: 0; border-radius: 12px; box-shadow: none; min-height: 50px; }
+.brasil-filter { display: grid; gap: 0.3rem; color: var(--ink-soft); font-size: 0.78rem; }
+.brasil-filter select { min-width: 0; width: 100%; min-height: 50px; padding: 0.6rem; border: 1px solid var(--line); border-radius: 12px; color: var(--ink); background: rgba(255,255,255,0.8); font: inherit; font-size: 0.95rem; }
+.brasil-suggestions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin: 0.8rem 0; font-size: 0.8rem; color: var(--ink-soft); }
+.brasil-suggestions button { font: inherit; color: var(--sea-deep); border: 1px solid var(--line); background: rgba(255,255,255,0.6); border-radius: 7px; padding: 0.25rem 0.65rem; cursor: pointer; }
+.brasil-suggestions button:hover { background: white; border-color: var(--sea); }
+.brasil-editor-note { font-size: 0.78rem; max-width: 86ch; margin: 0.8rem 0; }
+.brasil-editor-note summary { color: var(--ink-soft); cursor: pointer; }
+.brasil-editor-note p { margin: 0.6rem 0; color: var(--ink-soft); }
+.brasil-status-row { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin: 1rem 0 0.7rem; }
+.brasil-status-row .hint { margin: 0; font-size: 0.85rem; }
+.brasil-clear { border: 0; background: transparent; font: inherit; font-size: 0.85rem; color: var(--sea); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.brasil-results { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1rem; align-items: start; }
+.brasil-results > .empty { grid-column: 1 / -1; }
+.brasil-entry { display: block; padding: 1.35rem 1.45rem 1rem; min-width: 0; overflow-wrap: anywhere; background: rgba(255,255,255,0.85); }
+.brasil-entry:hover { transform: none; }
+.brasil-entry-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; font-size: 0.73rem; margin-bottom: 0.6rem; }
+.brasil-category { color: var(--sea); letter-spacing: 0.06em; }
+.brasil-register { color: var(--ink-soft); border: 1px solid var(--line); padding: 0.15rem 0.55rem; border-radius: 999px; }
+.brasil-register.is-vulgar { color: #963e28; background: #fff0e9; border-color: #e9c8b8; }
+.brasil-entry-title { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.7rem; }
+.brasil-entry-title h2 { margin: 0; font: 500 2rem/1.2 var(--font-display); letter-spacing: -0.02em; color: var(--sea-deep); }
+.brasil-entry-title > span { color: var(--ink-soft); font-size: 0.78rem; }
+.brasil-summary { margin: 0.6rem 0 0; font-size: 1.05rem; font-weight: 480; }
+.brasil-region { margin: 0.35rem 0 1rem; font-size: 0.78rem; color: var(--ink-soft); }
+.brasil-senses { list-style: decimal-leading-zero; margin: 0; padding-left: 1.4rem; border-top: 1px solid var(--line); }
+.brasil-senses li { padding: 0.8rem 0 0.2rem 0.2rem; }
+.brasil-senses li::marker { font-size: 0.78rem; color: var(--sea); font-weight: 600; }
+.brasil-senses li > p { font-size: 0.92rem; margin: 0 0 0.65rem; }
+.brasil-example { border-left: 2px solid #d6e7de; padding-left: 0.7rem; margin: 0.65rem 0; }
+.brasil-example p { margin: 0.18rem 0; font-size: 0.9rem; }
+.brasil-example p + p { font-size: 0.82rem; color: var(--ink-soft); }
+.brasil-usage { font-size: 0.82rem; color: var(--ink-soft); margin: 0.7rem 0; padding: 0.75rem; border-radius: 9px; background: #f2f7f3; line-height: 1.7; }
+.brasil-usage strong { display: block; color: var(--sea-deep); margin-bottom: 0.25rem; font-weight: 600; }
+.brasil-sources { font-size: 0.75rem; color: var(--ink-soft); border-top: 1px solid var(--line); padding-top: 0.65rem; }
+.brasil-sources summary { cursor: pointer; }
+.brasil-sources ul { padding-left: 1.1rem; margin: 0.6rem 0 0.2rem; }
+.brasil-sources li + li { margin-top: 0.4rem; }
+.brasil-sources a { color: var(--sea-deep); }
+.brasil-more { margin: 1.3rem 0; text-align: center; }
+@media (max-width: 750px) {
+  .brasil-results { grid-template-columns: 1fr; }
+  .brasil-toolbar { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .brasil-toolbar .search-box { grid-column: 1 / -1; }
+}
+@media (max-width: 440px) {
+  .dictionary-sources { width: 100%; gap: 0.15rem; }
+  .dictionary-sources a { padding: 0.6rem 0.65rem; font-size: 0.82rem; }
+  .dictionary-sources a span { display: none; }
+  .brasil-entry { padding: 1.1rem; }
+  .brasil-entry-title h2 { font-size: 1.8rem; }
+}

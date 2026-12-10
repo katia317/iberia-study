@@ -9,7 +9,7 @@
 [Iberia](https://katia317.github.io/iberia-study/)
 
 - 西语：词典 `#/es/dict`，分级背词 `#/es/vocab`，DELE `#/es/dele`
-- 葡语：词典 `#/pt/dict`，Celpe-Bras 分级背词 `#/pt/vocab`
+- 葡语：词典 `#/pt/dict`，巴西口语与新词 `#/pt/dict/brasil`，Celpe-Bras 分级背词 `#/pt/vocab`
 - 语言入口直接进入对应词典；旧的 `#/es`、`#/pt` 地址也自动转到词典。
 - 首页 `#/` 选择语言；空间内可随时切换语言。
 - 旧的 `#/dict`、`#/vocab/...`、`#/dele/...` 链接自动转到西语空间。
@@ -25,6 +25,7 @@ python3 -m http.server 5173
 
 ## 功能
 
+- **巴西口语与新词**：独立于红葡汉的 60 条教学词典，覆盖五大地区、日常口语、粗口和网络新词。包含 `porra`、`trem`、`égua`、`oxente`、`tankar` 等，支持中文／葡语、无重音拼写、常见变体检索，地区和类别联合筛选，分批显示。每条有简体释义、语气和地区说明、原创双语例句及可展开的词义参考链接。地区是代表性分布，不代表专属；当代词包括流行多年的词及旧词新义。数据在 `data/dictionary-pt-brasil.json`，来源登记在该文件的 `sources` 字段中，中文与教学例句为本站编写，非影视台词。进入新词典不加载红葡汉大文件。
 - **西语**：完整西汉 / 汉西词典、动词变位、B2 / C1 / C2 分级背词，以及 DELE B2 / C1 阅读、语法词汇、写作与口语提示。
 - **葡语**：完整葡汉词典、动词变位，以及 Celpe-Bras 中级（Intermediário）、中高级（Intermediário Superior）、高级（Avançado）、超高级（Avançado Superior）四级背词。每级 60 个词汇与搭配，含巴西葡语例句和简体中文释义，共 240 个词条。词表由本站参照[官方等级](https://www.gov.br/inep/pt-br/relatorio-anual-de-atividades-e-gestao-do-inep-2025/avaliacoes-e-exames-educacionais/avaliacoes-exames-nacionais/celpe-bras)和能力描述编排，非官方指定词表。原有 127 词基础词库仍可从页面下方进入，记录保留。
 - **记忆反馈**：翻开答案后选择“不认识”“认识”“简单”。不认识的词当日再练，认识和简单的词按间隔复习；首次选择认识间隔 1 天，简单间隔 3 天。未到期的卡片不会提前进入复习队列。

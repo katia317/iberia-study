@@ -1,0 +1,2103 @@
+{
+  "title": "巴西口语与新词",
+  "edition": "2026-12",
+  "editorialNote": "词义参照所列辞书与地区资料；简体中文释义、用法提示及教学例句为本站编写，非剧集台词。地区标签不表示排他分布。",
+  "sources": {
+    "ufopa": {
+      "title": "Ufopa · 圣塔伦地区用语研究介绍",
+      "url": "https://comunicacao.ufopa.edu.br/comunicacao/comunica/jornalismo/ufopa-na-midia-2/2023/junho/egua-do-linguajar-expressoes-usadas-por-santarenos-sao-quase-uma-assinatura-bora-espiar/"
+    },
+    "ufpe": {
+      "title": "UFPE · 留学生指南，第 34 页",
+      "url": "https://www.ufpe.br/documents/40788/506683/Guia%20do%20Estudante%20Estrangeiro.pdf/79503db8-b29c-475b-9d87-ce7ce4b32ec9#page=34"
+    },
+    "rs": {
+      "title": "南里奥格兰德州旅游指南 · 地方词汇，第 56 页",
+      "url": "https://www.procergs.rs.gov.br/upload/arquivos/201607/06201805-1402592452guia-torcedor.pdf#page=56"
+    },
+    "cuiaba": {
+      "title": "库亚巴市政府 · Dicionário Cuiabano",
+      "url": "https://www.cuiaba.mt.gov.br/secretarias/cultura/dicionario-cuiabano"
+    },
+    "minas": {
+      "title": "米纳斯吉拉斯州旅游 · Mineirês",
+      "url": "https://www.minasgerais.com.br/pt/blog/artigo/voce-domina-o-mineires"
+    },
+    "abl": {
+      "title": "巴西文学院 · Simples assim（当代用语语境）",
+      "url": "https://www.academia.org.br/artigos/simples-assim"
+    },
+    "michaelis-porra": {
+      "title": "Michaelis 巴西葡语词典 · porra",
+      "url": "https://michaelis.uol.com.br/moderno-portugues/busca/portugues-brasileiro/porra/"
+    },
+    "coletivos": {
+      "title": "Fundação Abrinq · Coletivos Periféricos，词汇表",
+      "url": "https://www.fadc.org.br/sites/default/files/2025-10/projeto-coletivos-perifericos-ciclo3.pdf#page=53"
+    },
+    "inep-tankar": {
+      "title": "Inep · ENEM 2025 试题中的 tankar 用法，第 27 题",
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_Dia_1_P2_LC_CH_Caderno_09_Laranja_NVDA.pdf#page=42"
+    },
+    "priberam-porra": {
+      "title": "Priberam · porra",
+      "url": "https://dicionario.priberam.org/porra"
+    },
+    "aulete-trem": {
+      "title": "Aulete · trem",
+      "url": "https://www.aulete.com.br/trem"
+    },
+    "aulete-caralho": {
+      "title": "Aulete · caralho",
+      "url": "https://www.aulete.com.br/caralho"
+    },
+    "aulete-foda": {
+      "title": "Aulete · foda",
+      "url": "https://www.aulete.com.br/foda"
+    },
+    "aulete-merda": {
+      "title": "Aulete · merda",
+      "url": "https://www.aulete.com.br/merda"
+    },
+    "aulete-pô": {
+      "title": "Aulete · pô",
+      "url": "https://www.aulete.com.br/pô"
+    },
+    "aulete-beleza": {
+      "title": "Aulete · beleza",
+      "url": "https://www.aulete.com.br/beleza"
+    },
+    "dicio-valeu": {
+      "title": "Dicio · valeu",
+      "url": "https://www.dicio.com.br/valeu/"
+    },
+    "priberam-rolê": {
+      "title": "Priberam · rolê",
+      "url": "https://dicionario.priberam.org/rolê"
+    },
+    "dicio-treta": {
+      "title": "Dicio · treta",
+      "url": "https://www.dicio.com.br/treta/"
+    },
+    "aulete-perrengue": {
+      "title": "Aulete · perrengue",
+      "url": "https://www.aulete.com.br/perrengue"
+    },
+    "aulete-pegar": {
+      "title": "Aulete · pegar",
+      "url": "https://www.aulete.com.br/pegar"
+    },
+    "priberam-ranço": {
+      "title": "Priberam · ranço",
+      "url": "https://dicionario.priberam.org/ranço"
+    },
+    "aulete-resenha": {
+      "title": "Aulete · resenha",
+      "url": "https://www.aulete.com.br/resenha"
+    },
+    "priberam-bora": {
+      "title": "Priberam · bora",
+      "url": "https://dicionario.priberam.org/bora"
+    },
+    "aulete-uai": {
+      "title": "Aulete · uai",
+      "url": "https://www.aulete.com.br/uai"
+    },
+    "aulete-sô": {
+      "title": "Aulete · sô",
+      "url": "https://www.aulete.com.br/sô"
+    },
+    "aulete-mano": {
+      "title": "Aulete · mano",
+      "url": "https://www.aulete.com.br/mano"
+    },
+    "aulete-bolado": {
+      "title": "Aulete · bolado",
+      "url": "https://www.aulete.com.br/bolado"
+    },
+    "aulete-aperreado": {
+      "title": "Aulete · aperreado",
+      "url": "https://www.aulete.com.br/aperreado"
+    },
+    "aulete-avexado": {
+      "title": "Aulete · avexado",
+      "url": "https://www.aulete.com.br/avexado"
+    },
+    "priberam-égua": {
+      "title": "Priberam · égua",
+      "url": "https://dicionario.priberam.org/égua"
+    },
+    "neoteca-biscoitar": {
+      "title": "UFMG Neoteca · biscoitar",
+      "url": "https://neoteca.letras.ufmg.br/index.php/neologismo/biscoitar/"
+    },
+    "neoteca-flopar": {
+      "title": "UFMG Neoteca · flopar",
+      "url": "https://neoteca.letras.ufmg.br/index.php/neologismo/flopar/"
+    },
+    "priberam-sextar": {
+      "title": "Priberam · sextar",
+      "url": "https://dicionario.priberam.org/sextar"
+    },
+    "neoteca-shippar": {
+      "title": "UFMG Neoteca · shippar",
+      "url": "https://neoteca.letras.ufmg.br/index.php/neologismo/shippar/"
+    },
+    "dicio-crush": {
+      "title": "Dicio · crush",
+      "url": "https://www.dicio.com.br/crush/"
+    },
+    "dicio-cringe": {
+      "title": "Dicio · cringe",
+      "url": "https://www.dicio.com.br/cringe/"
+    },
+    "priberam-lacrar": {
+      "title": "Priberam · lacrar",
+      "url": "https://dicionario.priberam.org/lacrar"
+    },
+    "priberam-cancelar": {
+      "title": "Priberam · cancelar",
+      "url": "https://dicionario.priberam.org/cancelar"
+    },
+    "priberam-viralizar": {
+      "title": "Priberam · viralizar",
+      "url": "https://dicionario.priberam.org/viralizar"
+    },
+    "bcb-pix": {
+      "title": "巴西中央银行 · Sobre o Pix",
+      "url": "https://bcb.gov.br/estabilidadefinanceira/pix-sobre"
+    },
+    "scielo-relacoes": {
+      "title": "Revista Brasileira de Enfermagem · pegar / ficar / namorar 用法研究",
+      "url": "https://www.scielo.br/j/reben/a/Zk5FhdySJCJcWNMKBmMy8sF/?lang=pt"
+    },
+    "dicio-ficar": {
+      "title": "Dicio · ficar",
+      "url": "https://www.dicio.com.br/ficar/"
+    },
+    "aulete-saco": {
+      "title": "Aulete · saco（含 de saco cheio）",
+      "url": "https://www.aulete.com.br/saco"
+    }
+  },
+  "entries": [
+    {
+      "id": "br-001",
+      "head": "porra",
+      "aliases": [
+        "porra!"
+      ],
+      "summary": "靠；搞什么；用于加强情绪的粗口",
+      "pos": "感叹词／名词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地 · 影视与熟人对话",
+      "category": "palavroes",
+      "register": "粗俗·慎用",
+      "note": "可表达恼火、惊讶，也可加强程度。不要把每次出现都按字面翻译；字面另有“精液”等粗俗义。面对陌生人、上司时很容易显得无礼。",
+      "sources": [
+        "michaelis-porra",
+        "priberam-porra"
+      ],
+      "senses": [
+        {
+          "zh": "独立感叹：靠！真烦！语调决定是惊讶还是不满。",
+          "examples": [
+            {
+              "pt": "Porra, esqueci a chave de novo!",
+              "zh": "靠，我又忘带钥匙了！"
+            }
+          ]
+        },
+        {
+          "zh": "que porra…：到底什么鬼／搞什么。",
+          "examples": [
+            {
+              "pt": "Que porra é essa?",
+              "zh": "这到底什么鬼？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-002",
+      "head": "trem",
+      "aliases": [
+        "trens"
+      ],
+      "summary": "东西；事儿；那个玩意儿",
+      "pos": "阳性名词",
+      "regions": [
+        "sudeste",
+        "centro-oeste",
+        "norte"
+      ],
+      "regionLabel": "米纳斯吉拉斯、戈亚斯、托坎廷斯等地",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "口语里可代指眼前的物品或正在谈的事，具体指什么靠上下文。标准词义仍有“火车”；“pegar o trem”也要看场景。",
+      "sources": [
+        "aulete-trem",
+        "minas"
+      ],
+      "senses": [
+        {
+          "zh": "泛指某个东西、玩意儿或事情。",
+          "examples": [
+            {
+              "pt": "Me passa aquele trem ali, por favor.",
+              "zh": "麻烦把那边那个东西递给我。"
+            },
+            {
+              "pt": "Esse trem de acordar cedo não é pra mim.",
+              "zh": "早起这事儿真不适合我。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-003",
+      "head": "caralho",
+      "aliases": [],
+      "summary": "靠；卧槽；很、非常（粗俗）",
+      "pos": "感叹词／名词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地 · 强烈情绪",
+      "category": "palavroes",
+      "register": "粗俗·慎用",
+      "note": "原有男性生殖器的粗俗义，作感叹时通常不按字面理解。“pra caralho”加强程度；直接冲别人说会显得很有攻击性。",
+      "sources": [
+        "aulete-caralho"
+      ],
+      "senses": [
+        {
+          "zh": "表示震惊、赞叹或愤怒。",
+          "examples": [
+            {
+              "pt": "Caralho, que susto!",
+              "zh": "卧槽，吓我一跳！"
+            }
+          ]
+        },
+        {
+          "zh": "pra caralho：非常、特别。",
+          "examples": [
+            {
+              "pt": "Tá quente pra caralho hoje.",
+              "zh": "今天热得要命。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-004",
+      "head": "foda",
+      "aliases": [],
+      "summary": "牛；难搞；糟心，随上下文变褒贬",
+      "pos": "形容词／名词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地 · 熟人评价",
+      "category": "palavroes",
+      "register": "粗俗·慎用",
+      "note": "“é foda”可能是在夸厉害，也可能抱怨难办。原有性交的粗俗义，强度高于普通的“difícil”或“ótimo”。",
+      "sources": [
+        "aulete-foda"
+      ],
+      "senses": [
+        {
+          "zh": "称赞某人或某事很厉害。",
+          "examples": [
+            {
+              "pt": "Aquela guitarrista é foda!",
+              "zh": "那个女吉他手太牛了！"
+            }
+          ]
+        },
+        {
+          "zh": "形容处境难办、难受。",
+          "examples": [
+            {
+              "pt": "Trabalhar sem dormir é foda.",
+              "zh": "没睡觉还得工作，真够难受的。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-005",
+      "head": "merda",
+      "aliases": [],
+      "summary": "妈的；糟糕；烂东西",
+      "pos": "感叹词／名词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地",
+      "category": "palavroes",
+      "register": "粗俗·慎用",
+      "note": "字面是“屎”；作感叹表示懊恼。“deu merda”是“出事了／搞砸了”。不要用“um merda”称呼人，那是在贬损对方。",
+      "sources": [
+        "aulete-merda"
+      ],
+      "senses": [
+        {
+          "zh": "事情不顺时的粗口感叹。",
+          "examples": [
+            {
+              "pt": "Merda, perdi o último ônibus.",
+              "zh": "妈的，没赶上末班公交。"
+            }
+          ]
+        },
+        {
+          "zh": "dar merda：出岔子，出麻烦。",
+          "examples": [
+            {
+              "pt": "Se ninguém conferir, vai dar merda.",
+              "zh": "要是没人核对，准会出岔子。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-006",
+      "head": "pô",
+      "aliases": [
+        "po"
+      ],
+      "summary": "哎；拜托；哇（较轻的感叹）",
+      "pos": "感叹词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地 · 对话",
+      "category": "palavroes",
+      "register": "非正式·略冲",
+      "note": "是 porra 的缩略表达，通常语气更轻，但仍不适合正式发言。聊天也可能省掉重音写 po；注意和“pó”（粉末）区别。",
+      "sources": [
+        "aulete-pô"
+      ],
+      "senses": [
+        {
+          "zh": "表达抱怨、强调或惊喜，靠语调判断。",
+          "examples": [
+            {
+              "pt": "Pô, você podia ter avisado!",
+              "zh": "哎，你本来可以提前说一声嘛！"
+            },
+            {
+              "pt": "Pô, que notícia boa!",
+              "zh": "哇，这消息真好！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-007",
+      "head": "saco cheio",
+      "aliases": [
+        "de saco cheio",
+        "que saco",
+        "tô de saco cheio"
+      ],
+      "summary": "烦透了；受够了",
+      "pos": "固定表达",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地",
+      "category": "palavroes",
+      "register": "非正式·略冲",
+      "note": "常用“estar de saco cheio de…”；比“estou cansado de…”更不客气。另有“que saco!”（真烦！）。",
+      "sources": [
+        "aulete-saco"
+      ],
+      "senses": [
+        {
+          "zh": "对某事或某人失去耐心。",
+          "examples": [
+            {
+              "pt": "Tô de saco cheio dessa espera.",
+              "zh": "我都等烦了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-008",
+      "head": "beleza",
+      "aliases": [],
+      "summary": "行；好啊；怎么样？",
+      "pos": "感叹词／对话标记",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地",
+      "category": "cotidiano",
+      "register": "日常口语",
+      "note": "“beleza?”可询问近况或确认安排；肯定地说“beleza!”表示同意。这里不必翻译成“美丽”。",
+      "sources": [
+        "aulete-beleza"
+      ],
+      "senses": [
+        {
+          "zh": "打招呼、确认或答应。",
+          "examples": [
+            {
+              "pt": "A gente se encontra às oito, beleza?",
+              "zh": "咱们八点见，行吗？"
+            },
+            {
+              "pt": "Beleza, até amanhã!",
+              "zh": "好啊，明天见！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-009",
+      "head": "valeu",
+      "aliases": [],
+      "summary": "谢了；好嘞",
+      "pos": "感叹词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地 · 熟人对话",
+      "category": "cotidiano",
+      "register": "日常口语",
+      "note": "感谢别人帮助时很自然；正式邮件更常用“obrigado／obrigada”。它也可能只是动词 valer 的过去式，要看句子。",
+      "sources": [
+        "dicio-valeu"
+      ],
+      "senses": [
+        {
+          "zh": "轻松地表达感谢或确认收到。",
+          "examples": [
+            {
+              "pt": "Valeu pela ajuda com as malas!",
+              "zh": "谢了，帮我搬行李！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-010",
+      "head": "de boa",
+      "aliases": [
+        "estar de boa",
+        "tô de boa"
+      ],
+      "summary": "没事；放松；没意见",
+      "pos": "固定表达",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地 · 熟人、年轻人对话",
+      "category": "cotidiano",
+      "register": "日常口语",
+      "note": "“tô de boa”可表示状态轻松；“por mim, de boa”表示我没意见。适合随意聊天。",
+      "sources": [
+        "coletivos"
+      ],
+      "senses": [
+        {
+          "zh": "放松、平静或觉得没问题。",
+          "examples": [
+            {
+              "pt": "Hoje vou ficar em casa, de boa.",
+              "zh": "今天我就待在家里放松一下。"
+            },
+            {
+              "pt": "Pode mudar o horário? — De boa.",
+              "zh": "能改个时间吗？——没问题。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-011",
+      "head": "rolê",
+      "aliases": [
+        "rolé",
+        "role",
+        "dar um rolê"
+      ],
+      "summary": "出去玩；逛一圈；一次活动",
+      "pos": "阳性名词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地 · 城市口语",
+      "category": "cotidiano",
+      "register": "日常口语",
+      "note": "“dar um rolê”是出去走走／玩玩；“qual é o rolê?”常问有什么活动。也常见 rolé 的拼写和读法。",
+      "sources": [
+        "priberam-rolê"
+      ],
+      "senses": [
+        {
+          "zh": "休闲外出、聚会或行程。",
+          "examples": [
+            {
+              "pt": "Bora dar um rolê no centro?",
+              "zh": "去市中心逛逛不？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-012",
+      "head": "treta",
+      "aliases": [],
+      "summary": "冲突；争执；一场闹剧",
+      "pos": "阴性名词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地 · 网络与口语",
+      "category": "cotidiano",
+      "register": "日常口语",
+      "note": "常见“dar treta”（闹出矛盾）和“não quero treta”（不想惹事）。词典里还有“诡计”的意思，不能所有场合都译成吵架。",
+      "sources": [
+        "dicio-treta"
+      ],
+      "senses": [
+        {
+          "zh": "争执、纠纷或麻烦事。",
+          "examples": [
+            {
+              "pt": "Não quero entrar nessa treta.",
+              "zh": "我不想卷进这场争执。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-013",
+      "head": "perrengue",
+      "aliases": [],
+      "summary": "窘境；折腾；倒霉遭遇",
+      "pos": "阳性名词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地 · 日常、旅行",
+      "category": "cotidiano",
+      "register": "日常口语",
+      "note": "常说“passar perrengue”。可以描述很狼狈却事后能拿来讲的经历，不一定是严重事故。",
+      "sources": [
+        "aulete-perrengue"
+      ],
+      "senses": [
+        {
+          "zh": "让人难以应付的麻烦、困境。",
+          "examples": [
+            {
+              "pt": "Passei um perrengue pra chegar ao aeroporto.",
+              "zh": "为了赶到机场，我可折腾惨了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-014",
+      "head": "ficar",
+      "aliases": [
+        "ficar com alguém",
+        "ficante",
+        "ficou"
+      ],
+      "summary": "亲热／短暂约会，未必确立关系",
+      "pos": "动词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地 · 感情话题",
+      "category": "cotidiano",
+      "register": "日常口语",
+      "note": "“ficar com alguém”在派对或感情话题里可指接吻、亲热或短期来往，不自动等于 namoro（正式恋爱）。也可能只是“和某人待在一起”。",
+      "sources": [
+        "dicio-ficar",
+        "scielo-relacoes"
+      ],
+      "senses": [
+        {
+          "zh": "与某人有短暂的亲密接触或非正式感情来往。",
+          "examples": [
+            {
+              "pt": "Eles ficaram na festa, mas não estão namorando.",
+              "zh": "他俩在派对上亲热了，但还没正式交往。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-015",
+      "head": "pegar",
+      "aliases": [
+        "pegar alguém",
+        "pegou"
+      ],
+      "summary": "抓／拿／接；有时指和某人亲热",
+      "pos": "动词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地 · 需结合场景",
+      "category": "cotidiano",
+      "register": "日常口语",
+      "note": "“pegar alguém”本身也可指去接人；感情聊天中可能指接吻、亲热乃至性接触，具体程度靠情景判断。把人当对象评价时可能显得轻佻。",
+      "sources": [
+        "aulete-pegar",
+        "scielo-relacoes"
+      ],
+      "senses": [
+        {
+          "zh": "感情语境里指和某人亲热，而不是字面的“抓住”。",
+          "examples": [
+            {
+              "pt": "Você pegou alguém na festa?",
+              "zh": "你在派对上和谁亲热了吗？"
+            }
+          ]
+        },
+        {
+          "zh": "交通场景则可能只是“去接某人”。",
+          "examples": [
+            {
+              "pt": "Vou te pegar na estação.",
+              "zh": "我去车站接你。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-016",
+      "head": "ranço",
+      "aliases": [
+        "pegar ranço",
+        "ter ranço"
+      ],
+      "summary": "反感；看到就烦",
+      "pos": "阳性名词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地 · 网络、口语",
+      "category": "cotidiano",
+      "register": "日常口语",
+      "note": "“ter／pegar ranço de…”指讨厌某人某事。对着本人说很不友好；不是在讨论食物“油哈味”的本义。",
+      "sources": [
+        "priberam-ranço"
+      ],
+      "senses": [
+        {
+          "zh": "对某人或某事有强烈反感。",
+          "examples": [
+            {
+              "pt": "Peguei ranço dessa propaganda.",
+              "zh": "我现在一看到这广告就烦。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-017",
+      "head": "resenha",
+      "aliases": [],
+      "summary": "闲聊；聊得热闹的一次小聚",
+      "pos": "阴性名词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地 · 朋友聚会、网络",
+      "category": "cotidiano",
+      "register": "日常口语",
+      "note": "在学校作业中通常仍指书评、评论；朋友说“vamos fazer uma resenha”则常是在邀人聊天或小聚。",
+      "sources": [
+        "abl",
+        "aulete-resenha"
+      ],
+      "senses": [
+        {
+          "zh": "轻松聊天、互相逗趣，也可指这种聚会。",
+          "examples": [
+            {
+              "pt": "Depois do jogo teve resenha na casa do Pedro.",
+              "zh": "比赛后大家在佩德罗家聚着聊了会儿。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-018",
+      "head": "bora",
+      "aliases": [
+        "bora lá",
+        "vambora"
+      ],
+      "summary": "走吧；来吧；咱们……吧",
+      "pos": "感叹词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地",
+      "category": "cotidiano",
+      "register": "日常口语",
+      "note": "是 embora 的缩略形式。既能邀请出门，也能邀请做事；“bora estudar”不是“离开学习”。",
+      "sources": [
+        "priberam-bora"
+      ],
+      "senses": [
+        {
+          "zh": "发出轻松的邀请或催促。",
+          "examples": [
+            {
+              "pt": "Bora pedir uma pizza?",
+              "zh": "咱们点个披萨吧？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-019",
+      "head": "uai",
+      "aliases": [],
+      "summary": "咦；哎；怎么啦（依语气变化）",
+      "pos": "感叹词",
+      "regions": [
+        "sudeste",
+        "centro-oeste"
+      ],
+      "regionLabel": "米纳斯吉拉斯、戈亚斯等地具代表性",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "可以表达惊讶、疑惑、反问，也能加强平常回答的语气。它不是一句固定中文口头禅，需听重音和前后文。",
+      "sources": [
+        "aulete-uai",
+        "minas"
+      ],
+      "senses": [
+        {
+          "zh": "表达惊讶、疑惑，或给回答加语气。",
+          "examples": [
+            {
+              "pt": "Uai, você já chegou?",
+              "zh": "咦，你已经到啦？"
+            },
+            {
+              "pt": "Por que eu fui? Uai, porque eu quis.",
+              "zh": "我为什么去？哎，因为我想去啊。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-020",
+      "head": "sô",
+      "aliases": [
+        "uai sô"
+      ],
+      "summary": "老兄；朋友；称呼或语气成分",
+      "pos": "称呼语",
+      "regions": [
+        "sudeste"
+      ],
+      "regionLabel": "米纳斯吉拉斯等地的口语形象较鲜明",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "与 senhor 的缩略有关。剧里句尾的“uai, sô”多是亲近或强调的语气，不必每次都译成“先生”。",
+      "sources": [
+        "aulete-sô",
+        "minas"
+      ],
+      "senses": [
+        {
+          "zh": "随意称呼对方，或加强说话语气。",
+          "examples": [
+            {
+              "pt": "Calma, sô, ainda dá tempo.",
+              "zh": "别急嘛，老兄，还来得及。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-021",
+      "head": "mano",
+      "aliases": [
+        "maninho"
+      ],
+      "summary": "兄弟；哥们；称呼朋友",
+      "pos": "称呼语",
+      "regions": [
+        "brasil",
+        "sudeste",
+        "norte"
+      ],
+      "regionLabel": "巴西多地 · 圣保罗及北部也常听到",
+      "category": "cotidiano",
+      "register": "日常口语",
+      "note": "不一定是亲兄弟；可用作吸引对方注意的开场。熟人之间自然，正式服务或职场场合不一定合适。",
+      "sources": [
+        "aulete-mano",
+        "ufopa"
+      ],
+      "senses": [
+        {
+          "zh": "称呼朋友，类似“哥们儿”。",
+          "examples": [
+            {
+              "pt": "Mano, você viu aquele final?",
+              "zh": "哥们儿，你看到那个结局了吗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-022",
+      "head": "bolado",
+      "aliases": [
+        "bolada",
+        "ficar bolado"
+      ],
+      "summary": "不爽；担心；被震住",
+      "pos": "形容词",
+      "regions": [
+        "brasil",
+        "sudeste"
+      ],
+      "regionLabel": "巴西多地 · 里约口语中也常见",
+      "category": "cotidiano",
+      "register": "日常口语",
+      "note": "“ficar bolado”多表示心里不舒服、担忧或震惊；也有其他俚语义，必须看前后情节。",
+      "sources": [
+        "aulete-bolado"
+      ],
+      "senses": [
+        {
+          "zh": "因为某件事而不高兴、担忧或吃惊。",
+          "examples": [
+            {
+              "pt": "Ela ficou bolada porque ninguém avisou.",
+              "zh": "没人提前通知，她很不爽。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-023",
+      "head": "arredar",
+      "aliases": [
+        "arreda"
+      ],
+      "summary": "挪开；让一让",
+      "pos": "动词",
+      "regions": [
+        "sudeste"
+      ],
+      "regionLabel": "米纳斯吉拉斯等地；其他地区也有",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "“arreda um pouco”是让人挪一点位置，不是赶人走。语气柔和时很日常，直接命令也可能显得生硬。",
+      "sources": [
+        "minas",
+        "ufopa"
+      ],
+      "senses": [
+        {
+          "zh": "把自己或东西往旁边挪。",
+          "examples": [
+            {
+              "pt": "Arreda um pouquinho pra eu sentar.",
+              "zh": "往旁边挪一点，让我坐下。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-024",
+      "head": "oxente",
+      "aliases": [
+        "oxe"
+      ],
+      "summary": "咦；哎呀；怎么回事",
+      "pos": "感叹词",
+      "regions": [
+        "nordeste"
+      ],
+      "regionLabel": "东北部多地 · 伯南布哥等",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "常见短式 oxe。可表惊讶、疑惑或反驳；不是粗口，也不意味着东北部各州用法完全相同。",
+      "sources": [
+        "ufpe"
+      ],
+      "senses": [
+        {
+          "zh": "对出乎意料的情况作出反应。",
+          "examples": [
+            {
+              "pt": "Oxente, cadê todo mundo?",
+              "zh": "咦，人都去哪儿了？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-025",
+      "head": "visse",
+      "aliases": [
+        "visse?"
+      ],
+      "summary": "听到了吧；好吧；知道吧",
+      "pos": "句尾对话标记",
+      "regions": [
+        "nordeste"
+      ],
+      "regionLabel": "东北部多地 · 伯南布哥等",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "用来确认对方注意到自己的话，并不总是在问“你看见了吗”。字面语法上也存在动词 ver 的 visse 词形。",
+      "sources": [
+        "ufpe"
+      ],
+      "senses": [
+        {
+          "zh": "句尾确认或提醒。",
+          "examples": [
+            {
+              "pt": "Eu volto antes das seis, visse?",
+              "zh": "我六点前回来，知道啦？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-026",
+      "head": "arretado",
+      "aliases": [
+        "arretada"
+      ],
+      "summary": "很棒；厉害；也可指生气",
+      "pos": "形容词",
+      "regions": [
+        "nordeste"
+      ],
+      "regionLabel": "东北部多地",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "夸赞和生气两种方向都可能出现；“ficou arretado com…”通常偏生气，夸东西时则常是“真棒”。",
+      "sources": [
+        "ufpe"
+      ],
+      "senses": [
+        {
+          "zh": "夸赞某人或某物很厉害。",
+          "examples": [
+            {
+              "pt": "Esse show foi arretado!",
+              "zh": "这场演出真棒！"
+            }
+          ]
+        },
+        {
+          "zh": "形容人恼火、生气。",
+          "examples": [
+            {
+              "pt": "Ele ficou arretado com a demora.",
+              "zh": "他等得都生气了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-027",
+      "head": "massa",
+      "aliases": [],
+      "summary": "棒；好玩；不错",
+      "pos": "形容词／感叹词",
+      "regions": [
+        "nordeste"
+      ],
+      "regionLabel": "东北部多地；也向外流通",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "用来夸体验、提议或东西。别和面团、意大利面等名词义混淆；“que massa!”是感叹。",
+      "sources": [
+        "ufpe"
+      ],
+      "senses": [
+        {
+          "zh": "表达赞赏、觉得很不错。",
+          "examples": [
+            {
+              "pt": "Que massa esse lugar!",
+              "zh": "这地方真不错！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-028",
+      "head": "aperreado",
+      "aliases": [
+        "aperreada",
+        "aperrear"
+      ],
+      "summary": "烦躁；发愁；被事情缠住",
+      "pos": "形容词",
+      "regions": [
+        "nordeste"
+      ],
+      "regionLabel": "东北部具代表性，其他地区也使用",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "可形容担忧、烦闷或手头窘迫；“não se aperreie”相当于别太着急、别发愁。",
+      "sources": [
+        "aulete-aperreado"
+      ],
+      "senses": [
+        {
+          "zh": "被事情弄得心烦、焦急。",
+          "examples": [
+            {
+              "pt": "Tô aperreada com tanta coisa pra resolver.",
+              "zh": "这么多事要处理，我都愁坏了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-029",
+      "head": "avexado",
+      "aliases": [
+        "avexada",
+        "avexar"
+      ],
+      "summary": "急急忙忙；心急",
+      "pos": "形容词",
+      "regions": [
+        "nordeste"
+      ],
+      "regionLabel": "东北部用法",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "这里收的是东北部“着急”的用法；其他语境可能指害羞、窘迫，不能只记一个中文义。",
+      "sources": [
+        "aulete-avexado"
+      ],
+      "senses": [
+        {
+          "zh": "匆忙、没有耐心。",
+          "examples": [
+            {
+              "pt": "Não fique avexado, o ônibus ainda demora.",
+              "zh": "别着急，公交还得一会儿才来。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-030",
+      "head": "mangar",
+      "aliases": [
+        "mangar de"
+      ],
+      "summary": "笑话人；取笑",
+      "pos": "动词",
+      "regions": [
+        "nordeste"
+      ],
+      "regionLabel": "东北部多地",
+      "category": "regional",
+      "register": "可能冒犯",
+      "note": "常见“mangar de alguém”。熟人间可能是逗趣，对不熟的人则可能显得不尊重。",
+      "sources": [
+        "ufpe"
+      ],
+      "senses": [
+        {
+          "zh": "拿某人或某件事开玩笑、取笑。",
+          "examples": [
+            {
+              "pt": "Para de mangar de mim, rapaz!",
+              "zh": "别笑话我了，伙计！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-031",
+      "head": "égua",
+      "aliases": [
+        "egua"
+      ],
+      "summary": "哇；哎呀（表惊讶等情绪）",
+      "pos": "感叹词",
+      "regions": [
+        "norte"
+      ],
+      "regionLabel": "帕拉州 · 贝伦、圣塔伦等地",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "字面是“母马”，作感叹通常不按字面译。情绪随拉长、重音和语境变化；直接对人说时注意口气。",
+      "sources": [
+        "ufopa",
+        "priberam-égua"
+      ],
+      "senses": [
+        {
+          "zh": "对意外情况表达惊讶，也可带不满。",
+          "examples": [
+            {
+              "pt": "Égua, já tá chovendo de novo!",
+              "zh": "哎呀，又下雨了！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-032",
+      "head": "pai d'égua",
+      "aliases": [
+        "pai d’égua",
+        "pai-dégua",
+        "pai d egua",
+        "paidegua"
+      ],
+      "summary": "非常好；真棒",
+      "pos": "评价性表达",
+      "regions": [
+        "norte"
+      ],
+      "regionLabel": "帕拉州等北部地区",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "是整体评价表达，不能拆成“母马的父亲”来翻译。也可写 pai-d’égua；这里收的是北部夸赞用法。",
+      "sources": [
+        "ufopa"
+      ],
+      "senses": [
+        {
+          "zh": "称赞人、东西或经历很棒。",
+          "examples": [
+            {
+              "pt": "A viagem foi pai d'égua!",
+              "zh": "这趟旅行太棒了！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-033",
+      "head": "pavulagem",
+      "aliases": [],
+      "summary": "显摆；装腔；得意劲儿",
+      "pos": "阴性名词",
+      "regions": [
+        "norte"
+      ],
+      "regionLabel": "帕拉州等北部地区",
+      "category": "regional",
+      "register": "可能冒犯",
+      "note": "“cheio de pavulagem”形容爱显摆、自以为是。用于朋友打趣也要看关系；不要默认是夸人有气派。",
+      "sources": [
+        "ufopa"
+      ],
+      "senses": [
+        {
+          "zh": "故意显得自己很厉害、很了不起。",
+          "examples": [
+            {
+              "pt": "Depois do elogio, ficou cheio de pavulagem.",
+              "zh": "被夸了之后，他就开始得意地显摆了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-034",
+      "head": "nem te bate",
+      "aliases": [],
+      "summary": "别在意；别往心里去",
+      "pos": "固定表达",
+      "regions": [
+        "norte"
+      ],
+      "regionLabel": "帕拉州 · 圣塔伦等地",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "常用于安慰或劝人别理会烦心事，不是让人“别打自己”。各地说法会有差异。",
+      "sources": [
+        "ufopa"
+      ],
+      "senses": [
+        {
+          "zh": "劝对方别为某事烦恼。",
+          "examples": [
+            {
+              "pt": "Nem te bate com esse comentário.",
+              "zh": "别把这条评论放在心上。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-035",
+      "head": "pegar o beco",
+      "aliases": [],
+      "summary": "走人；离开；溜了",
+      "pos": "固定表达",
+      "regions": [
+        "norte"
+      ],
+      "regionLabel": "北部多地 · 帕拉、亚马孙等",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "根据情景也可带“逃走”的意味；不一定真的要走进一条巷子。",
+      "sources": [
+        "ufopa"
+      ],
+      "senses": [
+        {
+          "zh": "离开当前的地方。",
+          "examples": [
+            {
+              "pt": "Tá ficando tarde, vou pegar o beco.",
+              "zh": "天色晚了，我先走啦。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-036",
+      "head": "mana",
+      "aliases": [
+        "maninha",
+        "manazinha"
+      ],
+      "summary": "姐妹；亲切地叫对方",
+      "pos": "称呼语",
+      "regions": [
+        "norte"
+      ],
+      "regionLabel": "帕拉等北部地区；其他社群也使用",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "在北部可直接亲切地称呼女性，不一定是亲姐妹。也常见小称 maninha、manazinha。",
+      "sources": [
+        "ufopa"
+      ],
+      "senses": [
+        {
+          "zh": "亲切地叫住或称呼女性。",
+          "examples": [
+            {
+              "pt": "Mana, vem ver isso aqui!",
+              "zh": "姐妹，快来看看这个！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-037",
+      "head": "olha já",
+      "aliases": [
+        "olha ja"
+      ],
+      "summary": "才不是呢；哪有（带反驳语气）",
+      "pos": "对话表达",
+      "regions": [
+        "norte"
+      ],
+      "regionLabel": "帕拉州圣塔伦的代表性表达",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "研究记录的圣塔伦用法可用于否认、质疑或表示惊讶。不能逐字只译成“现在看”。",
+      "sources": [
+        "ufopa"
+      ],
+      "senses": [
+        {
+          "zh": "否认对方的判断，或表示不相信。",
+          "examples": [
+            {
+              "pt": "Você ficou com medo? — Olha já! Eu tava tranquilo.",
+              "zh": "你害怕了？——才没有呢！我淡定着呢。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-038",
+      "head": "levou o farelo",
+      "aliases": [
+        "levar o farelo"
+      ],
+      "summary": "栽了；倒霉了；也可能指去世",
+      "pos": "固定表达",
+      "regions": [
+        "norte"
+      ],
+      "regionLabel": "帕拉州等北部地区",
+      "category": "regional",
+      "register": "非正式·略冲",
+      "note": "轻重非常依赖语境：可说事情失败，也能委婉或粗率地谈死亡。涉及真实丧事时不要随意用来玩笑。",
+      "sources": [
+        "ufopa"
+      ],
+      "senses": [
+        {
+          "zh": "遭殃、吃了亏、事情失败。",
+          "examples": [
+            {
+              "pt": "Foi sem estudar e levou o farelo na prova.",
+              "zh": "没复习就去考试，结果考砸了。"
+            }
+          ]
+        },
+        {
+          "zh": "某些场景下也指人去世，不能自动当成普通失败。",
+          "examples": [
+            {
+              "pt": "Quando falaram que ele levou o farelo, entendi que tinha morrido.",
+              "zh": "他们说他“levou o farelo”时，我才明白是在说他去世了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-039",
+      "head": "bah",
+      "aliases": [],
+      "summary": "哇；哎呀；唉（多种情绪）",
+      "pos": "感叹词",
+      "regions": [
+        "sul"
+      ],
+      "regionLabel": "南里奥格兰德州等南部地区",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "可表达惊讶、赞赏、抱怨等，主要靠语调。不必把每个 bah 都译成同一个中文词。",
+      "sources": [
+        "rs"
+      ],
+      "senses": [
+        {
+          "zh": "对眼前的事情表达强烈感受。",
+          "examples": [
+            {
+              "pt": "Bah, que frio hoje!",
+              "zh": "哎呀，今天真冷！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-040",
+      "head": "tchê",
+      "aliases": [
+        "tche"
+      ],
+      "summary": "朋友；老兄（称呼、加强语气）",
+      "pos": "称呼语",
+      "regions": [
+        "sul"
+      ],
+      "regionLabel": "南里奥格兰德州具代表性",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "可以单独叫住对方，也常和 bah 连用。是地方称呼语，不是粗口。",
+      "sources": [
+        "rs"
+      ],
+      "senses": [
+        {
+          "zh": "随意称呼对方。",
+          "examples": [
+            {
+              "pt": "Tchê, chega mais perto!",
+              "zh": "老兄，再过来一点！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-041",
+      "head": "tri",
+      "aliases": [
+        "tri legal",
+        "trilegal"
+      ],
+      "summary": "很；超；特别",
+      "pos": "程度副词",
+      "regions": [
+        "sul"
+      ],
+      "regionLabel": "南里奥格兰德州具代表性",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "放在形容词前加强程度，如 tri legal、tri bonito。在这个用法里不是数字“三”。",
+      "sources": [
+        "rs"
+      ],
+      "senses": [
+        {
+          "zh": "程度很高，相当于 muito。",
+          "examples": [
+            {
+              "pt": "A comida tava tri boa.",
+              "zh": "饭菜特别好吃。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-042",
+      "head": "guri / guria",
+      "aliases": [
+        "guri",
+        "guria",
+        "guris",
+        "gurias"
+      ],
+      "summary": "男孩／女孩；小伙／姑娘",
+      "pos": "名词",
+      "regions": [
+        "sul"
+      ],
+      "regionLabel": "巴西南部多地",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "guri 是阳性，guria 是阴性。也可能亲切地指年轻人；能否这样称呼成年人取决于关系。",
+      "sources": [
+        "rs"
+      ],
+      "senses": [
+        {
+          "zh": "称呼或指代男孩、女孩、年轻人。",
+          "examples": [
+            {
+              "pt": "A guria que mora aqui toca violão.",
+              "zh": "住在这儿的姑娘会弹吉他。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-043",
+      "head": "piá",
+      "aliases": [
+        "pia"
+      ],
+      "summary": "男孩；小伙子",
+      "pos": "阳性名词",
+      "regions": [
+        "sul"
+      ],
+      "regionLabel": "巴拉那等南部地区，也见于其他州",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "常用于说孩子或年轻男孩。不是所有南部说话人都习惯用同样的称呼。",
+      "sources": [
+        "rs"
+      ],
+      "senses": [
+        {
+          "zh": "指男孩或年轻小伙。",
+          "examples": [
+            {
+              "pt": "Esse piá joga bola muito bem.",
+              "zh": "这小伙球踢得很好。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-044",
+      "head": "capaz",
+      "aliases": [
+        "bem capaz",
+        "capaz?"
+      ],
+      "summary": "怎么可能；哪有；不会吧",
+      "pos": "对话表达",
+      "regions": [
+        "sul"
+      ],
+      "regionLabel": "巴西南部 · 依语调变化",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "作形容词仍是“有能力的”。这里的“capaz?”可表示惊讶或不信；“bem capaz!”也可表示“绝不”。",
+      "sources": [
+        "rs"
+      ],
+      "senses": [
+        {
+          "zh": "表示惊讶、不相信，或否定对方的话。",
+          "examples": [
+            {
+              "pt": "Disseram que vai nevar. — Capaz?!",
+              "zh": "他们说要下雪。——不会吧？！"
+            },
+            {
+              "pt": "Você vai desistir? — Bem capaz!",
+              "zh": "你要放弃吗？——绝不！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-045",
+      "head": "digoreste",
+      "aliases": [],
+      "summary": "棒；做得好；很出色",
+      "pos": "形容词",
+      "regions": [
+        "centro-oeste"
+      ],
+      "regionLabel": "马托格罗索州 · 库亚巴地区",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "当地文化语境中用来夸人、东西或事情。不是所有中西部地区都通用。",
+      "sources": [
+        "cuiaba"
+      ],
+      "senses": [
+        {
+          "zh": "很好、优秀、令人满意。",
+          "examples": [
+            {
+              "pt": "O almoço ficou digoreste!",
+              "zh": "这顿午饭做得真棒！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-046",
+      "head": "moage",
+      "aliases": [],
+      "summary": "磨叽；拿腔；没必要的折腾",
+      "pos": "阴性名词",
+      "regions": [
+        "centro-oeste"
+      ],
+      "regionLabel": "马托格罗索州 · 库亚巴地区",
+      "category": "regional",
+      "register": "可能冒犯",
+      "note": "“larga de moage”近似“别磨叽／别矫情了”。对人说带评价意味，不适合拿来否定别人的真实困难。",
+      "sources": [
+        "cuiaba"
+      ],
+      "senses": [
+        {
+          "zh": "不必要的拖拉、推托或装腔。",
+          "examples": [
+            {
+              "pt": "Sem moage, vamos resolver isso agora.",
+              "zh": "别磨叽了，咱们现在就把这事解决了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-047",
+      "head": "malemá",
+      "aliases": [
+        "malema"
+      ],
+      "summary": "勉勉强强；一般般",
+      "pos": "副词",
+      "regions": [
+        "centro-oeste"
+      ],
+      "regionLabel": "库亚巴等地的口语记录",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "是 mal e mal 的口语变化，可描述进展或状态不太好、勉强过得去。",
+      "sources": [
+        "cuiaba"
+      ],
+      "senses": [
+        {
+          "zh": "程度有限，勉强地。",
+          "examples": [
+            {
+              "pt": "Como você tá? — Tô indo malemá.",
+              "zh": "你怎么样？——勉强过吧。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-048",
+      "head": "tchá por Deus",
+      "aliases": [
+        "tcha por deus",
+        "chá por deus"
+      ],
+      "summary": "哎呀天哪；真没想到",
+      "pos": "感叹表达",
+      "regions": [
+        "centro-oeste"
+      ],
+      "regionLabel": "马托格罗索州 · 库亚巴地区",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "地方感叹语，表示吃惊、赞叹或疑惑。拼写可见 tchá／chá 等变化，重点看整体表达。",
+      "sources": [
+        "cuiaba"
+      ],
+      "senses": [
+        {
+          "zh": "对出乎意料的事作出感叹。",
+          "examples": [
+            {
+              "pt": "Tchá por Deus, como essa fila cresceu!",
+              "zh": "哎呀天哪，队怎么排这么长了！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-049",
+      "head": "negatófi",
+      "aliases": [
+        "negatofi"
+      ],
+      "summary": "不行；没有；才不",
+      "pos": "否定表达",
+      "regions": [
+        "centro-oeste"
+      ],
+      "regionLabel": "马托格罗索州 · 库亚巴地区",
+      "category": "regional",
+      "register": "日常口语",
+      "note": "带地方色彩的否定说法，不是正式书面词。在未熟悉当地语感前，普通的 não 更稳妥。",
+      "sources": [
+        "cuiaba"
+      ],
+      "senses": [
+        {
+          "zh": "否认或拒绝。",
+          "examples": [
+            {
+              "pt": "Vai sair com essa chuva? — Negatófi!",
+              "zh": "下这么大雨还出门？——才不呢！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-050",
+      "head": "biscoitar",
+      "aliases": [
+        "biscoitei",
+        "biscoiteiro",
+        "biscoiteira"
+      ],
+      "summary": "发内容求关注、求夸",
+      "pos": "动词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西社交网络",
+      "category": "digital",
+      "register": "网络用语",
+      "note": "“biscoito”在这里比喻点赞、夸奖等反馈。可带自嘲，也可是在讽刺别人爱求关注。",
+      "sources": [
+        "neoteca-biscoitar"
+      ],
+      "senses": [
+        {
+          "zh": "通过照片、帖子等吸引点赞或赞美。",
+          "examples": [
+            {
+              "pt": "Postei a foto só pra biscoitar um pouco.",
+              "zh": "我发那张照片就是想求点夸。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-051",
+      "head": "flopar",
+      "aliases": [
+        "flopou",
+        "flop"
+      ],
+      "summary": "扑街；没火；反响不佳",
+      "pos": "动词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西网络与娱乐话题",
+      "category": "digital",
+      "register": "网络用语",
+      "note": "来自英语 flop；可说帖子没互动、节目没达到预期，不只指商业亏损。",
+      "sources": [
+        "neoteca-flopar"
+      ],
+      "senses": [
+        {
+          "zh": "没有获得期待的关注或成功。",
+          "examples": [
+            {
+              "pt": "Meu vídeo flopou, quase ninguém viu.",
+              "zh": "我的视频扑了，几乎没人看。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-052",
+      "head": "sextou",
+      "aliases": [
+        "sextar"
+      ],
+      "summary": "周五啦；周末模式开启",
+      "pos": "感叹表达／动词形式",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西网络与日常聊天",
+      "category": "digital",
+      "register": "网络用语",
+      "note": "来自动词 sextar，常庆祝周五到了、可以休息或出去玩。并不保证说话人周末真的休息。",
+      "sources": [
+        "priberam-sextar"
+      ],
+      "senses": [
+        {
+          "zh": "庆祝周五到来，或宣布要放松。",
+          "examples": [
+            {
+              "pt": "Sextou! Hoje eu só quero descansar.",
+              "zh": "周五啦！今天我只想休息。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-053",
+      "head": "shippar",
+      "aliases": [
+        "shippo",
+        "shippou",
+        "ship"
+      ],
+      "summary": "嗑 CP；希望两人在一起",
+      "pos": "动词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西网络 · 粉丝、追剧讨论",
+      "category": "digital",
+      "register": "网络用语",
+      "note": "可用于角色或真人，但“eu shippo”只是表达自己的期待，不表示两个人确实在交往。",
+      "sources": [
+        "neoteca-shippar"
+      ],
+      "senses": [
+        {
+          "zh": "希望某两个人或角色成为情侣。",
+          "examples": [
+            {
+              "pt": "Eu shippo esses dois desde o primeiro episódio.",
+              "zh": "我从第一集就嗑这两个人了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-054",
+      "head": "crush",
+      "aliases": [],
+      "summary": "心动对象；喜欢的人",
+      "pos": "名词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西网络与年轻人口语",
+      "category": "digital",
+      "register": "网络用语",
+      "note": "通常只是被吸引或暗恋的对象，不等于 namorado／namorada。聊天里也会用“meu crush”来称呼对方。",
+      "sources": [
+        "dicio-crush",
+        "abl"
+      ],
+      "senses": [
+        {
+          "zh": "自己喜欢、心动或暗恋的人。",
+          "examples": [
+            {
+              "pt": "Meu crush respondeu à mensagem!",
+              "zh": "我喜欢的那个人回消息了！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-055",
+      "head": "cringe",
+      "aliases": [],
+      "summary": "尴尬得替人难受；土得尴尬",
+      "pos": "形容词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西网络 · 青年代际话题",
+      "category": "digital",
+      "register": "可能冒犯",
+      "note": "来自英语，常带调侃或贬义；不是客观评判。它已经流行多年，这里作为当代网络词收录。",
+      "sources": [
+        "dicio-cringe"
+      ],
+      "senses": [
+        {
+          "zh": "让旁观者感到尴尬、不自在或过时。",
+          "examples": [
+            {
+              "pt": "Essa tentativa de parecer jovem ficou cringe.",
+              "zh": "这番装年轻的操作有点尴尬。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-056",
+      "head": "lacrar",
+      "aliases": [
+        "lacrou",
+        "lacração"
+      ],
+      "summary": "惊艳全场；一句话镇住场面",
+      "pos": "动词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西网络与口语",
+      "category": "digital",
+      "register": "网络用语",
+      "note": "本义是封缄。口语可夸表现出色、回应漂亮；在争论中也可能被反讽为只想博掌声。",
+      "sources": [
+        "priberam-lacrar",
+        "abl"
+      ],
+      "senses": [
+        {
+          "zh": "表现非常出色或回应很有力量。",
+          "examples": [
+            {
+              "pt": "Ela lacrou naquela apresentação.",
+              "zh": "她那场展示惊艳全场。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-057",
+      "head": "cancelar",
+      "aliases": [
+        "cancelado",
+        "cancelada",
+        "cancelamento"
+      ],
+      "summary": "抵制；因争议撤回支持",
+      "pos": "动词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西网络与公众讨论",
+      "category": "digital",
+      "register": "网络用语",
+      "note": "对象若是人，可能指舆论抵制；若是订单、行程，则通常仍是普通的“取消”。不要把 cancelado 一律当成法律处分。",
+      "sources": [
+        "priberam-cancelar"
+      ],
+      "senses": [
+        {
+          "zh": "因认为某人行为不当而公开批评、抵制或停止支持。",
+          "examples": [
+            {
+              "pt": "Depois da fala, muita gente quis cancelar o influenciador.",
+              "zh": "那番发言后，很多人想抵制这位网红。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-058",
+      "head": "tankar",
+      "aliases": [
+        "tanko",
+        "não tanko",
+        "intankável",
+        "intankavel"
+      ],
+      "summary": "扛住；受得了；绷得住",
+      "pos": "动词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西网络 · 从游戏圈向外流通",
+      "category": "digital",
+      "register": "网络用语",
+      "note": "源于游戏中“坦克”角色承担伤害的说法。“não tanko”也可夸张表达看不下去、受不了，甚至好笑得绷不住。",
+      "sources": [
+        "inep-tankar"
+      ],
+      "senses": [
+        {
+          "zh": "承受、应付某事。",
+          "examples": [
+            {
+              "pt": "Não tô tankando essa quantidade de trabalho.",
+              "zh": "这工作量我真扛不住了。"
+            }
+          ]
+        },
+        {
+          "zh": "网络反应里可表示某个场面让人受不了、绷不住。",
+          "examples": [
+            {
+              "pt": "Não tanko esse final da novela.",
+              "zh": "这剧的结局我真绷不住。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-059",
+      "head": "viralizar",
+      "aliases": [
+        "viralizou",
+        "viral"
+      ],
+      "summary": "爆火；在网上迅速传开",
+      "pos": "动词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西网络、新闻与日常交流",
+      "category": "digital",
+      "register": "当代通用",
+      "note": "通常说帖子、视频或一句话被大量转发。并不等于发布者一定获得长期关注。",
+      "sources": [
+        "priberam-viralizar"
+      ],
+      "senses": [
+        {
+          "zh": "内容被快速、大范围传播。",
+          "examples": [
+            {
+              "pt": "O vídeo da apresentação viralizou ontem.",
+              "zh": "那段演出视频昨天在网上火了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-060",
+      "head": "Pix",
+      "aliases": [
+        "fazer um pix",
+        "manda um pix"
+      ],
+      "summary": "巴西即时支付；一笔 Pix 转账",
+      "pos": "专名／日常名词",
+      "regions": [
+        "brasil"
+      ],
+      "regionLabel": "巴西各地 · 付款、分账、聊天",
+      "category": "digital",
+      "register": "当代通用",
+      "note": "由巴西央行建立的即时支付方式，不是俚语。“fazer um Pix／manda um Pix”在日常说话中就是转账或用 Pix 付款。",
+      "sources": [
+        "bcb-pix"
+      ],
+      "senses": [
+        {
+          "zh": "通过 Pix 付款或转账；也可指这笔转账。",
+          "examples": [
+            {
+              "pt": "Te faço um Pix quando chegar em casa.",
+              "zh": "我到家就用 Pix 转给你。"
+            },
+            {
+              "pt": "Aceita Pix?",
+              "zh": "能用 Pix 付款吗？"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

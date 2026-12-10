@@ -1,0 +1,672 @@
+{
+  "lang": "pt",
+  "variant": "pt-BR",
+  "level": "avancado",
+  "level_name": "Avançado",
+  "title": "Celpe-Bras · 高级词库",
+  "focus": "讨论复杂议题，用证据组织观点、反驳与建议。",
+  "curation": "本站按 Celpe-Bras 能力描述整理的备考精选词库，非官方指定词表。",
+  "source_url": "https://www.gov.br/inep/pt-br/relatorio-anual-de-atividades-e-gestao-do-inep-2025/avaliacoes-e-exames-educacionais/avaliacoes-exames-nacionais/celpe-bras",
+  "words": [
+    {
+      "id": "pt-celpe-avancado-politica-publica",
+      "pt": "política pública",
+      "zh": "公共政策",
+      "pos": "名词短语",
+      "tags": [
+        "公共议题"
+      ],
+      "example_pt": "Uma política pública deve responder às necessidades da população.",
+      "example_zh": "公共政策应回应民众的需求。"
+    },
+    {
+      "id": "pt-celpe-avancado-cidadania",
+      "pt": "cidadania",
+      "zh": "公民身份；公民参与和权利意识",
+      "pos": "阴性名词",
+      "tags": [
+        "公共议题"
+      ],
+      "example_pt": "A participação nas decisões fortalece a cidadania.",
+      "example_zh": "参与决策有助于强化公民意识。"
+    },
+    {
+      "id": "pt-celpe-avancado-equidade",
+      "pt": "equidade",
+      "zh": "公平；考虑差异的公正",
+      "pos": "阴性名词",
+      "tags": [
+        "公共议题"
+      ],
+      "example_pt": "Promover equidade exige reconhecer necessidades diferentes.",
+      "example_zh": "促进公平需要认识到不同的需求。"
+    },
+    {
+      "id": "pt-celpe-avancado-vulnerabilidade",
+      "pt": "vulnerabilidade",
+      "zh": "脆弱性；易受影响的处境",
+      "pos": "阴性名词",
+      "tags": [
+        "公共议题"
+      ],
+      "example_pt": "O estudo analisa a vulnerabilidade de famílias sem moradia.",
+      "example_zh": "这项研究分析了无住房家庭的脆弱处境。"
+    },
+    {
+      "id": "pt-celpe-avancado-desenvolvimento-economico",
+      "pt": "desenvolvimento econômico",
+      "zh": "经济发展",
+      "pos": "名词短语",
+      "tags": [
+        "经济与环境"
+      ],
+      "example_pt": "O desenvolvimento econômico precisa considerar seus efeitos sociais.",
+      "example_zh": "经济发展需要考虑其社会影响。"
+    },
+    {
+      "id": "pt-celpe-avancado-preservacao-ambiental",
+      "pt": "preservação ambiental",
+      "zh": "环境保护",
+      "pos": "名词短语",
+      "tags": [
+        "经济与环境"
+      ],
+      "example_pt": "A preservação ambiental depende de ações contínuas.",
+      "example_zh": "环境保护需要持续的行动。"
+    },
+    {
+      "id": "pt-celpe-avancado-transicao-energetica",
+      "pt": "transição energética",
+      "zh": "能源转型",
+      "pos": "名词短语",
+      "tags": [
+        "经济与环境"
+      ],
+      "example_pt": "A transição energética envolve mudanças na produção e no consumo.",
+      "example_zh": "能源转型涉及生产和消费方式的变化。"
+    },
+    {
+      "id": "pt-celpe-avancado-responsabilidade-social",
+      "pt": "responsabilidade social",
+      "zh": "社会责任",
+      "pos": "名词短语",
+      "tags": [
+        "公共议题"
+      ],
+      "example_pt": "A responsabilidade social vai além de ações pontuais.",
+      "example_zh": "社会责任不止于偶尔采取的行动。"
+    },
+    {
+      "id": "pt-celpe-avancado-transparencia",
+      "pt": "transparência",
+      "zh": "透明度；公开性",
+      "pos": "阴性名词",
+      "tags": [
+        "公共治理"
+      ],
+      "example_pt": "A transparência facilita o acompanhamento dos gastos públicos.",
+      "example_zh": "公开透明有助于监督公共支出。"
+    },
+    {
+      "id": "pt-celpe-avancado-prestacao-de-contas",
+      "pt": "prestação de contas",
+      "zh": "工作或资金使用情况的公开说明；问责",
+      "pos": "名词短语",
+      "tags": [
+        "公共治理"
+      ],
+      "example_pt": "A prestação de contas deve ser clara e acessível.",
+      "example_zh": "资金使用和工作情况的公开说明应清晰易懂。"
+    },
+    {
+      "id": "pt-celpe-avancado-regulamentacao",
+      "pt": "regulamentação",
+      "zh": "规范制定；监管规则",
+      "pos": "阴性名词",
+      "tags": [
+        "公共治理"
+      ],
+      "example_pt": "A regulamentação busca estabelecer critérios para o serviço.",
+      "example_zh": "这项规范旨在为服务确立标准。"
+    },
+    {
+      "id": "pt-celpe-avancado-fiscalizacao",
+      "pt": "fiscalização",
+      "zh": "监督检查；执法检查",
+      "pos": "阴性名词",
+      "tags": [
+        "公共治理"
+      ],
+      "example_pt": "A fiscalização ajuda a verificar o cumprimento das regras.",
+      "example_zh": "监督检查有助于核实规则是否得到遵守。"
+    },
+    {
+      "id": "pt-celpe-avancado-investimento",
+      "pt": "investimento",
+      "zh": "投资；投入",
+      "pos": "阳性名词",
+      "tags": [
+        "经济与环境"
+      ],
+      "example_pt": "O investimento em pesquisa pode gerar benefícios duradouros.",
+      "example_zh": "科研投入可能带来长期收益。"
+    },
+    {
+      "id": "pt-celpe-avancado-financiamento",
+      "pt": "financiamento",
+      "zh": "资金支持；融资",
+      "pos": "阳性名词",
+      "tags": [
+        "经济与环境"
+      ],
+      "example_pt": "Sem financiamento adequado, o projeto não poderá continuar.",
+      "example_zh": "没有适当的资金支持，项目将无法继续。"
+    },
+    {
+      "id": "pt-celpe-avancado-produtividade",
+      "pt": "produtividade",
+      "zh": "生产率；工作效率",
+      "pos": "阴性名词",
+      "tags": [
+        "职场议题"
+      ],
+      "example_pt": "O relatório relaciona produtividade e condições de trabalho.",
+      "example_zh": "报告将生产率与工作条件联系起来。"
+    },
+    {
+      "id": "pt-celpe-avancado-infraestrutura",
+      "pt": "infraestrutura",
+      "zh": "基础设施",
+      "pos": "阴性名词",
+      "tags": [
+        "公共议题"
+      ],
+      "example_pt": "A expansão do serviço depende de infraestrutura adequada.",
+      "example_zh": "服务扩展需要合适的基础设施。"
+    },
+    {
+      "id": "pt-celpe-avancado-soberania",
+      "pt": "soberania",
+      "zh": "主权；自主决定能力",
+      "pos": "阴性名词",
+      "tags": [
+        "公共议题"
+      ],
+      "example_pt": "O debate aborda a soberania sobre os recursos naturais.",
+      "example_zh": "这场讨论涉及对自然资源的主权。"
+    },
+    {
+      "id": "pt-celpe-avancado-integracao",
+      "pt": "integração",
+      "zh": "整合；融合",
+      "pos": "阴性名词",
+      "tags": [
+        "公共议题"
+      ],
+      "example_pt": "A integração entre serviços evita a repetição de procedimentos.",
+      "example_zh": "服务之间的整合可以避免重复办理手续。"
+    },
+    {
+      "id": "pt-celpe-avancado-desinformacao",
+      "pt": "desinformação",
+      "zh": "虚假或误导性信息的传播",
+      "pos": "阴性名词",
+      "tags": [
+        "媒体与技术"
+      ],
+      "example_pt": "Verificar as fontes é uma forma de enfrentar a desinformação.",
+      "example_zh": "核查来源是应对虚假信息传播的一种方法。"
+    },
+    {
+      "id": "pt-celpe-avancado-privacidade",
+      "pt": "privacidade",
+      "zh": "隐私",
+      "pos": "阴性名词",
+      "tags": [
+        "媒体与技术"
+      ],
+      "example_pt": "O uso de dados exige atenção à privacidade dos usuários.",
+      "example_zh": "使用数据需要重视用户隐私。"
+    },
+    {
+      "id": "pt-celpe-avancado-vies",
+      "pt": "viés",
+      "zh": "偏向；偏差",
+      "pos": "阳性名词",
+      "tags": [
+        "媒体与技术"
+      ],
+      "example_pt": "A seleção das entrevistas pode introduzir um viés na pesquisa.",
+      "example_zh": "访谈对象的选择可能给研究带来偏差。"
+    },
+    {
+      "id": "pt-celpe-avancado-evidencia",
+      "pt": "evidência",
+      "zh": "证据；依据",
+      "pos": "阴性名词",
+      "tags": [
+        "观点论证"
+      ],
+      "example_pt": "A conclusão precisa estar apoiada em evidências.",
+      "example_zh": "结论需要有证据支持。"
+    },
+    {
+      "id": "pt-celpe-avancado-pressuposto",
+      "pt": "pressuposto",
+      "zh": "前提；预设",
+      "pos": "阳性名词",
+      "tags": [
+        "观点论证"
+      ],
+      "example_pt": "O argumento parte de um pressuposto que precisa ser discutido.",
+      "example_zh": "这个论点建立在一个需要讨论的前提上。"
+    },
+    {
+      "id": "pt-celpe-avancado-argumento",
+      "pt": "argumento",
+      "zh": "论点；论据",
+      "pos": "阳性名词",
+      "tags": [
+        "观点论证"
+      ],
+      "example_pt": "A autora apresenta um argumento convincente a favor da proposta.",
+      "example_zh": "作者提出了支持这项提议的有说服力的论据。"
+    },
+    {
+      "id": "pt-celpe-avancado-contraponto",
+      "pt": "contraponto",
+      "zh": "对照观点；相对意见",
+      "pos": "阳性名词",
+      "tags": [
+        "观点论证"
+      ],
+      "example_pt": "O segundo texto oferece um contraponto à visão apresentada.",
+      "example_zh": "第二篇文章提出了与前述看法相对的观点。"
+    },
+    {
+      "id": "pt-celpe-avancado-consenso",
+      "pt": "consenso",
+      "zh": "共识",
+      "pos": "阳性名词",
+      "tags": [
+        "协商表达"
+      ],
+      "example_pt": "Ainda não há consenso sobre a melhor solução.",
+      "example_zh": "人们尚未就最佳解决办法达成共识。"
+    },
+    {
+      "id": "pt-celpe-avancado-impasse",
+      "pt": "impasse",
+      "zh": "僵局",
+      "pos": "阳性名词",
+      "tags": [
+        "协商表达"
+      ],
+      "example_pt": "A negociação chegou a um impasse por falta de acordo.",
+      "example_zh": "谈判因无法达成一致而陷入僵局。"
+    },
+    {
+      "id": "pt-celpe-avancado-criterio",
+      "pt": "critério",
+      "zh": "标准；准则",
+      "pos": "阳性名词",
+      "tags": [
+        "方案评估"
+      ],
+      "example_pt": "Os critérios de seleção devem ser divulgados previamente.",
+      "example_zh": "遴选标准应提前公布。"
+    },
+    {
+      "id": "pt-celpe-avancado-abrangencia",
+      "pt": "abrangência",
+      "zh": "涵盖范围；覆盖面",
+      "pos": "阴性名词",
+      "tags": [
+        "方案评估"
+      ],
+      "example_pt": "É necessário definir a abrangência da pesquisa.",
+      "example_zh": "有必要明确研究的涵盖范围。"
+    },
+    {
+      "id": "pt-celpe-avancado-viabilidade",
+      "pt": "viabilidade",
+      "zh": "可行性",
+      "pos": "阴性名词",
+      "tags": [
+        "方案评估"
+      ],
+      "example_pt": "A equipe analisou a viabilidade técnica da proposta.",
+      "example_zh": "团队分析了这项提议在技术上的可行性。"
+    },
+    {
+      "id": "pt-celpe-avancado-eficacia",
+      "pt": "eficácia",
+      "zh": "达到预期目标的成效",
+      "pos": "阴性名词",
+      "tags": [
+        "方案评估"
+      ],
+      "example_pt": "A eficácia da campanha será avaliada pelos resultados obtidos.",
+      "example_zh": "宣传活动的成效将根据取得的结果进行评估。"
+    },
+    {
+      "id": "pt-celpe-avancado-eficiencia",
+      "pt": "eficiência",
+      "zh": "资源使用效率",
+      "pos": "阴性名词",
+      "tags": [
+        "方案评估"
+      ],
+      "example_pt": "A eficiência depende do uso adequado de tempo e recursos.",
+      "example_zh": "效率取决于对时间和资源的合理使用。"
+    },
+    {
+      "id": "pt-celpe-avancado-coerencia",
+      "pt": "coerência",
+      "zh": "逻辑一致性；连贯性",
+      "pos": "阴性名词",
+      "tags": [
+        "文本表达"
+      ],
+      "example_pt": "O texto precisa manter coerência entre a proposta e a conclusão.",
+      "example_zh": "文章的提议和结论之间需要保持逻辑一致。"
+    },
+    {
+      "id": "pt-celpe-avancado-coesao",
+      "pt": "coesão",
+      "zh": "衔接；语篇连结",
+      "pos": "阴性名词",
+      "tags": [
+        "文本表达"
+      ],
+      "example_pt": "As retomadas de informação ajudam a construir a coesão do texto.",
+      "example_zh": "对前文信息的照应有助于形成文章的衔接。"
+    },
+    {
+      "id": "pt-celpe-avancado-repercussao",
+      "pt": "repercussão",
+      "zh": "反响；后续影响",
+      "pos": "阴性名词",
+      "tags": [
+        "媒体与社会"
+      ],
+      "example_pt": "A reportagem teve grande repercussão entre os moradores.",
+      "example_zh": "这篇报道在居民中引起了很大反响。"
+    },
+    {
+      "id": "pt-celpe-avancado-desdobramento",
+      "pt": "desdobramento",
+      "zh": "后续发展；进一步结果",
+      "pos": "阳性名词",
+      "tags": [
+        "媒体与社会"
+      ],
+      "example_pt": "Precisamos acompanhar os desdobramentos da decisão.",
+      "example_zh": "我们需要跟进这项决定的后续发展。"
+    },
+    {
+      "id": "pt-celpe-avancado-fomentar",
+      "pt": "fomentar",
+      "zh": "推动；促进",
+      "pos": "动词",
+      "tags": [
+        "政策建议"
+      ],
+      "example_pt": "A iniciativa pretende fomentar a produção cultural local.",
+      "example_zh": "这项倡议旨在推动本地文化创作。"
+    },
+    {
+      "id": "pt-celpe-avancado-assegurar",
+      "pt": "assegurar",
+      "zh": "确保；保障",
+      "pos": "动词",
+      "tags": [
+        "政策建议"
+      ],
+      "example_pt": "A proposta busca assegurar acesso contínuo ao serviço.",
+      "example_zh": "这项提议旨在保障持续使用该服务的机会。"
+    },
+    {
+      "id": "pt-celpe-avancado-mitigar",
+      "pt": "mitigar",
+      "zh": "减轻；缓解",
+      "pos": "动词",
+      "tags": [
+        "政策建议"
+      ],
+      "example_pt": "O planejamento pode mitigar os impactos da obra.",
+      "example_zh": "规划可以减轻工程带来的影响。"
+    },
+    {
+      "id": "pt-celpe-avancado-aprimorar",
+      "pt": "aprimorar",
+      "zh": "改进；完善",
+      "pos": "动词",
+      "tags": [
+        "政策建议"
+      ],
+      "example_pt": "O retorno dos usuários permite aprimorar o atendimento.",
+      "example_zh": "用户反馈有助于完善服务。"
+    },
+    {
+      "id": "pt-celpe-avancado-implementar",
+      "pt": "implementar",
+      "zh": "实施；落实",
+      "pos": "动词",
+      "tags": [
+        "政策建议"
+      ],
+      "example_pt": "O município vai implementar um novo sistema de coleta.",
+      "example_zh": "该市将实施一套新的收集系统。"
+    },
+    {
+      "id": "pt-celpe-avancado-avaliar",
+      "pt": "avaliar",
+      "zh": "评估；衡量",
+      "pos": "动词",
+      "tags": [
+        "方案评估"
+      ],
+      "example_pt": "É preciso avaliar tanto os custos quanto os benefícios.",
+      "example_zh": "既要评估成本，也要评估收益。"
+    },
+    {
+      "id": "pt-celpe-avancado-sustentar",
+      "pt": "sustentar",
+      "zh": "支持；为观点提供依据",
+      "pos": "动词",
+      "tags": [
+        "观点论证"
+      ],
+      "example_pt": "Os dados disponíveis não sustentam essa interpretação.",
+      "example_zh": "现有数据不足以支持这种解释。"
+    },
+    {
+      "id": "pt-celpe-avancado-contestar",
+      "pt": "contestar",
+      "zh": "质疑；反对",
+      "pos": "动词",
+      "tags": [
+        "观点论证"
+      ],
+      "example_pt": "Os pesquisadores contestam a conclusão do relatório.",
+      "example_zh": "研究人员对报告的结论提出质疑。"
+    },
+    {
+      "id": "pt-celpe-avancado-ponderar",
+      "pt": "ponderar",
+      "zh": "权衡；审慎考虑",
+      "pos": "动词",
+      "tags": [
+        "观点论证"
+      ],
+      "example_pt": "É necessário ponderar os efeitos de cada alternativa.",
+      "example_zh": "有必要权衡每种方案的影响。"
+    },
+    {
+      "id": "pt-celpe-avancado-corroborar",
+      "pt": "corroborar",
+      "zh": "佐证；进一步支持",
+      "pos": "动词",
+      "tags": [
+        "观点论证"
+      ],
+      "example_pt": "Os resultados corroboram a hipótese inicial.",
+      "example_zh": "结果佐证了最初的假设。"
+    },
+    {
+      "id": "pt-celpe-avancado-acarretar",
+      "pt": "acarretar",
+      "zh": "导致；引起",
+      "pos": "动词",
+      "tags": [
+        "因果论证"
+      ],
+      "example_pt": "A falta de manutenção pode acarretar custos maiores.",
+      "example_zh": "维护不足可能导致更高的成本。"
+    },
+    {
+      "id": "pt-celpe-avancado-decorrer-de",
+      "pt": "decorrer de",
+      "zh": "源于；由……引起",
+      "pos": "动词短语",
+      "tags": [
+        "因果论证"
+      ],
+      "example_pt": "A mudança decorre das novas necessidades dos usuários.",
+      "example_zh": "这项变化源于用户的新需求。"
+    },
+    {
+      "id": "pt-celpe-avancado-a-medida-que",
+      "pt": "à medida que",
+      "zh": "随着",
+      "pos": "连接表达",
+      "tags": [
+        "逻辑衔接"
+      ],
+      "example_pt": "À medida que o acesso aumenta, surgem novas demandas.",
+      "example_zh": "随着使用机会增加，新的需求也随之出现。"
+    },
+    {
+      "id": "pt-celpe-avancado-ainda-que",
+      "pt": "ainda que",
+      "zh": "即使；尽管",
+      "pos": "连接表达",
+      "tags": [
+        "逻辑衔接"
+      ],
+      "example_pt": "Ainda que os resultados sejam positivos, é preciso cautela.",
+      "example_zh": "即使结果积极，也需要谨慎。"
+    },
+    {
+      "id": "pt-celpe-avancado-nao-obstante",
+      "pt": "não obstante",
+      "zh": "然而；尽管如此",
+      "pos": "连接表达",
+      "tags": [
+        "逻辑衔接"
+      ],
+      "example_pt": "O projeto é ambicioso; não obstante, pode ser realizado em etapas.",
+      "example_zh": "这个项目目标宏大，不过可以分阶段实施。"
+    },
+    {
+      "id": "pt-celpe-avancado-em-contrapartida",
+      "pt": "em contrapartida",
+      "zh": "作为对应；另一方面",
+      "pos": "连接表达",
+      "tags": [
+        "逻辑衔接"
+      ],
+      "example_pt": "A medida reduz custos; em contrapartida, exige maior controle.",
+      "example_zh": "这项措施降低了成本，同时也要求更严格的管理。"
+    },
+    {
+      "id": "pt-celpe-avancado-tendo-em-vista",
+      "pt": "tendo em vista",
+      "zh": "考虑到；鉴于",
+      "pos": "固定表达",
+      "tags": [
+        "逻辑衔接"
+      ],
+      "example_pt": "Tendo em vista a procura, o prazo foi ampliado.",
+      "example_zh": "鉴于需求，期限被延长了。"
+    },
+    {
+      "id": "pt-celpe-avancado-sobretudo",
+      "pt": "sobretudo",
+      "zh": "尤其；主要",
+      "pos": "副词",
+      "tags": [
+        "重点表达"
+      ],
+      "example_pt": "A proposta beneficia sobretudo quem mora longe do centro.",
+      "example_zh": "这项提议尤其有利于住在远离市中心地区的人。"
+    },
+    {
+      "id": "pt-celpe-avancado-em-ultima-analise",
+      "pt": "em última análise",
+      "zh": "归根结底；最终分析起来",
+      "pos": "固定表达",
+      "tags": [
+        "总结表达"
+      ],
+      "example_pt": "Em última análise, o objetivo é melhorar a qualidade do serviço.",
+      "example_zh": "归根结底，目标是提高服务质量。"
+    },
+    {
+      "id": "pt-celpe-avancado-por-conseguinte",
+      "pt": "por conseguinte",
+      "zh": "因此；由此",
+      "pos": "连接表达",
+      "tags": [
+        "逻辑衔接"
+      ],
+      "example_pt": "A demanda aumentou; por conseguinte, será necessário ampliar a equipe.",
+      "example_zh": "需求增加了，因此有必要扩充团队。"
+    },
+    {
+      "id": "pt-celpe-avancado-em-consonancia-com",
+      "pt": "em consonância com",
+      "zh": "与……一致；符合",
+      "pos": "介词短语",
+      "tags": [
+        "正式表达"
+      ],
+      "example_pt": "A proposta está em consonância com os objetivos do programa.",
+      "example_zh": "这项提议符合该计划的目标。"
+    },
+    {
+      "id": "pt-celpe-avancado-no-que-diz-respeito-a",
+      "pt": "no que diz respeito a",
+      "zh": "就……而言；关于",
+      "pos": "固定表达",
+      "tags": [
+        "正式表达"
+      ],
+      "example_pt": "No que diz respeito ao acesso, ainda há desafios.",
+      "example_zh": "就使用机会而言，仍存在一些挑战。"
+    },
+    {
+      "id": "pt-celpe-avancado-partir-do-pressuposto-de-que",
+      "pt": "partir do pressuposto de que",
+      "zh": "以……为前提",
+      "pos": "动词短语",
+      "tags": [
+        "观点论证"
+      ],
+      "example_pt": "Não podemos partir do pressuposto de que todos têm internet.",
+      "example_zh": "我们不能以所有人都能上网为前提。"
+    },
+    {
+      "id": "pt-celpe-avancado-abrir-mao-de",
+      "pt": "abrir mão de",
+      "zh": "放弃；让出",
+      "pos": "动词短语",
+      "tags": [
+        "协商表达"
+      ],
+      "example_pt": "Não devemos abrir mão da qualidade para reduzir custos.",
+      "example_zh": "不应为了降低成本而放弃质量。"
+    }
+  ]
+}

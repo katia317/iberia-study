@@ -15,7 +15,9 @@ export function parseMorphology(entry, lang = "es") {
     if (/\bs\.?\s*f\b|\bsf\b/i.test(blob) || /\bf\.\b/.test(def)) {
       gender = gender === "m" ? "mf" : "f";
     }
-    if (/\bpl\b|\bplural\b/i.test(def)) number = "plural";
+    // A plural-only sense later in the entry does not make the headword plural.
+    const nounHeading = def.split(/\r?\n/).find((line) => /^\s*s\.\s*(?:[mf]|2\s*g[ée]n)\b/i.test(line)) || "";
+    if (/\bpl\b|\bplural\b/i.test(nounHeading)) number = "plural";
     if (/\bv\.t\b|\bvt\b/i.test(def)) pos.push("及物动词");
     if (/\bv\.i\b|\bvi\b/i.test(def)) pos.push("不及物动词");
     if (/\bv\.?\b/.test(def) && !pos.length) pos.push("动词");

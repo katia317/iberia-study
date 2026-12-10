@@ -6,9 +6,10 @@ import {
   buildHeadIndex,
   pluralCandidates,
   singularCandidates,
-} from "./morphology.js";
+} from "./morphology.js?v=3";
 import { conjugateEs, recognizeEs, renderConjugationEs, indexDictionaryVerbsEs } from "./conjugate-es.js";
 import { conjugatePt, recognizePt, renderConjugationPt, indexDictionaryVerbsPt } from "./conjugate-pt.js";
+import { renderDefinitionPt } from "./definition-pt.js";
 
 function normalize(text) {
   return String(text || "")
@@ -72,6 +73,14 @@ export function searchDictionary(entries, query, lang, options = {}) {
   return scored.slice(0, 60).map((s) => s.entry);
 }
 
+function collapseConjugation(description, table) {
+  if (!table) return "";
+  return `<details class="conj-disclosure">
+    <summary>${description}<span class="conj-disclosure-action" aria-hidden="true"></span></summary>
+    ${table}
+  </details>`;
+}
+
 export function analyzeQuery(query, lang, entries) {
   const q = String(query || "").trim();
   if (!q || /[\u4e00-\u9fff]/.test(q)) {
@@ -87,23 +96,23 @@ export function analyzeQuery(query, lang, entries) {
       const top = verbHits[0];
       const conj = conjugateEs(top.infinitive);
       noticeHtml = `
-        <div class="analysis-banner">
+        <span class="conj-description">
           <strong>动词变位识别：</strong>
           <span class="mono">${escapeHtml(q)}</span>
           → 不定式 <strong>${escapeHtml(top.infinitive)}</strong>
           · ${escapeHtml(top.tenseLabel)}
           ${top.person !== "—" ? "· " + escapeHtml(top.person) : ""}
           ${verbHits.length > 1 ? `<span class="hint">（另有 ${verbHits.length - 1} 种可能）</span>` : ""}
-        </div>`;
+        </span>`;
       conjugationHtml = renderConjugationEs(conj, q);
     } else if (/(ar|er|ir)$/i.test(q)) {
       const conj = conjugateEs(q.toLowerCase());
       if (conj) {
-        noticeHtml = `<div class="analysis-banner"><strong>动词变位表：</strong>${escapeHtml(q)}</div>`;
+        noticeHtml = `<span class="conj-description"><strong>动词变位表：</strong>${escapeHtml(q)}</span>`;
         conjugationHtml = renderConjugationEs(conj, q);
       }
     }
-    return { verbHits, conjugationHtml, noticeHtml };
+    return { verbHits, conjugationHtml: collapseConjugation(noticeHtml, conjugationHtml), noticeHtml: "" };
   }
 
   indexDictionaryVerbsPt(entries);
@@ -114,22 +123,22 @@ export function analyzeQuery(query, lang, entries) {
     const top = verbHits[0];
     const conj = conjugatePt(top.infinitive);
     noticeHtml = `
-      <div class="analysis-banner">
+      <span class="conj-description">
         <strong>动词变位识别：</strong>
         <span class="mono">${escapeHtml(q)}</span>
         → 不定式 <strong>${escapeHtml(top.infinitive)}</strong>
         · ${escapeHtml(top.tenseLabel)}
         ${top.person !== "—" ? "· " + escapeHtml(top.person) : ""}
-      </div>`;
+      </span>`;
     conjugationHtml = renderConjugationPt(conj, q);
   } else if (/(ar|er|ir)$/i.test(q)) {
     const conj = conjugatePt(q.toLowerCase());
     if (conj) {
-      noticeHtml = `<div class="analysis-banner"><strong>动词变位表：</strong>${escapeHtml(q)}</div>`;
+      noticeHtml = `<span class="conj-description"><strong>动词变位表：</strong>${escapeHtml(q)}</span>`;
       conjugationHtml = renderConjugationPt(conj, q);
     }
   }
-  return { verbHits, conjugationHtml, noticeHtml };
+  return { verbHits, conjugationHtml: collapseConjugation(noticeHtml, conjugationHtml), noticeHtml: "" };
 }
 
 export function renderEntry(entry, lang, index = null) {
@@ -165,27 +174,27 @@ export function renderEntry(entry, lang, index = null) {
     const isVerb = morph.pos.some((p) => p.includes("动词")) || /\b(vt|vi|vr|v\.t|v\.i)\b/i.test(entry.d || "");
     const conjBtn =
       isVerb && /(ar|er|ir)$/i.test(entry.h)
-        ? `<button type="button" class="btn btn-secondary conj-open" data-conj="${escapeHtml(entry.h)}" data-lang="${lang}">查看变位</button>`
+        ? `<button type="button" class="btn btn-secondary conj-open" aria-expanded="false" data-conj="${escapeHtml(entry.h)}" data-lang="${lang}">查看变位</button>`
         : "";
 
     return `
-      <article class="entry" data-head="${escapeHtml(entry.h)}">
+      <article class="entry ${lang === "pt" ? "entry-pt" : ""}" data-head="${escapeHtml(entry.h)}">
         <div class="entry-head">
-          <span class="entry-word">${escapeHtml(entry.h)}</span>
+          <h2 class="entry-word" lang="${lang}">${escapeHtml(entry.h)}</h2>
           ${genderBadge(morph)}
-          ${numberBadge(morph)}
-          ${posTags}
+          ${lang === "es" || morph.genderLabel ? numberBadge(morph) : ""}
+          ${lang === "es" ? posTags : ""}
         </div>
-        <div class="morph-row">
+        ${lang === "es" ? `<div class="morph-row">
           ${
             morph.genderLabel
               ? `<span>阴阳性：<strong>${morph.genderLabel}</strong>（${morph.gender === "mf" ? "m./f." : morph.gender + "."}）</span>`
               : ""
           }
           <span>数：<strong>${morph.numberLabel}</strong></span>
-        </div>
+        </div>` : ""}
+        ${lang === "pt" ? renderDefinitionPt(entry) : `<p class="entry-def">${escapeHtml(entry.d || "")}</p>`}
         ${relatedHtml ? `<div class="related-row">${relatedHtml}</div>` : ""}
-        <p class="entry-def">${escapeHtml(entry.d || "")}</p>
         ${conjBtn}
         <div class="conj-slot" hidden></div>
       </article>

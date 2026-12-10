@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Convert local MDX dictionaries into compact JSON for Iberia.
 
-Usage:
+Usage (install scripts/requirements.txt first):
   python3 scripts/convert_mdx.py
 """
 
@@ -54,11 +54,18 @@ def convert(src: Path, dest: Path, force_utf8: bool = False) -> int:
     mdx = load_mdx(src)
     # Some MDX headers claim UTF-16 while payload is UTF-8 (e.g. 红葡汉词典).
     enc = "utf-8" if force_utf8 else mdx._encoding
+    simplify = None
+    if force_utf8:
+        from simplify_pt_dictionary import simplify_definition
+
+        simplify = simplify_definition
     entries = []
     for k, v in mdx.items():
         key = k.decode(enc, errors="replace") if isinstance(k, bytes) else str(k)
         val = v.decode(enc, errors="replace") if isinstance(v, bytes) else str(v)
         text = strip_html(val)
+        if simplify:
+            text = simplify(text)
         if key and text:
             entries.append({"h": key, "d": text[:1200]})
     dest.write_text(json.dumps(entries, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

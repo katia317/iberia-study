@@ -1,0 +1,672 @@
+{
+  "lang": "pt",
+  "variant": "pt-BR",
+  "level": "intermediario-superior",
+  "level_name": "Intermediário Superior",
+  "title": "Celpe-Bras · 中高级词库",
+  "focus": "概括信息、比较方案，说明原因与结果。",
+  "curation": "本站按 Celpe-Bras 能力描述整理的备考精选词库，非官方指定词表。",
+  "source_url": "https://www.gov.br/inep/pt-br/relatorio-anual-de-atividades-e-gestao-do-inep-2025/avaliacoes-e-exames-educacionais/avaliacoes-exames-nacionais/celpe-bras",
+  "words": [
+    {
+      "id": "pt-celpe-intermediario-superior-acesso",
+      "pt": "acesso",
+      "zh": "接触或使用的机会；通道",
+      "pos": "阳性名词",
+      "tags": [
+        "社会议题"
+      ],
+      "example_pt": "O projeto amplia o acesso à cultura na periferia.",
+      "example_zh": "该项目增加了城市外围居民接触文化的机会。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-acessibilidade",
+      "pt": "acessibilidade",
+      "zh": "无障碍条件；可及性",
+      "pos": "阴性名词",
+      "tags": [
+        "社会议题"
+      ],
+      "example_pt": "O museu precisa melhorar a acessibilidade.",
+      "example_zh": "这座博物馆需要改善无障碍条件。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-desigualdade",
+      "pt": "desigualdade",
+      "zh": "不平等；差距",
+      "pos": "阴性名词",
+      "tags": [
+        "社会议题"
+      ],
+      "example_pt": "A desigualdade afeta o acesso à educação.",
+      "example_zh": "不平等影响人们获得教育的机会。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-sustentabilidade",
+      "pt": "sustentabilidade",
+      "zh": "可持续性",
+      "pos": "阴性名词",
+      "tags": [
+        "环境"
+      ],
+      "example_pt": "A empresa apresentou um plano de sustentabilidade.",
+      "example_zh": "这家公司提出了一项可持续发展计划。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-mobilidade-urbana",
+      "pt": "mobilidade urbana",
+      "zh": "城市交通出行",
+      "pos": "名词短语",
+      "tags": [
+        "城市议题"
+      ],
+      "example_pt": "As ciclovias ajudam a melhorar a mobilidade urbana.",
+      "example_zh": "自行车道有助于改善城市交通出行。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-saneamento-basico",
+      "pt": "saneamento básico",
+      "zh": "基本公共卫生设施",
+      "pos": "名词短语",
+      "tags": [
+        "城市议题"
+      ],
+      "example_pt": "O saneamento básico inclui o tratamento de esgoto.",
+      "example_zh": "基本公共卫生设施包括污水处理设施。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-qualidade-de-vida",
+      "pt": "qualidade de vida",
+      "zh": "生活质量",
+      "pos": "名词短语",
+      "tags": [
+        "健康与生活"
+      ],
+      "example_pt": "Áreas verdes contribuem para a qualidade de vida.",
+      "example_zh": "绿地有助于提高生活质量。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-bem-estar",
+      "pt": "bem-estar",
+      "zh": "身心健康；福祉",
+      "pos": "阳性名词",
+      "tags": [
+        "健康与生活"
+      ],
+      "example_pt": "O descanso é importante para o bem-estar.",
+      "example_zh": "休息对身心健康很重要。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-renda",
+      "pt": "renda",
+      "zh": "收入",
+      "pos": "阴性名词",
+      "tags": [
+        "经济生活"
+      ],
+      "example_pt": "O programa atende famílias de baixa renda.",
+      "example_zh": "该计划面向低收入家庭。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-custo-de-vida",
+      "pt": "custo de vida",
+      "zh": "生活成本",
+      "pos": "名词短语",
+      "tags": [
+        "经济生活"
+      ],
+      "example_pt": "O custo de vida aumentou nas grandes cidades.",
+      "example_zh": "大城市的生活成本上升了。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-empregabilidade",
+      "pt": "empregabilidade",
+      "zh": "就业能力；获得工作的可能性",
+      "pos": "阴性名词",
+      "tags": [
+        "职场教育"
+      ],
+      "example_pt": "A formação técnica pode aumentar a empregabilidade.",
+      "example_zh": "技术教育可以提高就业能力。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-formacao-profissional",
+      "pt": "formação profissional",
+      "zh": "职业教育；专业培养",
+      "pos": "名词短语",
+      "tags": [
+        "职场教育"
+      ],
+      "example_pt": "A formação profissional deve acompanhar as mudanças do mercado.",
+      "example_zh": "职业教育应跟上市场变化。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-capacitacao",
+      "pt": "capacitação",
+      "zh": "培训；能力培养",
+      "pos": "阴性名词",
+      "tags": [
+        "职场教育"
+      ],
+      "example_pt": "Os funcionários participaram de uma capacitação.",
+      "example_zh": "员工们参加了一次培训。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-inclusao",
+      "pt": "inclusão",
+      "zh": "包容；融入",
+      "pos": "阴性名词",
+      "tags": [
+        "社会议题"
+      ],
+      "example_pt": "A inclusão digital depende de acesso e orientação.",
+      "example_zh": "数字融入需要使用条件和指导。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-diversidade",
+      "pt": "diversidade",
+      "zh": "多样性",
+      "pos": "阴性名词",
+      "tags": [
+        "社会议题"
+      ],
+      "example_pt": "A escola valoriza a diversidade cultural dos alunos.",
+      "example_zh": "学校重视学生的文化多样性。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-preconceito",
+      "pt": "preconceito",
+      "zh": "偏见",
+      "pos": "阳性名词",
+      "tags": [
+        "社会议题"
+      ],
+      "example_pt": "A campanha promove o diálogo para combater o preconceito.",
+      "example_zh": "这项宣传活动通过促进对话来反对偏见。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-violencia",
+      "pt": "violência",
+      "zh": "暴力",
+      "pos": "阴性名词",
+      "tags": [
+        "社会议题"
+      ],
+      "example_pt": "O relatório discute formas de prevenir a violência.",
+      "example_zh": "这份报告讨论了预防暴力的方法。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-participacao-social",
+      "pt": "participação social",
+      "zh": "社会参与；公众参与",
+      "pos": "名词短语",
+      "tags": [
+        "社会议题"
+      ],
+      "example_pt": "As reuniões incentivam a participação social.",
+      "example_zh": "这些会议鼓励公众参与。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-conscientizacao",
+      "pt": "conscientização",
+      "zh": "意识培养；提高认识",
+      "pos": "阴性名词",
+      "tags": [
+        "环境"
+      ],
+      "example_pt": "A conscientização ajuda a reduzir o desperdício.",
+      "example_zh": "提高认识有助于减少浪费。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-iniciativa",
+      "pt": "iniciativa",
+      "zh": "倡议；主动行动",
+      "pos": "阴性名词",
+      "tags": [
+        "社会行动"
+      ],
+      "example_pt": "A iniciativa surgiu de uma associação de moradores.",
+      "example_zh": "这项倡议由一个居民协会发起。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-levantamento",
+      "pt": "levantamento",
+      "zh": "调查；资料收集",
+      "pos": "阳性名词",
+      "tags": [
+        "信息概括"
+      ],
+      "example_pt": "O levantamento reuniu informações sobre o transporte.",
+      "example_zh": "这项调查收集了有关交通的信息。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-pesquisa-de-opiniao",
+      "pt": "pesquisa de opinião",
+      "zh": "民意调查",
+      "pos": "名词短语",
+      "tags": [
+        "信息概括"
+      ],
+      "example_pt": "A pesquisa de opinião ouviu moradores de vários bairros.",
+      "example_zh": "这项民意调查采访了多个社区的居民。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-dado",
+      "pt": "dado",
+      "zh": "数据；资料",
+      "pos": "阳性名词",
+      "tags": [
+        "信息概括"
+      ],
+      "example_pt": "Os dados mostram uma mudança nos hábitos de consumo.",
+      "example_zh": "数据显示消费习惯发生了变化。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-percentual",
+      "pt": "percentual",
+      "zh": "百分比",
+      "pos": "阳性名词",
+      "tags": [
+        "信息概括"
+      ],
+      "example_pt": "O percentual de usuários aumentou neste ano.",
+      "example_zh": "今年使用者的比例上升了。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-tendencia",
+      "pt": "tendência",
+      "zh": "趋势；倾向",
+      "pos": "阴性名词",
+      "tags": [
+        "信息概括"
+      ],
+      "example_pt": "A tendência é que mais pessoas usem a bicicleta.",
+      "example_zh": "趋势是将有更多人骑自行车。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-aumento",
+      "pt": "aumento",
+      "zh": "增长；增加",
+      "pos": "阳性名词",
+      "tags": [
+        "信息概括"
+      ],
+      "example_pt": "Houve um aumento na procura por cursos gratuitos.",
+      "example_zh": "对免费课程的需求有所增长。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-queda",
+      "pt": "queda",
+      "zh": "下降；减少",
+      "pos": "阴性名词",
+      "tags": [
+        "信息概括"
+      ],
+      "example_pt": "O gráfico indica uma queda no consumo de água.",
+      "example_zh": "图表显示用水量下降了。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-estimativa",
+      "pt": "estimativa",
+      "zh": "估计；估算",
+      "pos": "阴性名词",
+      "tags": [
+        "信息概括"
+      ],
+      "example_pt": "A estimativa foi calculada com base nos dados disponíveis.",
+      "example_zh": "这项估计根据现有数据计算得出。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-alcance",
+      "pt": "alcance",
+      "zh": "覆盖范围；影响范围",
+      "pos": "阳性名词",
+      "tags": [
+        "信息概括"
+      ],
+      "example_pt": "As redes sociais ampliaram o alcance da campanha.",
+      "example_zh": "社交媒体扩大了宣传活动的覆盖范围。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-beneficio",
+      "pt": "benefício",
+      "zh": "益处；福利",
+      "pos": "阳性名词",
+      "tags": [
+        "方案比较"
+      ],
+      "example_pt": "Um dos benefícios da medida é a economia de tempo.",
+      "example_zh": "这项措施的一个好处是节省时间。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-limitacao",
+      "pt": "limitação",
+      "zh": "局限；限制",
+      "pos": "阴性名词",
+      "tags": [
+        "方案比较"
+      ],
+      "example_pt": "A proposta tem vantagens, mas também apresenta limitações.",
+      "example_zh": "这项提议有优点，但也存在局限。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-consequencia",
+      "pt": "consequência",
+      "zh": "结果；后果",
+      "pos": "阴性名词",
+      "tags": [
+        "因果说明"
+      ],
+      "example_pt": "O atraso foi uma consequência da falta de planejamento.",
+      "example_zh": "延误是缺乏规划造成的结果。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-impacto",
+      "pt": "impacto",
+      "zh": "影响；冲击",
+      "pos": "阳性名词",
+      "tags": [
+        "因果说明"
+      ],
+      "example_pt": "É preciso considerar o impacto da obra no bairro.",
+      "example_zh": "需要考虑工程对社区的影响。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-prioridade",
+      "pt": "prioridade",
+      "zh": "优先事项",
+      "pos": "阴性名词",
+      "tags": [
+        "方案比较"
+      ],
+      "example_pt": "A melhoria das escolas deve ser uma prioridade.",
+      "example_zh": "改善学校条件应成为优先事项。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-alternativa",
+      "pt": "alternativa",
+      "zh": "替代方案；可选办法",
+      "pos": "阴性名词",
+      "tags": [
+        "方案比较"
+      ],
+      "example_pt": "O trabalho remoto pode ser uma alternativa para algumas equipes.",
+      "example_zh": "远程工作可以成为某些团队的一种选择。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-demanda",
+      "pt": "demanda",
+      "zh": "需求；诉求",
+      "pos": "阴性名词",
+      "tags": [
+        "方案比较"
+      ],
+      "example_pt": "A demanda por transporte aumenta nos horários de pico.",
+      "example_zh": "高峰时段的交通需求会增加。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-recurso",
+      "pt": "recurso",
+      "zh": "资源；手段",
+      "pos": "阳性名词",
+      "tags": [
+        "方案比较"
+      ],
+      "example_pt": "A escola precisa de recursos para renovar a biblioteca.",
+      "example_zh": "学校需要资源来更新图书馆。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-incentivo",
+      "pt": "incentivo",
+      "zh": "激励；鼓励措施",
+      "pos": "阳性名词",
+      "tags": [
+        "社会行动"
+      ],
+      "example_pt": "O desconto funciona como incentivo ao uso do transporte público.",
+      "example_zh": "折扣可以鼓励使用公共交通。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-ampliar",
+      "pt": "ampliar",
+      "zh": "扩大；拓展",
+      "pos": "动词",
+      "tags": [
+        "方案表达"
+      ],
+      "example_pt": "A prefeitura pretende ampliar o horário de atendimento.",
+      "example_zh": "市政府打算延长服务时间。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-reduzir",
+      "pt": "reduzir",
+      "zh": "减少；降低",
+      "pos": "动词",
+      "tags": [
+        "方案表达"
+      ],
+      "example_pt": "A proposta busca reduzir o tempo de espera.",
+      "example_zh": "这项提议旨在缩短等待时间。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-incentivar",
+      "pt": "incentivar",
+      "zh": "鼓励；促进",
+      "pos": "动词",
+      "tags": [
+        "方案表达"
+      ],
+      "example_pt": "A campanha quer incentivar a leitura entre os jovens.",
+      "example_zh": "这项宣传活动希望鼓励年轻人阅读。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-viabilizar",
+      "pt": "viabilizar",
+      "zh": "使可行；使能够实施",
+      "pos": "动词",
+      "tags": [
+        "方案表达"
+      ],
+      "example_pt": "A parceria pode viabilizar novas atividades culturais.",
+      "example_zh": "这项合作可能使新的文化活动得以开展。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-destacar",
+      "pt": "destacar",
+      "zh": "强调；突出",
+      "pos": "动词",
+      "tags": [
+        "信息转述"
+      ],
+      "example_pt": "A autora destaca a importância da participação dos moradores.",
+      "example_zh": "作者强调了居民参与的重要性。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-comparar",
+      "pt": "comparar",
+      "zh": "比较",
+      "pos": "动词",
+      "tags": [
+        "信息转述"
+      ],
+      "example_pt": "O texto compara duas formas de organizar o trabalho.",
+      "example_zh": "文章比较了两种组织工作的方式。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-justificar",
+      "pt": "justificar",
+      "zh": "说明理由；论证合理性",
+      "pos": "动词",
+      "tags": [
+        "观点表达"
+      ],
+      "example_pt": "É importante justificar a escolha de uma solução.",
+      "example_zh": "说明选择某个解决方案的理由很重要。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-propor",
+      "pt": "propor",
+      "zh": "提出；提议",
+      "pos": "动词",
+      "tags": [
+        "方案表达"
+      ],
+      "example_pt": "Os estudantes propuseram uma feira de troca de livros.",
+      "example_zh": "学生们提议举办图书交换活动。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-reivindicar",
+      "pt": "reivindicar",
+      "zh": "要求；争取",
+      "pos": "动词",
+      "tags": [
+        "社会行动"
+      ],
+      "example_pt": "Os moradores reivindicam melhorias no transporte.",
+      "example_zh": "居民们要求改善交通。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-conciliar",
+      "pt": "conciliar",
+      "zh": "兼顾；协调",
+      "pos": "动词",
+      "tags": [
+        "职场教育"
+      ],
+      "example_pt": "Muitos estudantes precisam conciliar estudo e trabalho.",
+      "example_zh": "许多学生需要兼顾学习和工作。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-contribuir-para",
+      "pt": "contribuir para",
+      "zh": "有助于；为……作出贡献",
+      "pos": "动词短语",
+      "tags": [
+        "因果说明"
+      ],
+      "example_pt": "O diálogo contribui para resolver os conflitos.",
+      "example_zh": "对话有助于解决冲突。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-levar-em-conta",
+      "pt": "levar em conta",
+      "zh": "考虑到",
+      "pos": "动词短语",
+      "tags": [
+        "观点表达"
+      ],
+      "example_pt": "A decisão deve levar em conta as necessidades dos usuários.",
+      "example_zh": "这项决定应考虑使用者的需求。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-por-outro-lado",
+      "pt": "por outro lado",
+      "zh": "另一方面",
+      "pos": "连接表达",
+      "tags": [
+        "方案比较"
+      ],
+      "example_pt": "A medida reduz custos; por outro lado, exige mais organização.",
+      "example_zh": "这项措施降低了成本，另一方面也要求更好的组织。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-no-entanto",
+      "pt": "no entanto",
+      "zh": "然而；不过",
+      "pos": "连接表达",
+      "tags": [
+        "方案比较"
+      ],
+      "example_pt": "O serviço é gratuito; no entanto, há poucas vagas.",
+      "example_zh": "这项服务免费，不过名额很少。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-por-exemplo",
+      "pt": "por exemplo",
+      "zh": "例如",
+      "pos": "连接表达",
+      "tags": [
+        "观点表达"
+      ],
+      "example_pt": "Há alternativas simples, por exemplo, compartilhar materiais.",
+      "example_zh": "有一些简单的替代办法，例如共享材料。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-ou-seja",
+      "pt": "ou seja",
+      "zh": "也就是说",
+      "pos": "连接表达",
+      "tags": [
+        "信息转述"
+      ],
+      "example_pt": "O prazo é de duas semanas, ou seja, catorze dias.",
+      "example_zh": "期限是两周，也就是十四天。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-uma-vez-que",
+      "pt": "uma vez que",
+      "zh": "因为；既然",
+      "pos": "连接表达",
+      "tags": [
+        "因果说明"
+      ],
+      "example_pt": "A reunião foi adiada, uma vez que faltavam informações.",
+      "example_zh": "由于信息不全，会议被推迟了。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-a-fim-de",
+      "pt": "a fim de",
+      "zh": "为了；以便",
+      "pos": "介词短语",
+      "tags": [
+        "目的说明"
+      ],
+      "example_pt": "O formulário foi simplificado a fim de facilitar o cadastro.",
+      "example_zh": "简化表格是为了方便登记。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-em-relacao-a",
+      "pt": "em relação a",
+      "zh": "关于；相对于",
+      "pos": "介词短语",
+      "tags": [
+        "方案比较"
+      ],
+      "example_pt": "Em relação ao ano passado, houve uma melhora no atendimento.",
+      "example_zh": "与去年相比，服务有所改善。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-a-longo-prazo",
+      "pt": "a longo prazo",
+      "zh": "从长远来看",
+      "pos": "固定表达",
+      "tags": [
+        "方案比较"
+      ],
+      "example_pt": "A longo prazo, investir em educação beneficia toda a sociedade.",
+      "example_zh": "从长远来看，投资教育会使整个社会受益。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-em-geral",
+      "pt": "em geral",
+      "zh": "一般来说；总体上",
+      "pos": "固定表达",
+      "tags": [
+        "信息概括"
+      ],
+      "example_pt": "Em geral, os participantes avaliaram bem o projeto.",
+      "example_zh": "总体上，参与者对项目评价良好。"
+    },
+    {
+      "id": "pt-celpe-intermediario-superior-ao-contrario-de",
+      "pt": "ao contrário de",
+      "zh": "与……相反",
+      "pos": "介词短语",
+      "tags": [
+        "方案比较"
+      ],
+      "example_pt": "Ao contrário do que se esperava, a procura aumentou.",
+      "example_zh": "与预期相反，需求增加了。"
+    }
+  ]
+}

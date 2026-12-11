@@ -6,7 +6,7 @@
   "title": "Celpe-Bras · 超高级词库",
   "focus": "细化立场、把握语域，用更精确的词汇处理让步与反驳。",
   "curation": "本站按 Celpe-Bras 能力描述整理的备考精选词库，非官方指定词表。",
-  "source_url": "https://www.gov.br/inep/pt-br/relatorio-anual-de-atividades-e-gestao-do-inep-2025/avaliacoes-e-exames-educacionais/avaliacoes-exames-nacionais/celpe-bras",
+  "source_url": "https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes-1/certificado-de-proficiencia-em-lingua-portuguesa-para-estrangeiros-celpe-bras",
   "words": [
     {
       "id": "pt-celpe-avancado-superior-nuance",
@@ -17,7 +17,8 @@
         "表达分寸"
       ],
       "example_pt": "A tradução deve preservar as nuances do argumento.",
-      "example_zh": "翻译应保留论证中的细微差别。"
+      "example_zh": "翻译应保留论证中的细微差别。",
+      "collocation": "A tradução deve preservar as nuances do argumento."
     },
     {
       "id": "pt-celpe-avancado-superior-ressalva",
@@ -28,7 +29,8 @@
         "表达分寸"
       ],
       "example_pt": "Concordo com a proposta, mas faço uma ressalva quanto ao prazo.",
-      "example_zh": "我赞成这项提议，但对期限保留意见。"
+      "example_zh": "我赞成这项提议，但对期限保留意见。",
+      "collocation": "Concordo com a proposta, mas faço uma ressalva quanto ao prazo."
     },
     {
       "id": "pt-celpe-avancado-superior-ambiguidade",
@@ -39,7 +41,8 @@
         "文本表达"
       ],
       "example_pt": "A escolha de palavras pode gerar ambiguidade.",
-      "example_zh": "用词选择可能产生歧义。"
+      "example_zh": "用词选择可能产生歧义。",
+      "collocation": "A escolha de palavras pode gerar ambiguidade."
     },
     {
       "id": "pt-celpe-avancado-superior-implicito",
@@ -50,7 +53,8 @@
         "文本表达"
       ],
       "example_pt": "Há um pressuposto implícito nessa afirmação.",
-      "example_zh": "这个说法中有一个隐含的前提。"
+      "example_zh": "这个说法中有一个隐含的前提。",
+      "collocation": "Há um pressuposto implícito nessa afirmação."
     },
     {
       "id": "pt-celpe-avancado-superior-subjacente",
@@ -61,7 +65,8 @@
         "观点分析"
       ],
       "example_pt": "O texto revela uma preocupação subjacente com a desigualdade.",
-      "example_zh": "文章透露出对不平等的深层担忧。"
+      "example_zh": "文章透露出对不平等的深层担忧。",
+      "collocation": "O texto revela uma preocupação subjacente com a desigualdade."
     },
     {
       "id": "pt-celpe-avancado-superior-paradoxo",
@@ -72,7 +77,8 @@
         "观点分析"
       ],
       "example_pt": "O artigo explora o paradoxo de estar conectado e sentir-se só.",
-      "example_zh": "文章探讨了保持联络却感到孤独这一看似矛盾的现象。"
+      "example_zh": "文章探讨了保持联络却感到孤独这一看似矛盾的现象。",
+      "collocation": "O artigo explora o paradoxo de estar conectado e sentir-se só."
     },
     {
       "id": "pt-celpe-avancado-superior-controversia",
@@ -83,7 +89,8 @@
         "观点分析"
       ],
       "example_pt": "A controvérsia envolve interpretações distintas dos mesmos dados.",
-      "example_zh": "这场争议涉及对同一组数据的不同解释。"
+      "example_zh": "这场争议涉及对同一组数据的不同解释。",
+      "collocation": "A controvérsia envolve interpretações distintas dos mesmos dados."
     },
     {
       "id": "pt-celpe-avancado-superior-dilema",
@@ -94,7 +101,8 @@
         "观点分析"
       ],
       "example_pt": "O gestor enfrenta o dilema entre agir rápido e ampliar o debate.",
-      "example_zh": "管理者面临迅速行动与扩大讨论之间的两难选择。"
+      "example_zh": "管理者面临迅速行动与扩大讨论之间的两难选择。",
+      "collocation": "O gestor enfrenta o dilema entre agir rápido e ampliar o debate."
     },
     {
       "id": "pt-celpe-avancado-superior-conjuntura",
@@ -105,7 +113,8 @@
         "社会分析"
       ],
       "example_pt": "A proposta precisa ser entendida à luz da conjuntura atual.",
-      "example_zh": "需要结合当前形势理解这项提议。"
+      "example_zh": "需要结合当前形势理解这项提议。",
+      "collocation": "A proposta precisa ser entendida à luz da conjuntura atual."
     },
     {
       "id": "pt-celpe-avancado-superior-disparidade",
@@ -116,7 +125,8 @@
         "社会分析"
       ],
       "example_pt": "O estudo destaca a disparidade entre as regiões.",
-      "example_zh": "研究突出了地区之间的明显差距。"
+      "example_zh": "研究突出了地区之间的明显差距。",
+      "collocation": "O estudo destaca a disparidade entre as regiões."
     },
     {
       "id": "pt-celpe-avancado-superior-assimetria",
@@ -127,7 +137,8 @@
         "社会分析"
       ],
       "example_pt": "A assimetria de informações dificulta a negociação.",
-      "example_zh": "信息不对称增加了谈判难度。"
+      "example_zh": "信息不对称增加了谈判难度。",
+      "collocation": "A assimetria de informações dificulta a negociação."
     },
     {
       "id": "pt-celpe-avancado-superior-entrave",
@@ -138,7 +149,8 @@
         "方案分析"
       ],
       "example_pt": "A falta de coordenação é um entrave à execução do projeto.",
-      "example_zh": "缺乏协调是项目实施的一大障碍。"
+      "example_zh": "缺乏协调是项目实施的一大障碍。",
+      "collocation": "A falta de coordenação é um entrave à execução do projeto."
     },
     {
       "id": "pt-celpe-avancado-superior-empecilho",
@@ -149,7 +161,8 @@
         "方案分析"
       ],
       "example_pt": "O horário não deve se tornar um empecilho à participação.",
-      "example_zh": "时间安排不应成为参与的障碍。"
+      "example_zh": "时间安排不应成为参与的障碍。",
+      "collocation": "O horário não deve se tornar um empecilho à participação."
     },
     {
       "id": "pt-celpe-avancado-superior-lacuna",
@@ -160,7 +173,8 @@
         "文本分析"
       ],
       "example_pt": "O relatório aponta uma lacuna na formação dos profissionais.",
-      "example_zh": "报告指出了专业人员培养中的一处缺漏。"
+      "example_zh": "报告指出了专业人员培养中的一处缺漏。",
+      "collocation": "O relatório aponta uma lacuna na formação dos profissionais."
     },
     {
       "id": "pt-celpe-avancado-superior-onus",
@@ -171,7 +185,8 @@
         "正式表达"
       ],
       "example_pt": "A proposta distribui o ônus da mudança entre os envolvidos.",
-      "example_zh": "这项提议将变革的负担分配给有关各方。"
+      "example_zh": "这项提议将变革的负担分配给有关各方。",
+      "collocation": "A proposta distribui o ônus da mudança entre os envolvidos."
     },
     {
       "id": "pt-celpe-avancado-superior-prerrogativa",
@@ -182,7 +197,8 @@
         "正式表达"
       ],
       "example_pt": "A autonomia é uma prerrogativa que implica responsabilidade.",
-      "example_zh": "自主权是一项伴随责任的特定权限。"
+      "example_zh": "自主权是一项伴随责任的特定权限。",
+      "collocation": "A autonomia é uma prerrogativa que implica responsabilidade."
     },
     {
       "id": "pt-celpe-avancado-superior-salvaguarda",
@@ -193,7 +209,8 @@
         "正式表达"
       ],
       "example_pt": "O projeto prevê salvaguardas para proteger os dados pessoais.",
-      "example_zh": "项目设有保护个人数据的保障措施。"
+      "example_zh": "项目设有保护个人数据的保障措施。",
+      "collocation": "O projeto prevê salvaguardas para proteger os dados pessoais."
     },
     {
       "id": "pt-celpe-avancado-superior-idoneidade",
@@ -204,7 +221,8 @@
         "正式表达"
       ],
       "example_pt": "A idoneidade das fontes é essencial para a credibilidade do texto.",
-      "example_zh": "来源的可靠性对文章的可信度至关重要。"
+      "example_zh": "来源的可靠性对文章的可信度至关重要。",
+      "collocation": "A idoneidade das fontes é essencial para a credibilidade do texto."
     },
     {
       "id": "pt-celpe-avancado-superior-isonomia",
@@ -215,7 +233,8 @@
         "正式表达"
       ],
       "example_pt": "O processo deve respeitar a isonomia entre os participantes.",
-      "example_zh": "程序应尊重对参与者的同等对待。"
+      "example_zh": "程序应尊重对参与者的同等对待。",
+      "collocation": "O processo deve respeitar a isonomia entre os participantes."
     },
     {
       "id": "pt-celpe-avancado-superior-impessoalidade",
@@ -226,7 +245,8 @@
         "正式表达"
       ],
       "example_pt": "A impessoalidade exige critérios públicos e objetivos.",
-      "example_zh": "不徇私情要求公开而客观的标准。"
+      "example_zh": "不徇私情要求公开而客观的标准。",
+      "collocation": "A impessoalidade exige critérios públicos e objetivos."
     },
     {
       "id": "pt-celpe-avancado-superior-arbitrariedade",
@@ -237,7 +257,8 @@
         "社会分析"
       ],
       "example_pt": "Regras claras reduzem o risco de arbitrariedade.",
-      "example_zh": "明确的规则可以降低专断的风险。"
+      "example_zh": "明确的规则可以降低专断的风险。",
+      "collocation": "Regras claras reduzem o risco de arbitrariedade."
     },
     {
       "id": "pt-celpe-avancado-superior-omissao",
@@ -248,7 +269,8 @@
         "社会分析"
       ],
       "example_pt": "A omissão de informações compromete a análise.",
-      "example_zh": "遗漏信息会影响分析的可靠性。"
+      "example_zh": "遗漏信息会影响分析的可靠性。",
+      "collocation": "A omissão de informações compromete a análise."
     },
     {
       "id": "pt-celpe-avancado-superior-contrapartida",
@@ -259,7 +281,8 @@
         "协商表达"
       ],
       "example_pt": "A parceria prevê uma contrapartida para a comunidade.",
-      "example_zh": "这项合作规定了对社区的相应回报。"
+      "example_zh": "这项合作规定了对社区的相应回报。",
+      "collocation": "A parceria prevê uma contrapartida para a comunidade."
     },
     {
       "id": "pt-celpe-avancado-superior-externalidade",
@@ -270,7 +293,8 @@
         "社会分析"
       ],
       "example_pt": "A poluição é uma externalidade negativa da atividade produtiva.",
-      "example_zh": "污染是生产活动的一种负外部性。"
+      "example_zh": "污染是生产活动的一种负外部性。",
+      "collocation": "A poluição é uma externalidade negativa da atividade produtiva."
     },
     {
       "id": "pt-celpe-avancado-superior-perenidade",
@@ -281,7 +305,8 @@
         "方案分析"
       ],
       "example_pt": "O financiamento estável favorece a perenidade do programa.",
-      "example_zh": "稳定的资金支持有利于计划的持续运行。"
+      "example_zh": "稳定的资金支持有利于计划的持续运行。",
+      "collocation": "O financiamento estável favorece a perenidade do programa."
     },
     {
       "id": "pt-celpe-avancado-superior-resiliencia",
@@ -292,7 +317,8 @@
         "社会分析"
       ],
       "example_pt": "A cooperação fortalece a resiliência das comunidades.",
-      "example_zh": "合作可以增强社区的韧性。"
+      "example_zh": "合作可以增强社区的韧性。",
+      "collocation": "A cooperação fortalece a resiliência das comunidades."
     },
     {
       "id": "pt-celpe-avancado-superior-interdependencia",
@@ -303,7 +329,8 @@
         "社会分析"
       ],
       "example_pt": "A crise evidenciou a interdependência entre os setores.",
-      "example_zh": "危机凸显了各部门之间的相互依存。"
+      "example_zh": "危机凸显了各部门之间的相互依存。",
+      "collocation": "A crise evidenciou a interdependência entre os setores."
     },
     {
       "id": "pt-celpe-avancado-superior-incongruencia",
@@ -314,7 +341,8 @@
         "文本分析"
       ],
       "example_pt": "Há uma incongruência entre o diagnóstico e a solução proposta.",
-      "example_zh": "问题诊断与提出的解决办法之间存在不一致。"
+      "example_zh": "问题诊断与提出的解决办法之间存在不一致。",
+      "collocation": "Há uma incongruência entre o diagnóstico e a solução proposta."
     },
     {
       "id": "pt-celpe-avancado-superior-retorica",
@@ -325,7 +353,8 @@
         "文本分析"
       ],
       "example_pt": "É preciso distinguir a retórica das medidas efetivamente adotadas.",
-      "example_zh": "需要区分言辞与实际采取的措施。"
+      "example_zh": "需要区分言辞与实际采取的措施。",
+      "collocation": "É preciso distinguir a retórica das medidas efetivamente adotadas."
     },
     {
       "id": "pt-celpe-avancado-superior-verossimilhanca",
@@ -336,7 +365,8 @@
         "文本分析"
       ],
       "example_pt": "Os detalhes conferem verossimilhança ao relato.",
-      "example_zh": "这些细节使叙述更显真实可信。"
+      "example_zh": "这些细节使叙述更显真实可信。",
+      "collocation": "Os detalhes conferem verossimilhança ao relato."
     },
     {
       "id": "pt-celpe-avancado-superior-discernimento",
@@ -347,7 +377,8 @@
         "表达分寸"
       ],
       "example_pt": "O leitor precisa de discernimento para avaliar as fontes.",
-      "example_zh": "读者需要判断能力来评估来源。"
+      "example_zh": "读者需要判断能力来评估来源。",
+      "collocation": "O leitor precisa de discernimento para avaliar as fontes."
     },
     {
       "id": "pt-celpe-avancado-superior-proporcionalidade",
@@ -358,7 +389,8 @@
         "方案分析"
       ],
       "example_pt": "A análise deve considerar a proporcionalidade entre custos e benefícios.",
-      "example_zh": "分析应考虑成本与收益是否相称。"
+      "example_zh": "分析应考虑成本与收益是否相称。",
+      "collocation": "A análise deve considerar a proporcionalidade entre custos e benefícios."
     },
     {
       "id": "pt-celpe-avancado-superior-elucidar",
@@ -369,7 +401,8 @@
         "精确表达"
       ],
       "example_pt": "Os exemplos ajudam a elucidar o conceito.",
-      "example_zh": "这些例子有助于阐明概念。"
+      "example_zh": "这些例子有助于阐明概念。",
+      "collocation": "Os exemplos ajudam a elucidar o conceito."
     },
     {
       "id": "pt-celpe-avancado-superior-problematizar",
@@ -380,7 +413,8 @@
         "观点分析"
       ],
       "example_pt": "O ensaio procura problematizar a ideia de progresso ilimitado.",
-      "example_zh": "这篇论说文试图对无限进步的观念提出批判性疑问。"
+      "example_zh": "这篇论说文试图对无限进步的观念提出批判性疑问。",
+      "collocation": "O ensaio procura problematizar a ideia de progresso ilimitado."
     },
     {
       "id": "pt-celpe-avancado-superior-relativizar",
@@ -391,7 +425,8 @@
         "表达分寸"
       ],
       "example_pt": "Os resultados exigem relativizar a conclusão inicial.",
-      "example_zh": "这些结果要求我们避免将最初的结论绝对化。"
+      "example_zh": "这些结果要求我们避免将最初的结论绝对化。",
+      "collocation": "Os resultados exigem relativizar a conclusão inicial."
     },
     {
       "id": "pt-celpe-avancado-superior-refutar",
@@ -402,7 +437,8 @@
         "精确表达"
       ],
       "example_pt": "Para refutar a tese, é necessário examinar seus fundamentos.",
-      "example_zh": "要驳斥这个论点，就需要审视其依据。"
+      "example_zh": "要驳斥这个论点，就需要审视其依据。",
+      "collocation": "Para refutar a tese, é necessário examinar seus fundamentos."
     },
     {
       "id": "pt-celpe-avancado-superior-ressalvar",
@@ -413,7 +449,8 @@
         "表达分寸"
       ],
       "example_pt": "Cabe ressalvar que os dados se referem a um período específico.",
-      "example_zh": "需要说明的是，这些数据对应的是某一特定时期。"
+      "example_zh": "需要说明的是，这些数据对应的是某一特定时期。",
+      "collocation": "Cabe ressalvar que os dados se referem a um período específico."
     },
     {
       "id": "pt-celpe-avancado-superior-salientar",
@@ -424,7 +461,8 @@
         "精确表达"
       ],
       "example_pt": "Convém salientar a diferença entre correlação e causa.",
-      "example_zh": "有必要着重指出相关性与因果关系的区别。"
+      "example_zh": "有必要着重指出相关性与因果关系的区别。",
+      "collocation": "Convém salientar a diferença entre correlação e causa."
     },
     {
       "id": "pt-celpe-avancado-superior-consubstanciar",
@@ -435,7 +473,8 @@
         "正式表达"
       ],
       "example_pt": "O documento consubstancia as propostas discutidas na reunião.",
-      "example_zh": "这份文件具体体现了会议上讨论的提议。"
+      "example_zh": "这份文件具体体现了会议上讨论的提议。",
+      "collocation": "O documento consubstancia as propostas discutidas na reunião."
     },
     {
       "id": "pt-celpe-avancado-superior-coadunar-se-com",
@@ -446,7 +485,8 @@
         "正式表达"
       ],
       "example_pt": "Essa interpretação não se coaduna com as evidências disponíveis.",
-      "example_zh": "这种解释与现有证据不相符。"
+      "example_zh": "这种解释与现有证据不相符。",
+      "collocation": "Essa interpretação não se coaduna com as evidências disponíveis."
     },
     {
       "id": "pt-celpe-avancado-superior-prescindir-de",
@@ -457,7 +497,8 @@
         "精确表达"
       ],
       "example_pt": "Uma análise responsável não pode prescindir de fontes confiáveis.",
-      "example_zh": "负责任的分析离不开可靠来源。"
+      "example_zh": "负责任的分析离不开可靠来源。",
+      "collocation": "Uma análise responsável não pode prescindir de fontes confiáveis."
     },
     {
       "id": "pt-celpe-avancado-superior-abster-se-de",
@@ -468,7 +509,8 @@
         "正式表达"
       ],
       "example_pt": "O autor se abstém de fazer generalizações sem evidências.",
-      "example_zh": "作者避免在缺乏证据时作出概括。"
+      "example_zh": "作者避免在缺乏证据时作出概括。",
+      "collocation": "O autor se abstém de fazer generalizações sem evidências."
     },
     {
       "id": "pt-celpe-avancado-superior-resguardar",
@@ -479,7 +521,8 @@
         "正式表达"
       ],
       "example_pt": "É fundamental resguardar a autonomia dos participantes.",
-      "example_zh": "维护参与者的自主权至关重要。"
+      "example_zh": "维护参与者的自主权至关重要。",
+      "collocation": "É fundamental resguardar a autonomia dos participantes."
     },
     {
       "id": "pt-celpe-avancado-superior-equacionar",
@@ -490,7 +533,8 @@
         "方案分析"
       ],
       "example_pt": "O desafio é equacionar necessidades imediatas e objetivos duradouros.",
-      "example_zh": "挑战在于统筹处理眼前需求与长远目标。"
+      "example_zh": "挑战在于统筹处理眼前需求与长远目标。",
+      "collocation": "O desafio é equacionar necessidades imediatas e objetivos duradouros."
     },
     {
       "id": "pt-celpe-avancado-superior-ensejar",
@@ -501,7 +545,8 @@
         "正式表达"
       ],
       "example_pt": "A mudança pode ensejar novas formas de cooperação.",
-      "example_zh": "这一变化可能促成新的合作方式。"
+      "example_zh": "这一变化可能促成新的合作方式。",
+      "collocation": "A mudança pode ensejar novas formas de cooperação."
     },
     {
       "id": "pt-celpe-avancado-superior-repercutir",
@@ -512,7 +557,8 @@
         "精确表达"
       ],
       "example_pt": "A decisão pode repercutir no funcionamento de toda a rede.",
-      "example_zh": "这一决定可能影响整个网络的运行。"
+      "example_zh": "这一决定可能影响整个网络的运行。",
+      "collocation": "A decisão pode repercutir no funcionamento de toda a rede."
     },
     {
       "id": "pt-celpe-avancado-superior-a-despeito-de",
@@ -523,7 +569,8 @@
         "让步表达"
       ],
       "example_pt": "A despeito das críticas, a proposta manteve amplo apoio.",
-      "example_zh": "尽管受到批评，这项提议仍获得广泛支持。"
+      "example_zh": "尽管受到批评，这项提议仍获得广泛支持。",
+      "collocation": "A despeito das críticas, a proposta manteve amplo apoio."
     },
     {
       "id": "pt-celpe-avancado-superior-em-que-pese",
@@ -534,7 +581,8 @@
         "让步表达"
       ],
       "example_pt": "Em que pese a relevância do estudo, sua abrangência é limitada.",
-      "example_zh": "尽管这项研究很重要，其涵盖范围仍有限。"
+      "example_zh": "尽管这项研究很重要，其涵盖范围仍有限。",
+      "collocation": "Em que pese a relevância do estudo, sua abrangência é limitada."
     },
     {
       "id": "pt-celpe-avancado-superior-por-mais-que",
@@ -545,7 +593,8 @@
         "让步表达"
       ],
       "example_pt": "Por mais que a tecnologia avance, o diálogo continua necessário.",
-      "example_zh": "无论技术如何进步，对话始终不可或缺。"
+      "example_zh": "无论技术如何进步，对话始终不可或缺。",
+      "collocation": "Por mais que a tecnologia avance, o diálogo continua necessário."
     },
     {
       "id": "pt-celpe-avancado-superior-ao-passo-que",
@@ -556,7 +605,8 @@
         "逻辑衔接"
       ],
       "example_pt": "Um texto privilegia os custos, ao passo que o outro enfatiza os benefícios.",
-      "example_zh": "一篇文章侧重成本，而另一篇则强调收益。"
+      "example_zh": "一篇文章侧重成本，而另一篇则强调收益。",
+      "collocation": "Um texto privilegia os custos, ao passo que o outro enfatiza os benefícios."
     },
     {
       "id": "pt-celpe-avancado-superior-na-medida-em-que",
@@ -567,7 +617,8 @@
         "逻辑衔接"
       ],
       "example_pt": "A proposta é relevante na medida em que amplia o acesso.",
-      "example_zh": "这项提议具有意义，因为它扩大了使用机会。"
+      "example_zh": "这项提议具有意义，因为它扩大了使用机会。",
+      "collocation": "A proposta é relevante na medida em que amplia o acesso."
     },
     {
       "id": "pt-celpe-avancado-superior-sob-pena-de",
@@ -578,7 +629,8 @@
         "正式表达"
       ],
       "example_pt": "É preciso verificar os dados, sob pena de chegar a conclusões equivocadas.",
-      "example_zh": "必须核实数据，否则可能得出错误结论。"
+      "example_zh": "必须核实数据，否则可能得出错误结论。",
+      "collocation": "É preciso verificar os dados, sob pena de chegar a conclusões equivocadas."
     },
     {
       "id": "pt-celpe-avancado-superior-a-rigor",
@@ -589,7 +641,8 @@
         "表达分寸"
       ],
       "example_pt": "A rigor, os resultados não permitem afirmar uma relação causal.",
-      "example_zh": "严格说来，这些结果不足以证实因果关系。"
+      "example_zh": "严格说来，这些结果不足以证实因果关系。",
+      "collocation": "A rigor, os resultados não permitem afirmar uma relação causal."
     },
     {
       "id": "pt-celpe-avancado-superior-de-antemao",
@@ -600,7 +653,8 @@
         "正式表达"
       ],
       "example_pt": "Não se deve descartar uma alternativa de antemão.",
-      "example_zh": "不应事先就排除某种方案。"
+      "example_zh": "不应事先就排除某种方案。",
+      "collocation": "Não se deve descartar uma alternativa de antemão."
     },
     {
       "id": "pt-celpe-avancado-superior-em-ultima-instancia",
@@ -611,7 +665,8 @@
         "总结表达"
       ],
       "example_pt": "Em última instância, a decisão envolve uma escolha de prioridades.",
-      "example_zh": "归根到底，这项决定涉及优先事项的选择。"
+      "example_zh": "归根到底，这项决定涉及优先事项的选择。",
+      "collocation": "Em última instância, a decisão envolve uma escolha de prioridades."
     },
     {
       "id": "pt-celpe-avancado-superior-salvo-melhor-juizo",
@@ -622,7 +677,8 @@
         "表达分寸"
       ],
       "example_pt": "Salvo melhor juízo, a proposta merece uma análise mais aprofundada.",
-      "example_zh": "谨供斟酌，这项提议值得更深入的分析。"
+      "example_zh": "谨供斟酌，这项提议值得更深入的分析。",
+      "collocation": "Salvo melhor juízo, a proposta merece uma análise mais aprofundada."
     },
     {
       "id": "pt-celpe-avancado-superior-cumpre-ressaltar-que",
@@ -633,7 +689,8 @@
         "正式表达"
       ],
       "example_pt": "Cumpre ressaltar que a participação foi voluntária.",
-      "example_zh": "应当强调的是，参与是自愿的。"
+      "example_zh": "应当强调的是，参与是自愿的。",
+      "collocation": "Cumpre ressaltar que a participação foi voluntária."
     },
     {
       "id": "pt-celpe-avancado-superior-a-titulo-de",
@@ -644,7 +701,8 @@
         "正式表达"
       ],
       "example_pt": "A título de exemplo, consideremos uma escola do bairro.",
-      "example_zh": "作为例子，我们来考虑一所社区学校。"
+      "example_zh": "作为例子，我们来考虑一所社区学校。",
+      "collocation": "A título de exemplo, consideremos uma escola do bairro."
     },
     {
       "id": "pt-celpe-avancado-superior-em-linhas-gerais",
@@ -655,7 +713,8 @@
         "总结表达"
       ],
       "example_pt": "Em linhas gerais, os dois autores defendem a mesma posição.",
-      "example_zh": "概括而言，两位作者持有相同的立场。"
+      "example_zh": "概括而言，两位作者持有相同的立场。",
+      "collocation": "Em linhas gerais, os dois autores defendem a mesma posição."
     },
     {
       "id": "pt-celpe-avancado-superior-fazer-jus-a",
@@ -666,7 +725,2408 @@
         "正式表达"
       ],
       "example_pt": "O trabalho faz jus ao reconhecimento que recebeu.",
-      "example_zh": "这项工作配得上它所获得的认可。"
+      "example_zh": "这项工作配得上它所获得的认可。",
+      "collocation": "O trabalho faz jus ao reconhecimento que recebeu."
+    },
+    {
+      "id": "pt-avancado-superior-exp-061",
+      "pt": "legitimidade",
+      "zh": "正当性合法认可",
+      "pos": "阴性名词",
+      "collocation": "questionar a legitimidade",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-062",
+      "pt": "legalidade",
+      "zh": "合法性",
+      "pos": "阴性名词",
+      "collocation": "observar o princípio da legalidade",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-063",
+      "pt": "legitimação",
+      "zh": "赋予正当性",
+      "pos": "阴性名词",
+      "collocation": "buscar legitimação social",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-064",
+      "pt": "discricionariedade",
+      "zh": "自由裁量权",
+      "pos": "阴性名词",
+      "collocation": "limitar a discricionariedade",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-065",
+      "pt": "vinculação",
+      "zh": "约束关联",
+      "pos": "阴性名词",
+      "collocation": "estabelecer vinculação normativa",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-066",
+      "pt": "responsabilização institucional",
+      "zh": "机构问责",
+      "pos": "阴性名词",
+      "collocation": "fortalecer a responsabilização institucional",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-067",
+      "pt": "probidade",
+      "zh": "廉洁正直",
+      "pos": "阴性名词",
+      "collocation": "exigir probidade administrativa",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-068",
+      "pt": "integridade",
+      "zh": "廉正完整性",
+      "pos": "阴性名词",
+      "collocation": "preservar a integridade",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-069",
+      "pt": "diligência",
+      "zh": "审慎勤勉行动",
+      "pos": "阴性名词",
+      "collocation": "agir com diligência",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-070",
+      "pt": "razoabilidade",
+      "zh": "合理性",
+      "pos": "阴性名词",
+      "collocation": "avaliar a razoabilidade da decisão",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-071",
+      "pt": "subsidiariedade",
+      "zh": "辅助性原则",
+      "pos": "阴性名词",
+      "collocation": "respeitar a subsidiariedade",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-072",
+      "pt": "reciprocidade",
+      "zh": "互惠对等",
+      "pos": "阴性名词",
+      "collocation": "estabelecer reciprocidade",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-073",
+      "pt": "equanimidade",
+      "zh": "公正持平",
+      "pos": "阴性名词",
+      "collocation": "julgar com equanimidade",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-074",
+      "pt": "imparcialidade",
+      "zh": "不偏不倚",
+      "pos": "阴性名词",
+      "collocation": "assegurar a imparcialidade",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-075",
+      "pt": "universalidade",
+      "zh": "普遍适用性",
+      "pos": "阴性名词",
+      "collocation": "defender a universalidade do acesso",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-076",
+      "pt": "seletividade",
+      "zh": "选择性",
+      "pos": "阴性名词",
+      "collocation": "examinar a seletividade da política",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-077",
+      "pt": "accountability",
+      "zh": "公开说明并承担责任",
+      "pos": "阴性名词",
+      "collocation": "fortalecer mecanismos de accountability",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-078",
+      "pt": "anuência",
+      "zh": "同意认可",
+      "pos": "阴性名词",
+      "collocation": "obter a anuência das partes",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-079",
+      "pt": "prerrogativa institucional",
+      "zh": "机构特有权限",
+      "pos": "阴性名词",
+      "collocation": "exercer uma prerrogativa institucional",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-080",
+      "pt": "competência legal",
+      "zh": "法定权限",
+      "pos": "阴性名词",
+      "collocation": "respeitar a competência legal",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-081",
+      "pt": "salvaguarda institucional",
+      "zh": "制度保护措施",
+      "pos": "阴性名词",
+      "collocation": "estabelecer salvaguardas institucionais",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-082",
+      "pt": "devido processo",
+      "zh": "正当程序",
+      "pos": "阳性名词",
+      "collocation": "assegurar o devido processo",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-083",
+      "pt": "prestação jurisdicional",
+      "zh": "司法服务与裁判",
+      "pos": "阴性名词",
+      "collocation": "buscar prestação jurisdicional",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-084",
+      "pt": "reparação",
+      "zh": "修复赔偿",
+      "pos": "阴性名词",
+      "collocation": "garantir reparação adequada",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-085",
+      "pt": "responsabilização civil",
+      "zh": "民事责任追究",
+      "pos": "阴性名词",
+      "collocation": "prever responsabilização civil",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-086",
+      "pt": "reparação histórica",
+      "zh": "历史性补偿修复",
+      "pos": "阴性名词",
+      "collocation": "discutir a reparação histórica",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-087",
+      "pt": "ação afirmativa",
+      "zh": "平权措施",
+      "pos": "阴性名词",
+      "collocation": "avaliar ações afirmativas",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-088",
+      "pt": "representação política",
+      "zh": "政治代表性",
+      "pos": "阴性名词",
+      "collocation": "ampliar a representação política",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-089",
+      "pt": "sub-representação",
+      "zh": "代表不足",
+      "pos": "阴性名词",
+      "collocation": "corrigir a sub-representação",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-090",
+      "pt": "pluralismo",
+      "zh": "多元主义",
+      "pos": "阳性名词",
+      "collocation": "respeitar o pluralismo",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-091",
+      "pt": "legitimar",
+      "zh": "使具有正当性",
+      "pos": "动词",
+      "collocation": "legitimar a decisão",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-092",
+      "pt": "coibir",
+      "zh": "遏制制止",
+      "pos": "动词",
+      "collocation": "coibir abusos",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-093",
+      "pt": "cercear",
+      "zh": "限制剥夺",
+      "pos": "动词",
+      "collocation": "cercear a liberdade",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-094",
+      "pt": "salvaguardar",
+      "zh": "维护保护",
+      "pos": "动词",
+      "collocation": "salvaguardar direitos",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-095",
+      "pt": "reparar",
+      "zh": "修复赔偿",
+      "pos": "动词",
+      "collocation": "reparar os danos",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-096",
+      "pt": "responsabilizar",
+      "zh": "追究责任",
+      "pos": "动词",
+      "collocation": "responsabilizar os envolvidos",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-097",
+      "pt": "subordinar",
+      "zh": "使服从从属",
+      "pos": "动词",
+      "collocation": "subordinar a ação ao interesse público",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-098",
+      "pt": "isonômico",
+      "zh": "平等对待的",
+      "pos": "形容词",
+      "collocation": "adotar um tratamento isonômico",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-099",
+      "pt": "arbitrário",
+      "zh": "任意武断的",
+      "pos": "形容词",
+      "collocation": "evitar uma decisão arbitrária",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-100",
+      "pt": "discricionário",
+      "zh": "自由裁量的",
+      "pos": "形容词",
+      "collocation": "exercer poder discricionário",
+      "tags": [
+        "治理规范与公共伦理"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-101",
+      "pt": "premissa",
+      "zh": "前提",
+      "pos": "阴性名词",
+      "collocation": "examinar a premissa",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-102",
+      "pt": "falácia",
+      "zh": "谬误",
+      "pos": "阴性名词",
+      "collocation": "identificar uma falácia",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-103",
+      "pt": "tautologia",
+      "zh": "同义反复",
+      "pos": "阴性名词",
+      "collocation": "evitar uma tautologia",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-104",
+      "pt": "circularidade",
+      "zh": "循环论证",
+      "pos": "阴性名词",
+      "collocation": "romper a circularidade do argumento",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-105",
+      "pt": "falseabilidade",
+      "zh": "可证伪性",
+      "pos": "阴性名词",
+      "collocation": "discutir a falseabilidade da hipótese",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-106",
+      "pt": "refutabilidade",
+      "zh": "可反驳性",
+      "pos": "阴性名词",
+      "collocation": "exigir refutabilidade",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-107",
+      "pt": "parcimônia",
+      "zh": "简约审慎",
+      "pos": "阴性名词",
+      "collocation": "interpretar com parcimônia",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-108",
+      "pt": "contingência",
+      "zh": "偶然性条件制约",
+      "pos": "阴性名词",
+      "collocation": "considerar a contingência histórica",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-109",
+      "pt": "indeterminação",
+      "zh": "不确定未定性",
+      "pos": "阴性名词",
+      "collocation": "reconhecer a indeterminação",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-110",
+      "pt": "incerteza",
+      "zh": "不确定性",
+      "pos": "阴性名词",
+      "collocation": "explicitar a incerteza",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-111",
+      "pt": "evidência anedótica",
+      "zh": "轶事性证据",
+      "pos": "阴性名词",
+      "collocation": "não se limitar à evidência anedótica",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-112",
+      "pt": "robustez",
+      "zh": "稳健性",
+      "pos": "阴性名词",
+      "collocation": "testar a robustez dos resultados",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-113",
+      "pt": "replicabilidade",
+      "zh": "可复现性",
+      "pos": "阴性名词",
+      "collocation": "verificar a replicabilidade",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-114",
+      "pt": "reprodutibilidade",
+      "zh": "可重复验证性",
+      "pos": "阴性名词",
+      "collocation": "promover a reprodutibilidade",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-115",
+      "pt": "extrapolação",
+      "zh": "外推过度推演",
+      "pos": "阴性名词",
+      "collocation": "evitar extrapolação indevida",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-116",
+      "pt": "inferência causal",
+      "zh": "因果推断",
+      "pos": "阴性名词",
+      "collocation": "fundamentar a inferência causal",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-117",
+      "pt": "endogeneidade",
+      "zh": "内生性",
+      "pos": "阴性名词",
+      "collocation": "considerar a endogeneidade",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-118",
+      "pt": "heterogeneidade",
+      "zh": "异质性",
+      "pos": "阴性名词",
+      "collocation": "reconhecer a heterogeneidade",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-119",
+      "pt": "homogeneidade",
+      "zh": "同质性",
+      "pos": "阴性名词",
+      "collocation": "questionar a homogeneidade da amostra",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-120",
+      "pt": "granularidade",
+      "zh": "信息细分粒度",
+      "pos": "阴性名词",
+      "collocation": "aumentar a granularidade dos dados",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-121",
+      "pt": "triangulação",
+      "zh": "多来源交叉验证",
+      "pos": "阴性名词",
+      "collocation": "recorrer à triangulação de dados",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-122",
+      "pt": "saturação",
+      "zh": "饱和",
+      "pos": "阴性名词",
+      "collocation": "avaliar a saturação das entrevistas",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-123",
+      "pt": "operacionalização",
+      "zh": "转化为可操作指标",
+      "pos": "阴性名词",
+      "collocation": "explicar a operacionalização do conceito",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-124",
+      "pt": "delimitação",
+      "zh": "界定范围",
+      "pos": "阴性名词",
+      "collocation": "justificar a delimitação do estudo",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-125",
+      "pt": "parametrização",
+      "zh": "参数化设定",
+      "pos": "阴性名词",
+      "collocation": "rever a parametrização",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-126",
+      "pt": "ponderação estatística",
+      "zh": "统计加权",
+      "pos": "阴性名词",
+      "collocation": "aplicar ponderação estatística",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-127",
+      "pt": "causalidade reversa",
+      "zh": "反向因果",
+      "pos": "阴性名词",
+      "collocation": "considerar a causalidade reversa",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-128",
+      "pt": "fator de confusão",
+      "zh": "混杂因素",
+      "pos": "阳性名词",
+      "collocation": "controlar fatores de confusão",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-129",
+      "pt": "revisão sistemática",
+      "zh": "系统综述",
+      "pos": "阴性名词",
+      "collocation": "conduzir uma revisão sistemática",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-130",
+      "pt": "meta-análise",
+      "zh": "荟萃分析",
+      "pos": "阴性名词",
+      "collocation": "consultar uma meta-análise",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-131",
+      "pt": "depreender",
+      "zh": "由材料推知",
+      "pos": "动词",
+      "collocation": "depreender dos resultados",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-132",
+      "pt": "deduzir",
+      "zh": "演绎推导",
+      "pos": "动词",
+      "collocation": "deduzir uma consequência",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-133",
+      "pt": "desagregar",
+      "zh": "分解细分",
+      "pos": "动词",
+      "collocation": "desagregar os dados por região",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-134",
+      "pt": "escrutinar",
+      "zh": "仔细审查",
+      "pos": "动词",
+      "collocation": "escrutinar a evidência disponível",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-135",
+      "pt": "contrastar",
+      "zh": "对比检验",
+      "pos": "动词",
+      "collocation": "contrastar hipóteses",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-136",
+      "pt": "aferir",
+      "zh": "测定检验",
+      "pos": "动词",
+      "collocation": "aferir a consistência",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-137",
+      "pt": "invalidar",
+      "zh": "使无效推翻",
+      "pos": "动词",
+      "collocation": "invalidar uma conclusão",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-138",
+      "pt": "refutável",
+      "zh": "可以被反驳的",
+      "pos": "形容词",
+      "collocation": "formular uma proposição refutável",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-139",
+      "pt": "inconclusivo",
+      "zh": "不能确定结论的",
+      "pos": "形容词",
+      "collocation": "obter um resultado inconclusivo",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-140",
+      "pt": "inequívoco",
+      "zh": "明确无歧义的",
+      "pos": "形容词",
+      "collocation": "exigir um sinal inequívoco",
+      "tags": [
+        "证据推理与知识边界"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-141",
+      "pt": "conotação",
+      "zh": "联想含义色彩",
+      "pos": "阴性名词",
+      "collocation": "perceber a conotação negativa",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-142",
+      "pt": "denotação",
+      "zh": "字面指称意义",
+      "pos": "阴性名词",
+      "collocation": "distinguir denotação e conotação",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-143",
+      "pt": "polissemia",
+      "zh": "多义性",
+      "pos": "阴性名词",
+      "collocation": "reconhecer a polissemia",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-144",
+      "pt": "ironia",
+      "zh": "反讽",
+      "pos": "阴性名词",
+      "collocation": "identificar a ironia",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-145",
+      "pt": "metáfora",
+      "zh": "隐喻",
+      "pos": "阴性名词",
+      "collocation": "interpretar uma metáfora",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-146",
+      "pt": "hipérbole",
+      "zh": "夸张",
+      "pos": "阴性名词",
+      "collocation": "evitar a hipérbole",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-147",
+      "pt": "eufemismo",
+      "zh": "委婉语",
+      "pos": "阳性名词",
+      "collocation": "recorrer a um eufemismo",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-148",
+      "pt": "atenuação",
+      "zh": "语气缓和",
+      "pos": "阴性名词",
+      "collocation": "usar estratégias de atenuação",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-149",
+      "pt": "intensificação",
+      "zh": "语气或程度加强",
+      "pos": "阴性名词",
+      "collocation": "perceber a intensificação",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-150",
+      "pt": "modalização",
+      "zh": "立场语气表达",
+      "pos": "阴性名词",
+      "collocation": "analisar a modalização",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-151",
+      "pt": "pressuposição",
+      "zh": "预设",
+      "pos": "阴性名词",
+      "collocation": "questionar uma pressuposição",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-152",
+      "pt": "implicatura",
+      "zh": "语用隐含义",
+      "pos": "阴性名词",
+      "collocation": "interpretar uma implicatura",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-153",
+      "pt": "intertextualidade",
+      "zh": "互文性",
+      "pos": "阴性名词",
+      "collocation": "reconhecer a intertextualidade",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-154",
+      "pt": "adequação ao gênero",
+      "zh": "文体适切性",
+      "pos": "阴性名词",
+      "collocation": "garantir adequação ao gênero",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-155",
+      "pt": "adequação lexical",
+      "zh": "词汇使用适切性",
+      "pos": "阴性名词",
+      "collocation": "melhorar a adequação lexical",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-156",
+      "pt": "registro linguístico",
+      "zh": "语言语域",
+      "pos": "阳性名词",
+      "collocation": "ajustar o registro linguístico",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-157",
+      "pt": "interlocução",
+      "zh": "交际双方互动关系",
+      "pos": "阴性名词",
+      "collocation": "considerar a interlocução",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-158",
+      "pt": "intencionalidade",
+      "zh": "意图性",
+      "pos": "阴性名词",
+      "collocation": "examinar a intencionalidade",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-159",
+      "pt": "performatividade",
+      "zh": "话语施为性",
+      "pos": "阴性名词",
+      "collocation": "discutir a performatividade",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-160",
+      "pt": "ambivalência",
+      "zh": "双重矛盾态度",
+      "pos": "阴性名词",
+      "collocation": "expressar ambivalência",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-161",
+      "pt": "dissonância",
+      "zh": "不协调冲突",
+      "pos": "阴性名词",
+      "collocation": "perceber uma dissonância",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-162",
+      "pt": "sutileza",
+      "zh": "细微之处",
+      "pos": "阴性名词",
+      "collocation": "captar a sutileza",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-163",
+      "pt": "contundência",
+      "zh": "有力程度",
+      "pos": "阴性名词",
+      "collocation": "responder com contundência",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-164",
+      "pt": "veemência",
+      "zh": "强烈坚决",
+      "pos": "阴性名词",
+      "collocation": "falar com veemência",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-165",
+      "pt": "sobriedade",
+      "zh": "克制庄重",
+      "pos": "阴性名词",
+      "collocation": "manter a sobriedade do texto",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-166",
+      "pt": "concisão",
+      "zh": "简洁",
+      "pos": "阴性名词",
+      "collocation": "buscar concisão",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-167",
+      "pt": "prolixidade",
+      "zh": "冗长",
+      "pos": "阴性名词",
+      "collocation": "evitar prolixidade",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-168",
+      "pt": "redundância",
+      "zh": "重复赘余",
+      "pos": "阴性名词",
+      "collocation": "eliminar redundâncias",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-169",
+      "pt": "precisão terminológica",
+      "zh": "术语精确性",
+      "pos": "阴性名词",
+      "collocation": "exigir precisão terminológica",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-170",
+      "pt": "reformulação",
+      "zh": "重新表述",
+      "pos": "阴性名词",
+      "collocation": "propor uma reformulação",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-171",
+      "pt": "nuançar",
+      "zh": "细化立场或差别",
+      "pos": "动词",
+      "collocation": "nuançar a afirmação",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-172",
+      "pt": "atenuar",
+      "zh": "缓和减轻",
+      "pos": "动词",
+      "collocation": "atenuar o tom da crítica",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-173",
+      "pt": "matizar",
+      "zh": "赋予细微差别",
+      "pos": "动词",
+      "collocation": "matizar uma avaliação",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-174",
+      "pt": "desambiguar",
+      "zh": "消除歧义",
+      "pos": "动词",
+      "collocation": "desambiguar a expressão",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-175",
+      "pt": "parafrasear",
+      "zh": "换言转述",
+      "pos": "动词",
+      "collocation": "parafrasear sem distorcer",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-176",
+      "pt": "circunscrever",
+      "zh": "限定范围",
+      "pos": "动词",
+      "collocation": "circunscrever o alcance da conclusão",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-177",
+      "pt": "qualificar",
+      "zh": "限定评价使更精确",
+      "pos": "动词",
+      "collocation": "qualificar a afirmação inicial",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-178",
+      "pt": "taxativo",
+      "zh": "断然无保留的",
+      "pos": "形容词",
+      "collocation": "evitar um tom taxativo",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-179",
+      "pt": "categórico",
+      "zh": "斩钉截铁的",
+      "pos": "形容词",
+      "collocation": "fazer uma afirmação categórica",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-180",
+      "pt": "comedido",
+      "zh": "有分寸克制的",
+      "pos": "形容词",
+      "collocation": "adotar um tom comedido",
+      "tags": [
+        "语用修辞与评价尺度"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-181",
+      "pt": "estratificação social",
+      "zh": "社会分层",
+      "pos": "阴性名词",
+      "collocation": "analisar a estratificação social",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-182",
+      "pt": "mobilidade social",
+      "zh": "社会流动",
+      "pos": "阴性名词",
+      "collocation": "favorecer a mobilidade social",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-183",
+      "pt": "reprodução social",
+      "zh": "社会结构再生产",
+      "pos": "阴性名词",
+      "collocation": "discutir a reprodução social",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-184",
+      "pt": "interseccionalidade",
+      "zh": "交叉性",
+      "pos": "阴性名词",
+      "collocation": "considerar a interseccionalidade",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-185",
+      "pt": "estigmatização",
+      "zh": "污名化",
+      "pos": "阴性名词",
+      "collocation": "combater a estigmatização",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-186",
+      "pt": "invisibilização",
+      "zh": "使不被看见或忽视",
+      "pos": "阴性名词",
+      "collocation": "denunciar a invisibilização",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-187",
+      "pt": "naturalização",
+      "zh": "将现象视为理所当然",
+      "pos": "阴性名词",
+      "collocation": "questionar a naturalização da desigualdade",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-188",
+      "pt": "marginalização",
+      "zh": "边缘化",
+      "pos": "阴性名词",
+      "collocation": "reduzir a marginalização",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-189",
+      "pt": "gentrificação",
+      "zh": "城市绅士化",
+      "pos": "阴性名词",
+      "collocation": "analisar os efeitos da gentrificação",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-190",
+      "pt": "financeirização",
+      "zh": "金融化",
+      "pos": "阴性名词",
+      "collocation": "discutir a financeirização da economia",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-191",
+      "pt": "comodificação",
+      "zh": "商品化",
+      "pos": "阴性名词",
+      "collocation": "criticar a comodificação da cultura",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-192",
+      "pt": "mercantilização",
+      "zh": "市场商品化",
+      "pos": "阴性名词",
+      "collocation": "debater a mercantilização da educação",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-193",
+      "pt": "concentração de poder",
+      "zh": "权力集中",
+      "pos": "阴性名词",
+      "collocation": "limitar a concentração de poder",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-194",
+      "pt": "captura regulatória",
+      "zh": "监管俘获",
+      "pos": "阴性名词",
+      "collocation": "prevenir a captura regulatória",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-195",
+      "pt": "assimetria informacional",
+      "zh": "信息不对称",
+      "pos": "阴性名词",
+      "collocation": "reduzir a assimetria informacional",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-196",
+      "pt": "dependência de trajetória",
+      "zh": "路径依赖",
+      "pos": "阴性名词",
+      "collocation": "considerar a dependência de trajetória",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-197",
+      "pt": "transição justa",
+      "zh": "公正转型",
+      "pos": "阴性名词",
+      "collocation": "defender uma transição justa",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-198",
+      "pt": "justiça climática",
+      "zh": "气候正义",
+      "pos": "阴性名词",
+      "collocation": "promover a justiça climática",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-199",
+      "pt": "justiça intergeracional",
+      "zh": "代际正义",
+      "pos": "阴性名词",
+      "collocation": "considerar a justiça intergeracional",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-200",
+      "pt": "precaução",
+      "zh": "预防性审慎",
+      "pos": "阴性名词",
+      "collocation": "aplicar o princípio da precaução",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-201",
+      "pt": "irreversibilidade",
+      "zh": "不可逆性",
+      "pos": "阴性名词",
+      "collocation": "avaliar a irreversibilidade dos danos",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-202",
+      "pt": "reversibilidade",
+      "zh": "可逆性",
+      "pos": "阴性名词",
+      "collocation": "testar a reversibilidade da medida",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-203",
+      "pt": "cumulatividade",
+      "zh": "累积性",
+      "pos": "阴性名词",
+      "collocation": "observar a cumulatividade dos efeitos",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-204",
+      "pt": "retroalimentação",
+      "zh": "反馈作用",
+      "pos": "阴性名词",
+      "collocation": "identificar ciclos de retroalimentação",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-205",
+      "pt": "sinergia",
+      "zh": "协同作用",
+      "pos": "阴性名词",
+      "collocation": "aproveitar sinergias",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-206",
+      "pt": "transversalidade",
+      "zh": "横向贯通性",
+      "pos": "阴性名词",
+      "collocation": "promover a transversalidade das políticas",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-207",
+      "pt": "capilaridade",
+      "zh": "深入覆盖触达能力",
+      "pos": "阴性名词",
+      "collocation": "aumentar a capilaridade do serviço",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-208",
+      "pt": "perenização",
+      "zh": "长期化持久化",
+      "pos": "阴性名词",
+      "collocation": "evitar a perenização do problema",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-209",
+      "pt": "efeito rebote",
+      "zh": "回弹效应",
+      "pos": "阳性名词",
+      "collocation": "considerar o efeito rebote",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-210",
+      "pt": "custo de oportunidade",
+      "zh": "机会成本",
+      "pos": "阳性名词",
+      "collocation": "calcular o custo de oportunidade",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-211",
+      "pt": "perpetuar",
+      "zh": "使持续延续",
+      "pos": "动词",
+      "collocation": "perpetuar desigualdades",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-212",
+      "pt": "reproduzir",
+      "zh": "再生产复制",
+      "pos": "动词",
+      "collocation": "reproduzir padrões sociais",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-213",
+      "pt": "invisibilizar",
+      "zh": "忽视使不被看见",
+      "pos": "动词",
+      "collocation": "invisibilizar determinados grupos",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-214",
+      "pt": "estigmatizar",
+      "zh": "污名化",
+      "pos": "动词",
+      "collocation": "estigmatizar uma comunidade",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-215",
+      "pt": "naturalizar",
+      "zh": "视为自然或理所当然",
+      "pos": "动词",
+      "collocation": "naturalizar uma situação injusta",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-216",
+      "pt": "interseccionar",
+      "zh": "交叉结合",
+      "pos": "动词",
+      "collocation": "interseccionar diferentes perspectivas",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-217",
+      "pt": "desencadear",
+      "zh": "引发触发",
+      "pos": "动词",
+      "collocation": "desencadear efeitos cumulativos",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-218",
+      "pt": "multifacetado",
+      "zh": "多面向的",
+      "pos": "形容词",
+      "collocation": "analisar um fenômeno multifacetado",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-219",
+      "pt": "sistêmico",
+      "zh": "系统性的",
+      "pos": "形容词",
+      "collocation": "enfrentar um risco sistêmico",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-220",
+      "pt": "intergeracional",
+      "zh": "代际的",
+      "pos": "形容词",
+      "collocation": "promover um diálogo intergeracional",
+      "tags": [
+        "社会结构与长期影响"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-221",
+      "pt": "plausibilidade",
+      "zh": "可信合理程度",
+      "pos": "阴性名词",
+      "collocation": "examinar a plausibilidade",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-222",
+      "pt": "pertinência",
+      "zh": "相关适当程度",
+      "pos": "阴性名词",
+      "collocation": "discutir a pertinência da medida",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-223",
+      "pt": "exequibilidade",
+      "zh": "可执行性",
+      "pos": "阴性名词",
+      "collocation": "avaliar a exequibilidade",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-224",
+      "pt": "factibilidade",
+      "zh": "可实现性",
+      "pos": "阴性名词",
+      "collocation": "verificar a factibilidade",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-225",
+      "pt": "sustentabilidade fiscal",
+      "zh": "财政可持续性",
+      "pos": "阴性名词",
+      "collocation": "preservar a sustentabilidade fiscal",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-226",
+      "pt": "suficiência",
+      "zh": "充分性",
+      "pos": "阴性名词",
+      "collocation": "questionar a suficiência dos recursos",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-227",
+      "pt": "necessidade de revisão",
+      "zh": "修订必要性",
+      "pos": "阴性名词",
+      "collocation": "reconhecer a necessidade de revisão",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-228",
+      "pt": "prematuridade",
+      "zh": "过早草率",
+      "pos": "阴性名词",
+      "collocation": "apontar a prematuridade da conclusão",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-229",
+      "pt": "tempestividade",
+      "zh": "时机恰当及时性",
+      "pos": "阴性名词",
+      "collocation": "assegurar a tempestividade da resposta",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-230",
+      "pt": "intempestividade",
+      "zh": "不合时宜或逾期",
+      "pos": "阴性名词",
+      "collocation": "avaliar a intempestividade da medida",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-231",
+      "pt": "excepcionalidade",
+      "zh": "例外特殊性",
+      "pos": "阴性名词",
+      "collocation": "justificar a excepcionalidade",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-232",
+      "pt": "especificidade",
+      "zh": "特殊性具体特点",
+      "pos": "阴性名词",
+      "collocation": "considerar a especificidade local",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-233",
+      "pt": "abrangência territorial",
+      "zh": "地域覆盖范围",
+      "pos": "阴性名词",
+      "collocation": "delimitar a abrangência territorial",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-234",
+      "pt": "heteronomia",
+      "zh": "受外在规则支配",
+      "pos": "阴性名词",
+      "collocation": "contrastar autonomia e heteronomia",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-235",
+      "pt": "aderência",
+      "zh": "契合程度",
+      "pos": "阴性名词",
+      "collocation": "verificar a aderência à proposta",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-236",
+      "pt": "convergência",
+      "zh": "趋同汇合",
+      "pos": "阴性名词",
+      "collocation": "identificar pontos de convergência",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-237",
+      "pt": "divergência",
+      "zh": "分歧偏离",
+      "pos": "阴性名词",
+      "collocation": "explicitar a divergência",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-238",
+      "pt": "complementaridade",
+      "zh": "互补性",
+      "pos": "阴性名词",
+      "collocation": "buscar complementaridade",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-239",
+      "pt": "conceder",
+      "zh": "承认让步给予",
+      "pos": "动词",
+      "collocation": "conceder que há limitações",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-240",
+      "pt": "admitir",
+      "zh": "承认允许",
+      "pos": "动词",
+      "collocation": "admitir a possibilidade de erro",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-241",
+      "pt": "reconhecer",
+      "zh": "承认识别",
+      "pos": "动词",
+      "collocation": "reconhecer os avanços",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-242",
+      "pt": "asseverar",
+      "zh": "郑重断言",
+      "pos": "动词",
+      "collocation": "asseverar com base em evidências",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-243",
+      "pt": "postular",
+      "zh": "提出假设主张",
+      "pos": "动词",
+      "collocation": "postular uma relação",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-244",
+      "pt": "presumir",
+      "zh": "推定假定",
+      "pos": "动词",
+      "collocation": "presumir sem comprovação",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-245",
+      "pt": "pressupor",
+      "zh": "以为前提",
+      "pos": "动词",
+      "collocation": "pressupor condições mínimas",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-246",
+      "pt": "aventar",
+      "zh": "试探提出",
+      "pos": "动词",
+      "collocation": "aventar uma hipótese",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-247",
+      "pt": "aduzir",
+      "zh": "提出作为理由",
+      "pos": "动词",
+      "collocation": "aduzir razões pertinentes",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-248",
+      "pt": "obstar",
+      "zh": "阻碍妨碍",
+      "pos": "动词",
+      "collocation": "obstar à implementação",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-249",
+      "pt": "incorrer em",
+      "zh": "招致陷入某错误",
+      "pos": "动词",
+      "collocation": "incorrer em contradição",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-250",
+      "pt": "incidir sobre",
+      "zh": "作用于涉及",
+      "pos": "动词",
+      "collocation": "incidir sobre os grupos vulneráveis",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-251",
+      "pt": "redundar em",
+      "zh": "最终导致",
+      "pos": "动词",
+      "collocation": "redundar em prejuízo",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-252",
+      "pt": "reduzir-se a",
+      "zh": "仅仅归结为",
+      "pos": "动词",
+      "collocation": "não se reduzir a um único fator",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-253",
+      "pt": "desconsiderar",
+      "zh": "忽略不予考虑",
+      "pos": "动词",
+      "collocation": "desconsiderar as particularidades",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-254",
+      "pt": "balizar",
+      "zh": "提供尺度界定",
+      "pos": "动词",
+      "collocation": "balizar a tomada de decisão",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-255",
+      "pt": "contingente",
+      "zh": "有条件或偶然的",
+      "pos": "形容词",
+      "collocation": "reconhecer um fator contingente",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-256",
+      "pt": "peremptório",
+      "zh": "断然不容争辩的",
+      "pos": "形容词",
+      "collocation": "evitar um juízo peremptório",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-257",
+      "pt": "prescindível",
+      "zh": "可以省略的",
+      "pos": "形容词",
+      "collocation": "distinguir o essencial do prescindível",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-258",
+      "pt": "imprescindível",
+      "zh": "不可缺少的",
+      "pos": "形容词",
+      "collocation": "considerar o apoio imprescindível",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-259",
+      "pt": "provisório",
+      "zh": "暂定的",
+      "pos": "形容词",
+      "collocation": "apresentar um resultado provisório",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-260",
+      "pt": "irrefutável",
+      "zh": "无法反驳的",
+      "pos": "形容词",
+      "collocation": "não tratar uma hipótese como irrefutável",
+      "tags": [
+        "审慎判断与立场限定"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-261",
+      "pt": "à luz de",
+      "zh": "依据从某视角",
+      "pos": "表达",
+      "collocation": "à luz dos dados disponíveis",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-262",
+      "pt": "no tocante a",
+      "zh": "关于在某方面",
+      "pos": "表达",
+      "collocation": "no tocante à distribuição de renda",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-263",
+      "pt": "no que concerne a",
+      "zh": "就某方面而言",
+      "pos": "表达",
+      "collocation": "no que concerne ao acesso",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-264",
+      "pt": "em se tratando de",
+      "zh": "谈到涉及",
+      "pos": "表达",
+      "collocation": "em se tratando de recursos públicos",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-265",
+      "pt": "na hipótese de",
+      "zh": "假如在某假设下",
+      "pos": "表达",
+      "collocation": "na hipótese de haver atraso",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-266",
+      "pt": "sob a condição de",
+      "zh": "在某条件下",
+      "pos": "表达",
+      "collocation": "sob a condição de manter o atendimento",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-267",
+      "pt": "contanto que",
+      "zh": "只要",
+      "pos": "表达",
+      "collocation": "contanto que haja transparência",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-268",
+      "pt": "a menos que",
+      "zh": "除非",
+      "pos": "表达",
+      "collocation": "a menos que surjam novos dados",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-269",
+      "pt": "salvo se",
+      "zh": "除非若不",
+      "pos": "表达",
+      "collocation": "salvo se a regra mudar",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-270",
+      "pt": "sem prejuízo de",
+      "zh": "在不妨碍某事的前提下",
+      "pos": "表达",
+      "collocation": "sem prejuízo de futuras revisões",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-271",
+      "pt": "ressalvado o caso de",
+      "zh": "除某种情况外",
+      "pos": "表达",
+      "collocation": "ressalvado o caso de emergência",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-272",
+      "pt": "na ausência de",
+      "zh": "缺乏某事时",
+      "pos": "表达",
+      "collocation": "na ausência de evidências suficientes",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-273",
+      "pt": "em detrimento de",
+      "zh": "以损害某事为代价",
+      "pos": "表达",
+      "collocation": "em detrimento da qualidade",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-274",
+      "pt": "em conformidade com",
+      "zh": "符合按照",
+      "pos": "表达",
+      "collocation": "em conformidade com a legislação",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-275",
+      "pt": "em desacordo com",
+      "zh": "与某事不符",
+      "pos": "表达",
+      "collocation": "em desacordo com as diretrizes",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-276",
+      "pt": "em sintonia com",
+      "zh": "与某事协调一致",
+      "pos": "表达",
+      "collocation": "em sintonia com a demanda social",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-277",
+      "pt": "em paralelo a",
+      "zh": "与某事同时并行",
+      "pos": "表达",
+      "collocation": "em paralelo à implementação",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-278",
+      "pt": "para além de",
+      "zh": "超越不止于",
+      "pos": "表达",
+      "collocation": "para além dos efeitos imediatos",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-279",
+      "pt": "longe de",
+      "zh": "远非并非",
+      "pos": "表达",
+      "collocation": "longe de resolver o problema",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-280",
+      "pt": "não se trata de",
+      "zh": "问题并非在于",
+      "pos": "表达",
+      "collocation": "não se trata de rejeitar a proposta",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-281",
+      "pt": "trata-se antes de",
+      "zh": "更准确地说是",
+      "pos": "表达",
+      "collocation": "trata-se antes de aprimorar o processo",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-282",
+      "pt": "não necessariamente",
+      "zh": "不一定",
+      "pos": "表达",
+      "collocation": "não necessariamente haverá aumento",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-283",
+      "pt": "em certa medida",
+      "zh": "在一定程度上",
+      "pos": "表达",
+      "collocation": "em certa medida, a crítica procede",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-284",
+      "pt": "até certo ponto",
+      "zh": "在某种程度之内",
+      "pos": "表达",
+      "collocation": "até certo ponto, concordo",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-285",
+      "pt": "em boa parte",
+      "zh": "在很大程度上",
+      "pos": "表达",
+      "collocation": "em boa parte, o resultado se explica",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-286",
+      "pt": "na melhor das hipóteses",
+      "zh": "在最理想情况下",
+      "pos": "表达",
+      "collocation": "na melhor das hipóteses, o prazo será mantido",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-287",
+      "pt": "na pior das hipóteses",
+      "zh": "在最坏情况下",
+      "pos": "表达",
+      "collocation": "na pior das hipóteses, haverá atraso",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-288",
+      "pt": "se por um lado",
+      "zh": "倘若一方面",
+      "pos": "表达",
+      "collocation": "se por um lado há ganhos",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-289",
+      "pt": "por outro prisma",
+      "zh": "从另一个角度",
+      "pos": "表达",
+      "collocation": "por outro prisma, surgem riscos",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-290",
+      "pt": "sob determinado ponto de vista",
+      "zh": "从特定角度看",
+      "pos": "表达",
+      "collocation": "sob determinado ponto de vista, a escolha é coerente",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-291",
+      "pt": "em termos relativos",
+      "zh": "相对而言",
+      "pos": "表达",
+      "collocation": "em termos relativos, a diferença diminuiu",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-292",
+      "pt": "em termos absolutos",
+      "zh": "以绝对量而言",
+      "pos": "表达",
+      "collocation": "em termos absolutos, houve aumento",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-293",
+      "pt": "no limite",
+      "zh": "推至极限最终",
+      "pos": "表达",
+      "collocation": "no limite, a medida pode excluir usuários",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-294",
+      "pt": "em todo caso",
+      "zh": "无论如何",
+      "pos": "表达",
+      "collocation": "em todo caso, cabe examinar os efeitos",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-295",
+      "pt": "a posteriori",
+      "zh": "事后",
+      "pos": "表达",
+      "collocation": "avaliar os efeitos a posteriori",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-296",
+      "pt": "a priori",
+      "zh": "事先在检验前",
+      "pos": "表达",
+      "collocation": "não descartar a hipótese a priori",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-297",
+      "pt": "por ora",
+      "zh": "暂时目前",
+      "pos": "表达",
+      "collocation": "por ora, os dados não bastam",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-298",
+      "pt": "em tese",
+      "zh": "从理论上讲",
+      "pos": "表达",
+      "collocation": "em tese, o mecanismo seria suficiente",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-299",
+      "pt": "via de regra",
+      "zh": "通常一般而言",
+      "pos": "表达",
+      "collocation": "via de regra, o atendimento é presencial",
+      "tags": [
+        "精确连接与论证句式"
+      ]
+    },
+    {
+      "id": "pt-avancado-superior-exp-300",
+      "pt": "por definição",
+      "zh": "按定义",
+      "pos": "表达",
+      "collocation": "por definição, o conceito exige reciprocidade",
+      "tags": [
+        "精确连接与论证句式"
+      ]
     }
   ]
 }

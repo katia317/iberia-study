@@ -6,7 +6,7 @@
   "title": "Celpe-Bras · 高级词库",
   "focus": "讨论复杂议题，用证据组织观点、反驳与建议。",
   "curation": "本站按 Celpe-Bras 能力描述整理的备考精选词库，非官方指定词表。",
-  "source_url": "https://www.gov.br/inep/pt-br/relatorio-anual-de-atividades-e-gestao-do-inep-2025/avaliacoes-e-exames-educacionais/avaliacoes-exames-nacionais/celpe-bras",
+  "source_url": "https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes-1/certificado-de-proficiencia-em-lingua-portuguesa-para-estrangeiros-celpe-bras",
   "words": [
     {
       "id": "pt-celpe-avancado-politica-publica",
@@ -17,7 +17,8 @@
         "公共议题"
       ],
       "example_pt": "Uma política pública deve responder às necessidades da população.",
-      "example_zh": "公共政策应回应民众的需求。"
+      "example_zh": "公共政策应回应民众的需求。",
+      "collocation": "Uma política pública deve responder às necessidades da população."
     },
     {
       "id": "pt-celpe-avancado-cidadania",
@@ -28,7 +29,8 @@
         "公共议题"
       ],
       "example_pt": "A participação nas decisões fortalece a cidadania.",
-      "example_zh": "参与决策有助于强化公民意识。"
+      "example_zh": "参与决策有助于强化公民意识。",
+      "collocation": "A participação nas decisões fortalece a cidadania."
     },
     {
       "id": "pt-celpe-avancado-equidade",
@@ -39,7 +41,8 @@
         "公共议题"
       ],
       "example_pt": "Promover equidade exige reconhecer necessidades diferentes.",
-      "example_zh": "促进公平需要认识到不同的需求。"
+      "example_zh": "促进公平需要认识到不同的需求。",
+      "collocation": "Promover equidade exige reconhecer necessidades diferentes."
     },
     {
       "id": "pt-celpe-avancado-vulnerabilidade",
@@ -50,7 +53,8 @@
         "公共议题"
       ],
       "example_pt": "O estudo analisa a vulnerabilidade de famílias sem moradia.",
-      "example_zh": "这项研究分析了无住房家庭的脆弱处境。"
+      "example_zh": "这项研究分析了无住房家庭的脆弱处境。",
+      "collocation": "O estudo analisa a vulnerabilidade de famílias sem moradia."
     },
     {
       "id": "pt-celpe-avancado-desenvolvimento-economico",
@@ -61,7 +65,8 @@
         "经济与环境"
       ],
       "example_pt": "O desenvolvimento econômico precisa considerar seus efeitos sociais.",
-      "example_zh": "经济发展需要考虑其社会影响。"
+      "example_zh": "经济发展需要考虑其社会影响。",
+      "collocation": "O desenvolvimento econômico precisa considerar seus efeitos sociais."
     },
     {
       "id": "pt-celpe-avancado-preservacao-ambiental",
@@ -72,7 +77,8 @@
         "经济与环境"
       ],
       "example_pt": "A preservação ambiental depende de ações contínuas.",
-      "example_zh": "环境保护需要持续的行动。"
+      "example_zh": "环境保护需要持续的行动。",
+      "collocation": "A preservação ambiental depende de ações contínuas."
     },
     {
       "id": "pt-celpe-avancado-transicao-energetica",
@@ -83,7 +89,8 @@
         "经济与环境"
       ],
       "example_pt": "A transição energética envolve mudanças na produção e no consumo.",
-      "example_zh": "能源转型涉及生产和消费方式的变化。"
+      "example_zh": "能源转型涉及生产和消费方式的变化。",
+      "collocation": "A transição energética envolve mudanças na produção e no consumo."
     },
     {
       "id": "pt-celpe-avancado-responsabilidade-social",
@@ -94,7 +101,8 @@
         "公共议题"
       ],
       "example_pt": "A responsabilidade social vai além de ações pontuais.",
-      "example_zh": "社会责任不止于偶尔采取的行动。"
+      "example_zh": "社会责任不止于偶尔采取的行动。",
+      "collocation": "A responsabilidade social vai além de ações pontuais."
     },
     {
       "id": "pt-celpe-avancado-transparencia",
@@ -105,7 +113,8 @@
         "公共治理"
       ],
       "example_pt": "A transparência facilita o acompanhamento dos gastos públicos.",
-      "example_zh": "公开透明有助于监督公共支出。"
+      "example_zh": "公开透明有助于监督公共支出。",
+      "collocation": "A transparência facilita o acompanhamento dos gastos públicos."
     },
     {
       "id": "pt-celpe-avancado-prestacao-de-contas",
@@ -116,7 +125,8 @@
         "公共治理"
       ],
       "example_pt": "A prestação de contas deve ser clara e acessível.",
-      "example_zh": "资金使用和工作情况的公开说明应清晰易懂。"
+      "example_zh": "资金使用和工作情况的公开说明应清晰易懂。",
+      "collocation": "A prestação de contas deve ser clara e acessível."
     },
     {
       "id": "pt-celpe-avancado-regulamentacao",
@@ -127,7 +137,8 @@
         "公共治理"
       ],
       "example_pt": "A regulamentação busca estabelecer critérios para o serviço.",
-      "example_zh": "这项规范旨在为服务确立标准。"
+      "example_zh": "这项规范旨在为服务确立标准。",
+      "collocation": "A regulamentação busca estabelecer critérios para o serviço."
     },
     {
       "id": "pt-celpe-avancado-fiscalizacao",
@@ -138,7 +149,8 @@
         "公共治理"
       ],
       "example_pt": "A fiscalização ajuda a verificar o cumprimento das regras.",
-      "example_zh": "监督检查有助于核实规则是否得到遵守。"
+      "example_zh": "监督检查有助于核实规则是否得到遵守。",
+      "collocation": "A fiscalização ajuda a verificar o cumprimento das regras."
     },
     {
       "id": "pt-celpe-avancado-investimento",
@@ -149,7 +161,8 @@
         "经济与环境"
       ],
       "example_pt": "O investimento em pesquisa pode gerar benefícios duradouros.",
-      "example_zh": "科研投入可能带来长期收益。"
+      "example_zh": "科研投入可能带来长期收益。",
+      "collocation": "O investimento em pesquisa pode gerar benefícios duradouros."
     },
     {
       "id": "pt-celpe-avancado-financiamento",
@@ -160,7 +173,8 @@
         "经济与环境"
       ],
       "example_pt": "Sem financiamento adequado, o projeto não poderá continuar.",
-      "example_zh": "没有适当的资金支持，项目将无法继续。"
+      "example_zh": "没有适当的资金支持，项目将无法继续。",
+      "collocation": "Sem financiamento adequado, o projeto não poderá continuar."
     },
     {
       "id": "pt-celpe-avancado-produtividade",
@@ -171,7 +185,8 @@
         "职场议题"
       ],
       "example_pt": "O relatório relaciona produtividade e condições de trabalho.",
-      "example_zh": "报告将生产率与工作条件联系起来。"
+      "example_zh": "报告将生产率与工作条件联系起来。",
+      "collocation": "O relatório relaciona produtividade e condições de trabalho."
     },
     {
       "id": "pt-celpe-avancado-infraestrutura",
@@ -182,7 +197,8 @@
         "公共议题"
       ],
       "example_pt": "A expansão do serviço depende de infraestrutura adequada.",
-      "example_zh": "服务扩展需要合适的基础设施。"
+      "example_zh": "服务扩展需要合适的基础设施。",
+      "collocation": "A expansão do serviço depende de infraestrutura adequada."
     },
     {
       "id": "pt-celpe-avancado-soberania",
@@ -193,7 +209,8 @@
         "公共议题"
       ],
       "example_pt": "O debate aborda a soberania sobre os recursos naturais.",
-      "example_zh": "这场讨论涉及对自然资源的主权。"
+      "example_zh": "这场讨论涉及对自然资源的主权。",
+      "collocation": "O debate aborda a soberania sobre os recursos naturais."
     },
     {
       "id": "pt-celpe-avancado-integracao",
@@ -204,7 +221,8 @@
         "公共议题"
       ],
       "example_pt": "A integração entre serviços evita a repetição de procedimentos.",
-      "example_zh": "服务之间的整合可以避免重复办理手续。"
+      "example_zh": "服务之间的整合可以避免重复办理手续。",
+      "collocation": "A integração entre serviços evita a repetição de procedimentos."
     },
     {
       "id": "pt-celpe-avancado-desinformacao",
@@ -215,7 +233,8 @@
         "媒体与技术"
       ],
       "example_pt": "Verificar as fontes é uma forma de enfrentar a desinformação.",
-      "example_zh": "核查来源是应对虚假信息传播的一种方法。"
+      "example_zh": "核查来源是应对虚假信息传播的一种方法。",
+      "collocation": "Verificar as fontes é uma forma de enfrentar a desinformação."
     },
     {
       "id": "pt-celpe-avancado-privacidade",
@@ -226,7 +245,8 @@
         "媒体与技术"
       ],
       "example_pt": "O uso de dados exige atenção à privacidade dos usuários.",
-      "example_zh": "使用数据需要重视用户隐私。"
+      "example_zh": "使用数据需要重视用户隐私。",
+      "collocation": "O uso de dados exige atenção à privacidade dos usuários."
     },
     {
       "id": "pt-celpe-avancado-vies",
@@ -237,7 +257,8 @@
         "媒体与技术"
       ],
       "example_pt": "A seleção das entrevistas pode introduzir um viés na pesquisa.",
-      "example_zh": "访谈对象的选择可能给研究带来偏差。"
+      "example_zh": "访谈对象的选择可能给研究带来偏差。",
+      "collocation": "A seleção das entrevistas pode introduzir um viés na pesquisa."
     },
     {
       "id": "pt-celpe-avancado-evidencia",
@@ -248,7 +269,8 @@
         "观点论证"
       ],
       "example_pt": "A conclusão precisa estar apoiada em evidências.",
-      "example_zh": "结论需要有证据支持。"
+      "example_zh": "结论需要有证据支持。",
+      "collocation": "A conclusão precisa estar apoiada em evidências."
     },
     {
       "id": "pt-celpe-avancado-pressuposto",
@@ -259,7 +281,8 @@
         "观点论证"
       ],
       "example_pt": "O argumento parte de um pressuposto que precisa ser discutido.",
-      "example_zh": "这个论点建立在一个需要讨论的前提上。"
+      "example_zh": "这个论点建立在一个需要讨论的前提上。",
+      "collocation": "O argumento parte de um pressuposto que precisa ser discutido."
     },
     {
       "id": "pt-celpe-avancado-argumento",
@@ -270,7 +293,8 @@
         "观点论证"
       ],
       "example_pt": "A autora apresenta um argumento convincente a favor da proposta.",
-      "example_zh": "作者提出了支持这项提议的有说服力的论据。"
+      "example_zh": "作者提出了支持这项提议的有说服力的论据。",
+      "collocation": "A autora apresenta um argumento convincente a favor da proposta."
     },
     {
       "id": "pt-celpe-avancado-contraponto",
@@ -281,7 +305,8 @@
         "观点论证"
       ],
       "example_pt": "O segundo texto oferece um contraponto à visão apresentada.",
-      "example_zh": "第二篇文章提出了与前述看法相对的观点。"
+      "example_zh": "第二篇文章提出了与前述看法相对的观点。",
+      "collocation": "O segundo texto oferece um contraponto à visão apresentada."
     },
     {
       "id": "pt-celpe-avancado-consenso",
@@ -292,7 +317,8 @@
         "协商表达"
       ],
       "example_pt": "Ainda não há consenso sobre a melhor solução.",
-      "example_zh": "人们尚未就最佳解决办法达成共识。"
+      "example_zh": "人们尚未就最佳解决办法达成共识。",
+      "collocation": "Ainda não há consenso sobre a melhor solução."
     },
     {
       "id": "pt-celpe-avancado-impasse",
@@ -303,7 +329,8 @@
         "协商表达"
       ],
       "example_pt": "A negociação chegou a um impasse por falta de acordo.",
-      "example_zh": "谈判因无法达成一致而陷入僵局。"
+      "example_zh": "谈判因无法达成一致而陷入僵局。",
+      "collocation": "A negociação chegou a um impasse por falta de acordo."
     },
     {
       "id": "pt-celpe-avancado-criterio",
@@ -314,7 +341,8 @@
         "方案评估"
       ],
       "example_pt": "Os critérios de seleção devem ser divulgados previamente.",
-      "example_zh": "遴选标准应提前公布。"
+      "example_zh": "遴选标准应提前公布。",
+      "collocation": "Os critérios de seleção devem ser divulgados previamente."
     },
     {
       "id": "pt-celpe-avancado-abrangencia",
@@ -325,7 +353,8 @@
         "方案评估"
       ],
       "example_pt": "É necessário definir a abrangência da pesquisa.",
-      "example_zh": "有必要明确研究的涵盖范围。"
+      "example_zh": "有必要明确研究的涵盖范围。",
+      "collocation": "É necessário definir a abrangência da pesquisa."
     },
     {
       "id": "pt-celpe-avancado-viabilidade",
@@ -336,7 +365,8 @@
         "方案评估"
       ],
       "example_pt": "A equipe analisou a viabilidade técnica da proposta.",
-      "example_zh": "团队分析了这项提议在技术上的可行性。"
+      "example_zh": "团队分析了这项提议在技术上的可行性。",
+      "collocation": "A equipe analisou a viabilidade técnica da proposta."
     },
     {
       "id": "pt-celpe-avancado-eficacia",
@@ -347,7 +377,8 @@
         "方案评估"
       ],
       "example_pt": "A eficácia da campanha será avaliada pelos resultados obtidos.",
-      "example_zh": "宣传活动的成效将根据取得的结果进行评估。"
+      "example_zh": "宣传活动的成效将根据取得的结果进行评估。",
+      "collocation": "A eficácia da campanha será avaliada pelos resultados obtidos."
     },
     {
       "id": "pt-celpe-avancado-eficiencia",
@@ -358,7 +389,8 @@
         "方案评估"
       ],
       "example_pt": "A eficiência depende do uso adequado de tempo e recursos.",
-      "example_zh": "效率取决于对时间和资源的合理使用。"
+      "example_zh": "效率取决于对时间和资源的合理使用。",
+      "collocation": "A eficiência depende do uso adequado de tempo e recursos."
     },
     {
       "id": "pt-celpe-avancado-coerencia",
@@ -369,7 +401,8 @@
         "文本表达"
       ],
       "example_pt": "O texto precisa manter coerência entre a proposta e a conclusão.",
-      "example_zh": "文章的提议和结论之间需要保持逻辑一致。"
+      "example_zh": "文章的提议和结论之间需要保持逻辑一致。",
+      "collocation": "O texto precisa manter coerência entre a proposta e a conclusão."
     },
     {
       "id": "pt-celpe-avancado-coesao",
@@ -380,7 +413,8 @@
         "文本表达"
       ],
       "example_pt": "As retomadas de informação ajudam a construir a coesão do texto.",
-      "example_zh": "对前文信息的照应有助于形成文章的衔接。"
+      "example_zh": "对前文信息的照应有助于形成文章的衔接。",
+      "collocation": "As retomadas de informação ajudam a construir a coesão do texto."
     },
     {
       "id": "pt-celpe-avancado-repercussao",
@@ -391,7 +425,8 @@
         "媒体与社会"
       ],
       "example_pt": "A reportagem teve grande repercussão entre os moradores.",
-      "example_zh": "这篇报道在居民中引起了很大反响。"
+      "example_zh": "这篇报道在居民中引起了很大反响。",
+      "collocation": "A reportagem teve grande repercussão entre os moradores."
     },
     {
       "id": "pt-celpe-avancado-desdobramento",
@@ -402,7 +437,8 @@
         "媒体与社会"
       ],
       "example_pt": "Precisamos acompanhar os desdobramentos da decisão.",
-      "example_zh": "我们需要跟进这项决定的后续发展。"
+      "example_zh": "我们需要跟进这项决定的后续发展。",
+      "collocation": "Precisamos acompanhar os desdobramentos da decisão."
     },
     {
       "id": "pt-celpe-avancado-fomentar",
@@ -413,7 +449,8 @@
         "政策建议"
       ],
       "example_pt": "A iniciativa pretende fomentar a produção cultural local.",
-      "example_zh": "这项倡议旨在推动本地文化创作。"
+      "example_zh": "这项倡议旨在推动本地文化创作。",
+      "collocation": "A iniciativa pretende fomentar a produção cultural local."
     },
     {
       "id": "pt-celpe-avancado-assegurar",
@@ -424,7 +461,8 @@
         "政策建议"
       ],
       "example_pt": "A proposta busca assegurar acesso contínuo ao serviço.",
-      "example_zh": "这项提议旨在保障持续使用该服务的机会。"
+      "example_zh": "这项提议旨在保障持续使用该服务的机会。",
+      "collocation": "A proposta busca assegurar acesso contínuo ao serviço."
     },
     {
       "id": "pt-celpe-avancado-mitigar",
@@ -435,7 +473,8 @@
         "政策建议"
       ],
       "example_pt": "O planejamento pode mitigar os impactos da obra.",
-      "example_zh": "规划可以减轻工程带来的影响。"
+      "example_zh": "规划可以减轻工程带来的影响。",
+      "collocation": "O planejamento pode mitigar os impactos da obra."
     },
     {
       "id": "pt-celpe-avancado-aprimorar",
@@ -446,7 +485,8 @@
         "政策建议"
       ],
       "example_pt": "O retorno dos usuários permite aprimorar o atendimento.",
-      "example_zh": "用户反馈有助于完善服务。"
+      "example_zh": "用户反馈有助于完善服务。",
+      "collocation": "O retorno dos usuários permite aprimorar o atendimento."
     },
     {
       "id": "pt-celpe-avancado-implementar",
@@ -457,7 +497,8 @@
         "政策建议"
       ],
       "example_pt": "O município vai implementar um novo sistema de coleta.",
-      "example_zh": "该市将实施一套新的收集系统。"
+      "example_zh": "该市将实施一套新的收集系统。",
+      "collocation": "O município vai implementar um novo sistema de coleta."
     },
     {
       "id": "pt-celpe-avancado-avaliar",
@@ -468,7 +509,8 @@
         "方案评估"
       ],
       "example_pt": "É preciso avaliar tanto os custos quanto os benefícios.",
-      "example_zh": "既要评估成本，也要评估收益。"
+      "example_zh": "既要评估成本，也要评估收益。",
+      "collocation": "É preciso avaliar tanto os custos quanto os benefícios."
     },
     {
       "id": "pt-celpe-avancado-sustentar",
@@ -479,7 +521,8 @@
         "观点论证"
       ],
       "example_pt": "Os dados disponíveis não sustentam essa interpretação.",
-      "example_zh": "现有数据不足以支持这种解释。"
+      "example_zh": "现有数据不足以支持这种解释。",
+      "collocation": "Os dados disponíveis não sustentam essa interpretação."
     },
     {
       "id": "pt-celpe-avancado-contestar",
@@ -490,7 +533,8 @@
         "观点论证"
       ],
       "example_pt": "Os pesquisadores contestam a conclusão do relatório.",
-      "example_zh": "研究人员对报告的结论提出质疑。"
+      "example_zh": "研究人员对报告的结论提出质疑。",
+      "collocation": "Os pesquisadores contestam a conclusão do relatório."
     },
     {
       "id": "pt-celpe-avancado-ponderar",
@@ -501,7 +545,8 @@
         "观点论证"
       ],
       "example_pt": "É necessário ponderar os efeitos de cada alternativa.",
-      "example_zh": "有必要权衡每种方案的影响。"
+      "example_zh": "有必要权衡每种方案的影响。",
+      "collocation": "É necessário ponderar os efeitos de cada alternativa."
     },
     {
       "id": "pt-celpe-avancado-corroborar",
@@ -512,7 +557,8 @@
         "观点论证"
       ],
       "example_pt": "Os resultados corroboram a hipótese inicial.",
-      "example_zh": "结果佐证了最初的假设。"
+      "example_zh": "结果佐证了最初的假设。",
+      "collocation": "Os resultados corroboram a hipótese inicial."
     },
     {
       "id": "pt-celpe-avancado-acarretar",
@@ -523,7 +569,8 @@
         "因果论证"
       ],
       "example_pt": "A falta de manutenção pode acarretar custos maiores.",
-      "example_zh": "维护不足可能导致更高的成本。"
+      "example_zh": "维护不足可能导致更高的成本。",
+      "collocation": "A falta de manutenção pode acarretar custos maiores."
     },
     {
       "id": "pt-celpe-avancado-decorrer-de",
@@ -534,7 +581,8 @@
         "因果论证"
       ],
       "example_pt": "A mudança decorre das novas necessidades dos usuários.",
-      "example_zh": "这项变化源于用户的新需求。"
+      "example_zh": "这项变化源于用户的新需求。",
+      "collocation": "A mudança decorre das novas necessidades dos usuários."
     },
     {
       "id": "pt-celpe-avancado-a-medida-que",
@@ -545,7 +593,8 @@
         "逻辑衔接"
       ],
       "example_pt": "À medida que o acesso aumenta, surgem novas demandas.",
-      "example_zh": "随着使用机会增加，新的需求也随之出现。"
+      "example_zh": "随着使用机会增加，新的需求也随之出现。",
+      "collocation": "À medida que o acesso aumenta, surgem novas demandas."
     },
     {
       "id": "pt-celpe-avancado-ainda-que",
@@ -556,7 +605,8 @@
         "逻辑衔接"
       ],
       "example_pt": "Ainda que os resultados sejam positivos, é preciso cautela.",
-      "example_zh": "即使结果积极，也需要谨慎。"
+      "example_zh": "即使结果积极，也需要谨慎。",
+      "collocation": "Ainda que os resultados sejam positivos, é preciso cautela."
     },
     {
       "id": "pt-celpe-avancado-nao-obstante",
@@ -567,7 +617,8 @@
         "逻辑衔接"
       ],
       "example_pt": "O projeto é ambicioso; não obstante, pode ser realizado em etapas.",
-      "example_zh": "这个项目目标宏大，不过可以分阶段实施。"
+      "example_zh": "这个项目目标宏大，不过可以分阶段实施。",
+      "collocation": "O projeto é ambicioso; não obstante, pode ser realizado em etapas."
     },
     {
       "id": "pt-celpe-avancado-em-contrapartida",
@@ -578,7 +629,8 @@
         "逻辑衔接"
       ],
       "example_pt": "A medida reduz custos; em contrapartida, exige maior controle.",
-      "example_zh": "这项措施降低了成本，同时也要求更严格的管理。"
+      "example_zh": "这项措施降低了成本，同时也要求更严格的管理。",
+      "collocation": "A medida reduz custos; em contrapartida, exige maior controle."
     },
     {
       "id": "pt-celpe-avancado-tendo-em-vista",
@@ -589,7 +641,8 @@
         "逻辑衔接"
       ],
       "example_pt": "Tendo em vista a procura, o prazo foi ampliado.",
-      "example_zh": "鉴于需求，期限被延长了。"
+      "example_zh": "鉴于需求，期限被延长了。",
+      "collocation": "Tendo em vista a procura, o prazo foi ampliado."
     },
     {
       "id": "pt-celpe-avancado-sobretudo",
@@ -600,7 +653,8 @@
         "重点表达"
       ],
       "example_pt": "A proposta beneficia sobretudo quem mora longe do centro.",
-      "example_zh": "这项提议尤其有利于住在远离市中心地区的人。"
+      "example_zh": "这项提议尤其有利于住在远离市中心地区的人。",
+      "collocation": "A proposta beneficia sobretudo quem mora longe do centro."
     },
     {
       "id": "pt-celpe-avancado-em-ultima-analise",
@@ -611,7 +665,8 @@
         "总结表达"
       ],
       "example_pt": "Em última análise, o objetivo é melhorar a qualidade do serviço.",
-      "example_zh": "归根结底，目标是提高服务质量。"
+      "example_zh": "归根结底，目标是提高服务质量。",
+      "collocation": "Em última análise, o objetivo é melhorar a qualidade do serviço."
     },
     {
       "id": "pt-celpe-avancado-por-conseguinte",
@@ -622,7 +677,8 @@
         "逻辑衔接"
       ],
       "example_pt": "A demanda aumentou; por conseguinte, será necessário ampliar a equipe.",
-      "example_zh": "需求增加了，因此有必要扩充团队。"
+      "example_zh": "需求增加了，因此有必要扩充团队。",
+      "collocation": "A demanda aumentou; por conseguinte, será necessário ampliar a equipe."
     },
     {
       "id": "pt-celpe-avancado-em-consonancia-com",
@@ -633,7 +689,8 @@
         "正式表达"
       ],
       "example_pt": "A proposta está em consonância com os objetivos do programa.",
-      "example_zh": "这项提议符合该计划的目标。"
+      "example_zh": "这项提议符合该计划的目标。",
+      "collocation": "A proposta está em consonância com os objetivos do programa."
     },
     {
       "id": "pt-celpe-avancado-no-que-diz-respeito-a",
@@ -644,7 +701,8 @@
         "正式表达"
       ],
       "example_pt": "No que diz respeito ao acesso, ainda há desafios.",
-      "example_zh": "就使用机会而言，仍存在一些挑战。"
+      "example_zh": "就使用机会而言，仍存在一些挑战。",
+      "collocation": "No que diz respeito ao acesso, ainda há desafios."
     },
     {
       "id": "pt-celpe-avancado-partir-do-pressuposto-de-que",
@@ -655,7 +713,8 @@
         "观点论证"
       ],
       "example_pt": "Não podemos partir do pressuposto de que todos têm internet.",
-      "example_zh": "我们不能以所有人都能上网为前提。"
+      "example_zh": "我们不能以所有人都能上网为前提。",
+      "collocation": "Não podemos partir do pressuposto de que todos têm internet."
     },
     {
       "id": "pt-celpe-avancado-abrir-mao-de",
@@ -666,7 +725,2408 @@
         "协商表达"
       ],
       "example_pt": "Não devemos abrir mão da qualidade para reduzir custos.",
-      "example_zh": "不应为了降低成本而放弃质量。"
+      "example_zh": "不应为了降低成本而放弃质量。",
+      "collocation": "Não devemos abrir mão da qualidade para reduzir custos."
+    },
+    {
+      "id": "pt-avancado-exp-061",
+      "pt": "governança",
+      "zh": "治理机制",
+      "pos": "阴性名词",
+      "collocation": "aperfeiçoar a governança",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-062",
+      "pt": "gestão pública",
+      "zh": "公共管理",
+      "pos": "阴性名词",
+      "collocation": "modernizar a gestão pública",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-063",
+      "pt": "administração",
+      "zh": "行政管理",
+      "pos": "阴性名词",
+      "collocation": "reorganizar a administração",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-064",
+      "pt": "descentralização",
+      "zh": "权力和职能下放",
+      "pos": "阴性名词",
+      "collocation": "promover a descentralização",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-065",
+      "pt": "articulação",
+      "zh": "协调衔接",
+      "pos": "阴性名词",
+      "collocation": "fortalecer a articulação institucional",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-066",
+      "pt": "coordenação",
+      "zh": "协调统筹",
+      "pos": "阴性名词",
+      "collocation": "melhorar a coordenação",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-067",
+      "pt": "cooperação",
+      "zh": "合作",
+      "pos": "阴性名词",
+      "collocation": "ampliar a cooperação",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-068",
+      "pt": "pactuação",
+      "zh": "协商约定",
+      "pos": "阴性名词",
+      "collocation": "buscar a pactuação entre setores",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-069",
+      "pt": "conselho",
+      "zh": "议事委员会",
+      "pos": "阳性名词",
+      "collocation": "integrar o conselho municipal",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-070",
+      "pt": "consulta pública",
+      "zh": "公众咨询",
+      "pos": "阴性名词",
+      "collocation": "abrir uma consulta pública",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-071",
+      "pt": "audiência pública",
+      "zh": "公众听证会",
+      "pos": "阴性名词",
+      "collocation": "realizar uma audiência pública",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-072",
+      "pt": "deliberação",
+      "zh": "审议决定",
+      "pos": "阴性名词",
+      "collocation": "respeitar a deliberação do conselho",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-073",
+      "pt": "legislação",
+      "zh": "法律法规体系",
+      "pos": "阴性名词",
+      "collocation": "cumprir a legislação vigente",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-074",
+      "pt": "norma",
+      "zh": "规范规则",
+      "pos": "阴性名词",
+      "collocation": "rever a norma",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-075",
+      "pt": "regulamento",
+      "zh": "规章条例",
+      "pos": "阳性名词",
+      "collocation": "atualizar o regulamento",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-076",
+      "pt": "diretriz",
+      "zh": "指导方针",
+      "pos": "阴性名词",
+      "collocation": "seguir as diretrizes",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-077",
+      "pt": "plano de ação",
+      "zh": "行动计划",
+      "pos": "阳性名词",
+      "collocation": "executar o plano de ação",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-078",
+      "pt": "programa social",
+      "zh": "社会项目",
+      "pos": "阳性名词",
+      "collocation": "avaliar o programa social",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-079",
+      "pt": "seguridade social",
+      "zh": "社会保障体系",
+      "pos": "阴性名词",
+      "collocation": "financiar a seguridade social",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-080",
+      "pt": "previdência",
+      "zh": "社会养老保险制度",
+      "pos": "阴性名词",
+      "collocation": "contribuir para a previdência",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-081",
+      "pt": "aposentadoria",
+      "zh": "退休及退休金",
+      "pos": "阴性名词",
+      "collocation": "requerer aposentadoria",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-082",
+      "pt": "seguro-desemprego",
+      "zh": "失业保险金",
+      "pos": "阳性名词",
+      "collocation": "solicitar o seguro-desemprego",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-083",
+      "pt": "transferência de renda",
+      "zh": "收入转移支付",
+      "pos": "阴性名词",
+      "collocation": "ampliar a transferência de renda",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-084",
+      "pt": "proteção social",
+      "zh": "社会保护",
+      "pos": "阴性名词",
+      "collocation": "fortalecer a proteção social",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-085",
+      "pt": "universalização",
+      "zh": "普及全覆盖",
+      "pos": "阴性名词",
+      "collocation": "buscar a universalização do atendimento",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-086",
+      "pt": "focalização",
+      "zh": "目标对象集中配置",
+      "pos": "阴性名词",
+      "collocation": "discutir a focalização dos benefícios",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-087",
+      "pt": "inclusão produtiva",
+      "zh": "生产就业融入",
+      "pos": "阴性名词",
+      "collocation": "promover a inclusão produtiva",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-088",
+      "pt": "exclusão",
+      "zh": "排斥排除",
+      "pos": "阴性名词",
+      "collocation": "combater a exclusão",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-089",
+      "pt": "desigualdade regional",
+      "zh": "地区差距",
+      "pos": "阴性名词",
+      "collocation": "reduzir a desigualdade regional",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-090",
+      "pt": "orçamento público",
+      "zh": "公共预算",
+      "pos": "阳性名词",
+      "collocation": "acompanhar o orçamento público",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-091",
+      "pt": "instituir",
+      "zh": "设立建立",
+      "pos": "动词",
+      "collocation": "instituir uma política",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-092",
+      "pt": "executar",
+      "zh": "执行",
+      "pos": "动词",
+      "collocation": "executar o programa",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-093",
+      "pt": "monitorar",
+      "zh": "监测",
+      "pos": "动词",
+      "collocation": "monitorar os resultados",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-094",
+      "pt": "supervisionar",
+      "zh": "监督",
+      "pos": "动词",
+      "collocation": "supervisionar a execução",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-095",
+      "pt": "reformular",
+      "zh": "重新制定",
+      "pos": "动词",
+      "collocation": "reformular a proposta",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-096",
+      "pt": "regulamentar",
+      "zh": "制定实施规则",
+      "pos": "动词",
+      "collocation": "regulamentar o serviço",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-097",
+      "pt": "fiscalizar",
+      "zh": "监督检查",
+      "pos": "动词",
+      "collocation": "fiscalizar o cumprimento da lei",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-098",
+      "pt": "vigente",
+      "zh": "现行有效的",
+      "pos": "形容词",
+      "collocation": "aplicar a legislação vigente",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-099",
+      "pt": "institucional",
+      "zh": "机构制度方面的",
+      "pos": "形容词",
+      "collocation": "fortalecer o diálogo institucional",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-100",
+      "pt": "intersetorial",
+      "zh": "跨部门的",
+      "pos": "形容词",
+      "collocation": "adotar uma abordagem intersetorial",
+      "tags": [
+        "公共治理与社会保障"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-101",
+      "pt": "informalidade",
+      "zh": "非正规就业经济",
+      "pos": "阴性名词",
+      "collocation": "reduzir a informalidade",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-102",
+      "pt": "precarização",
+      "zh": "条件不稳定恶化",
+      "pos": "阴性名词",
+      "collocation": "combater a precarização do trabalho",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-103",
+      "pt": "terceirização",
+      "zh": "外包",
+      "pos": "阴性名词",
+      "collocation": "avaliar os efeitos da terceirização",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-104",
+      "pt": "automatização",
+      "zh": "自动化",
+      "pos": "阴性名词",
+      "collocation": "acompanhar a automatização",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-105",
+      "pt": "qualificação profissional",
+      "zh": "职业技能资质",
+      "pos": "阴性名词",
+      "collocation": "investir em qualificação profissional",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-106",
+      "pt": "reconversão profissional",
+      "zh": "职业转型",
+      "pos": "阴性名词",
+      "collocation": "apoiar a reconversão profissional",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-107",
+      "pt": "negociação coletiva",
+      "zh": "集体谈判",
+      "pos": "阴性名词",
+      "collocation": "fortalecer a negociação coletiva",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-108",
+      "pt": "sindicato",
+      "zh": "工会",
+      "pos": "阳性名词",
+      "collocation": "dialogar com o sindicato",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-109",
+      "pt": "jornada reduzida",
+      "zh": "缩短工时",
+      "pos": "阴性名词",
+      "collocation": "discutir a jornada reduzida",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-110",
+      "pt": "conciliação trabalho-família",
+      "zh": "工作家庭平衡",
+      "pos": "阴性名词",
+      "collocation": "favorecer a conciliação trabalho-família",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-111",
+      "pt": "remuneração variável",
+      "zh": "浮动薪酬",
+      "pos": "阴性名词",
+      "collocation": "definir a remuneração variável",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-112",
+      "pt": "desigualdade salarial",
+      "zh": "薪酬差距",
+      "pos": "阴性名词",
+      "collocation": "medir a desigualdade salarial",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-113",
+      "pt": "distribuição de renda",
+      "zh": "收入分配",
+      "pos": "阴性名词",
+      "collocation": "melhorar a distribuição de renda",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-114",
+      "pt": "concentração de renda",
+      "zh": "收入集中",
+      "pos": "阴性名词",
+      "collocation": "analisar a concentração de renda",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-115",
+      "pt": "tributação",
+      "zh": "税收征管制度",
+      "pos": "阴性名词",
+      "collocation": "rever a tributação",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-116",
+      "pt": "arrecadação",
+      "zh": "税费征收收入",
+      "pos": "阴性名词",
+      "collocation": "aumentar a arrecadação",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-117",
+      "pt": "despesa pública",
+      "zh": "公共支出",
+      "pos": "阴性名词",
+      "collocation": "acompanhar a despesa pública",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-118",
+      "pt": "déficit",
+      "zh": "赤字缺口",
+      "pos": "阳性名词",
+      "collocation": "reduzir o déficit",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-119",
+      "pt": "superávit",
+      "zh": "盈余顺差",
+      "pos": "阳性名词",
+      "collocation": "registrar superávit",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-120",
+      "pt": "taxa de câmbio",
+      "zh": "汇率",
+      "pos": "阴性名词",
+      "collocation": "acompanhar a taxa de câmbio",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-121",
+      "pt": "taxa de juros",
+      "zh": "利率",
+      "pos": "阴性名词",
+      "collocation": "reduzir a taxa de juros",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-122",
+      "pt": "cadeia produtiva",
+      "zh": "产业链",
+      "pos": "阴性名词",
+      "collocation": "integrar a cadeia produtiva",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-123",
+      "pt": "valor agregado",
+      "zh": "附加值",
+      "pos": "阳性名词",
+      "collocation": "gerar valor agregado",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-124",
+      "pt": "matéria-prima",
+      "zh": "原材料",
+      "pos": "阴性名词",
+      "collocation": "importar matéria-prima",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-125",
+      "pt": "insumo",
+      "zh": "生产投入品",
+      "pos": "阳性名词",
+      "collocation": "reduzir o custo dos insumos",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-126",
+      "pt": "setor produtivo",
+      "zh": "生产部门",
+      "pos": "阳性名词",
+      "collocation": "ouvir o setor produtivo",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-127",
+      "pt": "competitividade",
+      "zh": "竞争力",
+      "pos": "阴性名词",
+      "collocation": "elevar a competitividade",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-128",
+      "pt": "inovação",
+      "zh": "创新",
+      "pos": "阴性名词",
+      "collocation": "estimular a inovação",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-129",
+      "pt": "pesquisa aplicada",
+      "zh": "应用研究",
+      "pos": "阴性名词",
+      "collocation": "financiar a pesquisa aplicada",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-130",
+      "pt": "economia circular",
+      "zh": "循环经济",
+      "pos": "阴性名词",
+      "collocation": "adotar a economia circular",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-131",
+      "pt": "gerar",
+      "zh": "产生创造",
+      "pos": "动词",
+      "collocation": "gerar empregos de qualidade",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-132",
+      "pt": "redistribuir",
+      "zh": "重新分配",
+      "pos": "动词",
+      "collocation": "redistribuir a renda",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-133",
+      "pt": "tributar",
+      "zh": "征税",
+      "pos": "动词",
+      "collocation": "tributar a renda",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-134",
+      "pt": "subsidiar",
+      "zh": "补贴提供依据",
+      "pos": "动词",
+      "collocation": "subsidiar o transporte público",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-135",
+      "pt": "diversificar",
+      "zh": "多样化",
+      "pos": "动词",
+      "collocation": "diversificar a produção",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-136",
+      "pt": "modernizar",
+      "zh": "现代化改造",
+      "pos": "动词",
+      "collocation": "modernizar a infraestrutura",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-137",
+      "pt": "estimular",
+      "zh": "刺激鼓励",
+      "pos": "动词",
+      "collocation": "estimular o investimento",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-138",
+      "pt": "estrutural",
+      "zh": "结构性的",
+      "pos": "形容词",
+      "collocation": "enfrentar um problema estrutural",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-139",
+      "pt": "conjuntural",
+      "zh": "形势性阶段性的",
+      "pos": "形容词",
+      "collocation": "distinguir um fator conjuntural",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-140",
+      "pt": "distributivo",
+      "zh": "分配方面的",
+      "pos": "形容词",
+      "collocation": "avaliar o efeito distributivo",
+      "tags": [
+        "劳动经济与社会转型"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-141",
+      "pt": "mudança climática",
+      "zh": "气候变化",
+      "pos": "阴性名词",
+      "collocation": "enfrentar a mudança climática",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-142",
+      "pt": "emissão",
+      "zh": "排放",
+      "pos": "阴性名词",
+      "collocation": "reduzir as emissões",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-143",
+      "pt": "gás de efeito estufa",
+      "zh": "温室气体",
+      "pos": "阳性名词",
+      "collocation": "medir gases de efeito estufa",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-144",
+      "pt": "pegada de carbono",
+      "zh": "碳足迹",
+      "pos": "阴性名词",
+      "collocation": "calcular a pegada de carbono",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-145",
+      "pt": "descarbonização",
+      "zh": "脱碳",
+      "pos": "阴性名词",
+      "collocation": "acelerar a descarbonização",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-146",
+      "pt": "adaptação climática",
+      "zh": "气候适应",
+      "pos": "阴性名词",
+      "collocation": "planejar a adaptação climática",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-147",
+      "pt": "matriz energética",
+      "zh": "能源结构",
+      "pos": "阴性名词",
+      "collocation": "diversificar a matriz energética",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-148",
+      "pt": "matriz elétrica",
+      "zh": "发电能源结构",
+      "pos": "阴性名词",
+      "collocation": "avaliar a matriz elétrica",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-149",
+      "pt": "energia eólica",
+      "zh": "风能",
+      "pos": "阴性名词",
+      "collocation": "expandir a energia eólica",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-150",
+      "pt": "energia solar",
+      "zh": "太阳能",
+      "pos": "阴性名词",
+      "collocation": "aproveitar a energia solar",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-151",
+      "pt": "eficiência energética",
+      "zh": "能源效率",
+      "pos": "阴性名词",
+      "collocation": "melhorar a eficiência energética",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-152",
+      "pt": "geração distribuída",
+      "zh": "分布式发电",
+      "pos": "阴性名词",
+      "collocation": "incentivar a geração distribuída",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-153",
+      "pt": "biodiversidade",
+      "zh": "生物多样性",
+      "pos": "阴性名词",
+      "collocation": "proteger a biodiversidade",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-154",
+      "pt": "ecossistema",
+      "zh": "生态系统",
+      "pos": "阳性名词",
+      "collocation": "recuperar o ecossistema",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-155",
+      "pt": "conservação",
+      "zh": "生态保护保存",
+      "pos": "阴性名词",
+      "collocation": "financiar a conservação",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-156",
+      "pt": "restauração",
+      "zh": "修复恢复",
+      "pos": "阴性名词",
+      "collocation": "promover a restauração florestal",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-157",
+      "pt": "degradação",
+      "zh": "退化恶化",
+      "pos": "阴性名词",
+      "collocation": "conter a degradação ambiental",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-158",
+      "pt": "licenciamento ambiental",
+      "zh": "环境许可程序",
+      "pos": "阳性名词",
+      "collocation": "exigir licenciamento ambiental",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-159",
+      "pt": "impacto ambiental",
+      "zh": "环境影响",
+      "pos": "阳性名词",
+      "collocation": "avaliar o impacto ambiental",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-160",
+      "pt": "resíduo sólido",
+      "zh": "固体废物",
+      "pos": "阳性名词",
+      "collocation": "gerenciar os resíduos sólidos",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-161",
+      "pt": "logística reversa",
+      "zh": "逆向回收物流",
+      "pos": "阴性名词",
+      "collocation": "estruturar a logística reversa",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-162",
+      "pt": "esgotamento sanitário",
+      "zh": "污水收集处理",
+      "pos": "阳性名词",
+      "collocation": "ampliar o esgotamento sanitário",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-163",
+      "pt": "drenagem",
+      "zh": "排水",
+      "pos": "阴性名词",
+      "collocation": "melhorar a drenagem urbana",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-164",
+      "pt": "impermeabilização do solo",
+      "zh": "地表不透水化",
+      "pos": "阴性名词",
+      "collocation": "limitar a impermeabilização do solo",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-165",
+      "pt": "ilha de calor",
+      "zh": "城市热岛",
+      "pos": "阴性名词",
+      "collocation": "reduzir as ilhas de calor",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-166",
+      "pt": "arborização",
+      "zh": "植树绿化",
+      "pos": "阴性名词",
+      "collocation": "ampliar a arborização",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-167",
+      "pt": "ocupação urbana",
+      "zh": "城市土地占用",
+      "pos": "阴性名词",
+      "collocation": "ordenar a ocupação urbana",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-168",
+      "pt": "regularização fundiária",
+      "zh": "土地权属正规化",
+      "pos": "阴性名词",
+      "collocation": "promover a regularização fundiária",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-169",
+      "pt": "adensamento",
+      "zh": "密度增加",
+      "pos": "阳性名词",
+      "collocation": "planejar o adensamento urbano",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-170",
+      "pt": "infraestrutura verde",
+      "zh": "绿色基础设施",
+      "pos": "阴性名词",
+      "collocation": "implantar infraestrutura verde",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-171",
+      "pt": "conservar",
+      "zh": "保护保存",
+      "pos": "动词",
+      "collocation": "conservar áreas naturais",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-172",
+      "pt": "restaurar",
+      "zh": "修复",
+      "pos": "动词",
+      "collocation": "restaurar uma área degradada",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-173",
+      "pt": "degradar",
+      "zh": "使退化",
+      "pos": "动词",
+      "collocation": "degradar o solo",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-174",
+      "pt": "compensar",
+      "zh": "补偿抵消",
+      "pos": "动词",
+      "collocation": "compensar as emissões",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-175",
+      "pt": "requalificar",
+      "zh": "重新改善功能品质",
+      "pos": "动词",
+      "collocation": "requalificar o espaço urbano",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-176",
+      "pt": "implantar",
+      "zh": "部署建设",
+      "pos": "动词",
+      "collocation": "implantar uma rede de drenagem",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-177",
+      "pt": "revitalizar",
+      "zh": "使恢复活力",
+      "pos": "动词",
+      "collocation": "revitalizar o centro da cidade",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-178",
+      "pt": "ambientalmente sustentável",
+      "zh": "环境上可持续的",
+      "pos": "形容词",
+      "collocation": "adotar uma solução ambientalmente sustentável",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-179",
+      "pt": "renovável",
+      "zh": "可再生的",
+      "pos": "形容词",
+      "collocation": "priorizar uma fonte renovável",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-180",
+      "pt": "resiliente",
+      "zh": "有适应恢复力的",
+      "pos": "形容词",
+      "collocation": "construir uma cidade resiliente",
+      "tags": [
+        "环境能源与城市政策"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-181",
+      "pt": "inteligência artificial",
+      "zh": "人工智能",
+      "pos": "阴性名词",
+      "collocation": "regular a inteligência artificial",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-182",
+      "pt": "algoritmo",
+      "zh": "算法",
+      "pos": "阳性名词",
+      "collocation": "auditar um algoritmo",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-183",
+      "pt": "plataforma digital",
+      "zh": "数字平台",
+      "pos": "阴性名词",
+      "collocation": "usar uma plataforma digital",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-184",
+      "pt": "moderação de conteúdo",
+      "zh": "内容审核",
+      "pos": "阴性名词",
+      "collocation": "rever a moderação de conteúdo",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-185",
+      "pt": "checagem de fatos",
+      "zh": "事实核查",
+      "pos": "阴性名词",
+      "collocation": "apoiar a checagem de fatos",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-186",
+      "pt": "informação enganosa",
+      "zh": "误导性信息",
+      "pos": "阴性名词",
+      "collocation": "identificar informação enganosa",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-187",
+      "pt": "manipulação",
+      "zh": "操纵",
+      "pos": "阴性名词",
+      "collocation": "reconhecer a manipulação",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-188",
+      "pt": "polarização",
+      "zh": "两极化",
+      "pos": "阴性名词",
+      "collocation": "aprofundar a polarização",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-189",
+      "pt": "bolha informacional",
+      "zh": "信息茧房",
+      "pos": "阴性名词",
+      "collocation": "sair da bolha informacional",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-190",
+      "pt": "alfabetização midiática",
+      "zh": "媒体素养教育",
+      "pos": "阴性名词",
+      "collocation": "promover a alfabetização midiática",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-191",
+      "pt": "proteção de dados",
+      "zh": "数据保护",
+      "pos": "阴性名词",
+      "collocation": "reforçar a proteção de dados",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-192",
+      "pt": "consentimento",
+      "zh": "知情同意许可",
+      "pos": "阳性名词",
+      "collocation": "obter consentimento informado",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-193",
+      "pt": "dado pessoal",
+      "zh": "个人数据",
+      "pos": "阳性名词",
+      "collocation": "proteger dados pessoais",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-194",
+      "pt": "rastreabilidade",
+      "zh": "可追溯性",
+      "pos": "阴性名词",
+      "collocation": "garantir a rastreabilidade",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-195",
+      "pt": "vigilância",
+      "zh": "监视监测",
+      "pos": "阴性名词",
+      "collocation": "debater a vigilância digital",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-196",
+      "pt": "segurança digital",
+      "zh": "数字安全",
+      "pos": "阴性名词",
+      "collocation": "melhorar a segurança digital",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-197",
+      "pt": "vazamento de dados",
+      "zh": "数据泄露",
+      "pos": "阳性名词",
+      "collocation": "comunicar um vazamento de dados",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-198",
+      "pt": "fraude",
+      "zh": "欺诈",
+      "pos": "阴性名词",
+      "collocation": "prevenir fraudes digitais",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-199",
+      "pt": "golpe",
+      "zh": "诈骗骗局",
+      "pos": "阳性名词",
+      "collocation": "identificar um golpe",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-200",
+      "pt": "autenticação",
+      "zh": "身份验证",
+      "pos": "阴性名词",
+      "collocation": "ativar a autenticação em duas etapas",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-201",
+      "pt": "exclusão digital",
+      "zh": "数字鸿沟排斥",
+      "pos": "阴性名词",
+      "collocation": "combater a exclusão digital",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-202",
+      "pt": "conectividade",
+      "zh": "网络连接能力",
+      "pos": "阴性名词",
+      "collocation": "ampliar a conectividade",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-203",
+      "pt": "interoperabilidade",
+      "zh": "互操作性",
+      "pos": "阴性名词",
+      "collocation": "assegurar a interoperabilidade",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-204",
+      "pt": "usabilidade",
+      "zh": "易用性",
+      "pos": "阴性名词",
+      "collocation": "testar a usabilidade",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-205",
+      "pt": "acessibilidade digital",
+      "zh": "数字无障碍",
+      "pos": "阴性名词",
+      "collocation": "garantir acessibilidade digital",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-206",
+      "pt": "produção de conteúdo",
+      "zh": "内容生产",
+      "pos": "阴性名词",
+      "collocation": "orientar a produção de conteúdo",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-207",
+      "pt": "circulação de informações",
+      "zh": "信息传播流通",
+      "pos": "阴性名词",
+      "collocation": "analisar a circulação de informações",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-208",
+      "pt": "engajamento",
+      "zh": "参与互动",
+      "pos": "阳性名词",
+      "collocation": "medir o engajamento",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-209",
+      "pt": "monetização",
+      "zh": "变现",
+      "pos": "阴性名词",
+      "collocation": "discutir a monetização",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-210",
+      "pt": "propriedade intelectual",
+      "zh": "知识产权",
+      "pos": "阴性名词",
+      "collocation": "respeitar a propriedade intelectual",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-211",
+      "pt": "checar",
+      "zh": "核查",
+      "pos": "动词",
+      "collocation": "checar a origem da imagem",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-212",
+      "pt": "rastrear",
+      "zh": "追踪",
+      "pos": "动词",
+      "collocation": "rastrear a circulação da mensagem",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-213",
+      "pt": "proteger",
+      "zh": "保护",
+      "pos": "动词",
+      "collocation": "proteger os usuários",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-214",
+      "pt": "consentir",
+      "zh": "同意许可",
+      "pos": "动词",
+      "collocation": "consentir com o tratamento dos dados",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-215",
+      "pt": "armazenar",
+      "zh": "储存",
+      "pos": "动词",
+      "collocation": "armazenar informações",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-216",
+      "pt": "processar",
+      "zh": "处理",
+      "pos": "动词",
+      "collocation": "processar dados pessoais",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-217",
+      "pt": "regular",
+      "zh": "调节规范",
+      "pos": "动词",
+      "collocation": "regular o uso da tecnologia",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-218",
+      "pt": "automatizado",
+      "zh": "自动化处理的",
+      "pos": "形容词",
+      "collocation": "adotar um processo automatizado",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-219",
+      "pt": "transparente",
+      "zh": "透明的",
+      "pos": "形容词",
+      "collocation": "tornar o procedimento transparente",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-220",
+      "pt": "verificável",
+      "zh": "可核实的",
+      "pos": "形容词",
+      "collocation": "apresentar uma informação verificável",
+      "tags": [
+        "数字社会与媒体素养"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-221",
+      "pt": "hipótese",
+      "zh": "假设",
+      "pos": "阴性名词",
+      "collocation": "formular uma hipótese",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-222",
+      "pt": "metodologia",
+      "zh": "方法体系",
+      "pos": "阴性名词",
+      "collocation": "descrever a metodologia",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-223",
+      "pt": "amostra",
+      "zh": "样本",
+      "pos": "阴性名词",
+      "collocation": "selecionar uma amostra",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-224",
+      "pt": "representatividade",
+      "zh": "代表性",
+      "pos": "阴性名词",
+      "collocation": "verificar a representatividade",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-225",
+      "pt": "variável",
+      "zh": "变量",
+      "pos": "阴性名词",
+      "collocation": "controlar uma variável",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-226",
+      "pt": "correlação",
+      "zh": "相关性",
+      "pos": "阴性名词",
+      "collocation": "identificar uma correlação",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-227",
+      "pt": "causalidade",
+      "zh": "因果性",
+      "pos": "阴性名词",
+      "collocation": "não confundir correlação com causalidade",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-228",
+      "pt": "margem de erro",
+      "zh": "误差范围",
+      "pos": "阴性名词",
+      "collocation": "informar a margem de erro",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-229",
+      "pt": "confiabilidade",
+      "zh": "可靠性",
+      "pos": "阴性名词",
+      "collocation": "avaliar a confiabilidade",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-230",
+      "pt": "validade científica",
+      "zh": "科学有效性",
+      "pos": "阴性名词",
+      "collocation": "verificar a validade científica",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-231",
+      "pt": "generalização",
+      "zh": "概括推广",
+      "pos": "阴性名词",
+      "collocation": "evitar uma generalização indevida",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-232",
+      "pt": "inferência",
+      "zh": "推断",
+      "pos": "阴性名词",
+      "collocation": "fundamentar uma inferência",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-233",
+      "pt": "observação",
+      "zh": "观察",
+      "pos": "阴性名词",
+      "collocation": "registrar uma observação",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-234",
+      "pt": "experimento",
+      "zh": "实验",
+      "pos": "阳性名词",
+      "collocation": "realizar um experimento",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-235",
+      "pt": "coleta de dados",
+      "zh": "数据收集",
+      "pos": "阴性名词",
+      "collocation": "planejar a coleta de dados",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-236",
+      "pt": "análise qualitativa",
+      "zh": "定性分析",
+      "pos": "阴性名词",
+      "collocation": "fazer uma análise qualitativa",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-237",
+      "pt": "análise quantitativa",
+      "zh": "定量分析",
+      "pos": "阴性名词",
+      "collocation": "realizar uma análise quantitativa",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-238",
+      "pt": "indicador",
+      "zh": "指标",
+      "pos": "阳性名词",
+      "collocation": "definir um indicador",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-239",
+      "pt": "parâmetro",
+      "zh": "参数参照标准",
+      "pos": "阳性名词",
+      "collocation": "adotar um parâmetro",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-240",
+      "pt": "escala",
+      "zh": "尺度量表",
+      "pos": "阴性名词",
+      "collocation": "estabelecer uma escala",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-241",
+      "pt": "comparação temporal",
+      "zh": "时间维度比较",
+      "pos": "阴性名词",
+      "collocation": "fazer uma comparação temporal",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-242",
+      "pt": "série histórica",
+      "zh": "历史时间序列",
+      "pos": "阴性名词",
+      "collocation": "examinar a série histórica",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-243",
+      "pt": "levantamento amostral",
+      "zh": "抽样调查",
+      "pos": "阳性名词",
+      "collocation": "conduzir um levantamento amostral",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-244",
+      "pt": "hipótese alternativa",
+      "zh": "备择假设",
+      "pos": "阴性名词",
+      "collocation": "testar a hipótese alternativa",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-245",
+      "pt": "revisão bibliográfica",
+      "zh": "文献综述",
+      "pos": "阴性名词",
+      "collocation": "apresentar a revisão bibliográfica",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-246",
+      "pt": "revisão por pares",
+      "zh": "同行评审",
+      "pos": "阴性名词",
+      "collocation": "submeter à revisão por pares",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-247",
+      "pt": "fundamentação",
+      "zh": "依据论证基础",
+      "pos": "阴性名词",
+      "collocation": "expor a fundamentação",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-248",
+      "pt": "interpretação",
+      "zh": "解释解读",
+      "pos": "阴性名词",
+      "collocation": "rever a interpretação",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-249",
+      "pt": "objeção",
+      "zh": "异议",
+      "pos": "阴性名词",
+      "collocation": "responder a uma objeção",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-250",
+      "pt": "refutação",
+      "zh": "反驳",
+      "pos": "阴性名词",
+      "collocation": "elaborar uma refutação",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-251",
+      "pt": "fundamentar",
+      "zh": "为提供依据",
+      "pos": "动词",
+      "collocation": "fundamentar o argumento",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-252",
+      "pt": "demonstrar",
+      "zh": "证明展示",
+      "pos": "动词",
+      "collocation": "demonstrar a relação",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-253",
+      "pt": "constatar",
+      "zh": "查明确认",
+      "pos": "动词",
+      "collocation": "constatar uma mudança",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-254",
+      "pt": "mensurar",
+      "zh": "测量",
+      "pos": "动词",
+      "collocation": "mensurar o impacto",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-255",
+      "pt": "estimar",
+      "zh": "估计",
+      "pos": "动词",
+      "collocation": "estimar a demanda",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-256",
+      "pt": "inferir",
+      "zh": "推断",
+      "pos": "动词",
+      "collocation": "inferir a partir dos dados",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-257",
+      "pt": "comprovar",
+      "zh": "证实",
+      "pos": "动词",
+      "collocation": "comprovar uma afirmação",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-258",
+      "pt": "empírico",
+      "zh": "经验实证的",
+      "pos": "形容词",
+      "collocation": "utilizar um dado empírico",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-259",
+      "pt": "consistente",
+      "zh": "一致而有根据的",
+      "pos": "形容词",
+      "collocation": "apresentar resultados consistentes",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-260",
+      "pt": "relevante",
+      "zh": "相关重要的",
+      "pos": "形容词",
+      "collocation": "selecionar um fator relevante",
+      "tags": [
+        "调查证据与批判性分析"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-261",
+      "pt": "persuasão",
+      "zh": "说服",
+      "pos": "阴性名词",
+      "collocation": "usar estratégias de persuasão",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-262",
+      "pt": "ponderação",
+      "zh": "权衡考量",
+      "pos": "阴性名词",
+      "collocation": "fazer uma ponderação",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-263",
+      "pt": "recomendação",
+      "zh": "建议推荐",
+      "pos": "阴性名词",
+      "collocation": "formular uma recomendação",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-264",
+      "pt": "intervenção",
+      "zh": "干预介入",
+      "pos": "阴性名词",
+      "collocation": "propor uma intervenção",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-265",
+      "pt": "implementação",
+      "zh": "实施",
+      "pos": "阴性名词",
+      "collocation": "acompanhar a implementação",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-266",
+      "pt": "aprimoramento",
+      "zh": "改进完善",
+      "pos": "阳性名词",
+      "collocation": "buscar o aprimoramento contínuo",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-267",
+      "pt": "enfrentamento",
+      "zh": "应对解决",
+      "pos": "阳性名词",
+      "collocation": "fortalecer o enfrentamento do problema",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-268",
+      "pt": "reversão",
+      "zh": "逆转",
+      "pos": "阴性名词",
+      "collocation": "possibilitar a reversão do quadro",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-269",
+      "pt": "manutenção do serviço",
+      "zh": "维持服务",
+      "pos": "阴性名词",
+      "collocation": "assegurar a manutenção do serviço",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-270",
+      "pt": "responsabilização",
+      "zh": "责任追究",
+      "pos": "阴性名词",
+      "collocation": "prever mecanismos de responsabilização",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-271",
+      "pt": "articular",
+      "zh": "协调组织",
+      "pos": "动词",
+      "collocation": "articular diferentes propostas",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-272",
+      "pt": "compatibilizar",
+      "zh": "使相容协调",
+      "pos": "动词",
+      "collocation": "compatibilizar interesses",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-273",
+      "pt": "consolidar",
+      "zh": "巩固整合",
+      "pos": "动词",
+      "collocation": "consolidar uma política",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-274",
+      "pt": "promover",
+      "zh": "促进推动",
+      "pos": "动词",
+      "collocation": "promover a inclusão",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-275",
+      "pt": "contemplar",
+      "zh": "涵盖兼顾",
+      "pos": "动词",
+      "collocation": "contemplar diferentes necessidades",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-276",
+      "pt": "restringir",
+      "zh": "限制",
+      "pos": "动词",
+      "collocation": "restringir o uso",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-277",
+      "pt": "abranger",
+      "zh": "涵盖",
+      "pos": "动词",
+      "collocation": "abranger todo o território",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-278",
+      "pt": "reverter",
+      "zh": "扭转",
+      "pos": "动词",
+      "collocation": "reverter uma tendência",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-279",
+      "pt": "revisar",
+      "zh": "审查修订",
+      "pos": "动词",
+      "collocation": "revisar os critérios",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-280",
+      "pt": "apontar",
+      "zh": "指出",
+      "pos": "动词",
+      "collocation": "apontar uma limitação",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-281",
+      "pt": "frisar",
+      "zh": "强调",
+      "pos": "动词",
+      "collocation": "frisar a importância",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-282",
+      "pt": "contrapor",
+      "zh": "对照反驳",
+      "pos": "动词",
+      "collocation": "contrapor argumentos",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-283",
+      "pt": "evidenciar",
+      "zh": "显示使明显",
+      "pos": "动词",
+      "collocation": "evidenciar a desigualdade",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-284",
+      "pt": "ressaltar",
+      "zh": "突出强调",
+      "pos": "动词",
+      "collocation": "ressaltar uma vantagem",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-285",
+      "pt": "explicitar",
+      "zh": "明示阐明",
+      "pos": "动词",
+      "collocation": "explicitar os objetivos",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-286",
+      "pt": "contextualizar",
+      "zh": "置于背景解释",
+      "pos": "动词",
+      "collocation": "contextualizar os resultados",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-287",
+      "pt": "delimitar",
+      "zh": "界定",
+      "pos": "动词",
+      "collocation": "delimitar o problema",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-288",
+      "pt": "aprofundar",
+      "zh": "深化",
+      "pos": "动词",
+      "collocation": "aprofundar a análise",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-289",
+      "pt": "pertinente",
+      "zh": "切题适当的",
+      "pos": "形容词",
+      "collocation": "fazer uma observação pertinente",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-290",
+      "pt": "plausível",
+      "zh": "合理可信的",
+      "pos": "形容词",
+      "collocation": "apresentar uma explicação plausível",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-291",
+      "pt": "por um lado",
+      "zh": "一方面",
+      "pos": "表达",
+      "collocation": "por um lado, a proposta amplia o acesso",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-292",
+      "pt": "em decorrência de",
+      "zh": "由于作为后果",
+      "pos": "表达",
+      "collocation": "em decorrência da mudança",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-293",
+      "pt": "em virtude de",
+      "zh": "由于",
+      "pos": "表达",
+      "collocation": "em virtude da escassez de recursos",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-294",
+      "pt": "sob essa perspectiva",
+      "zh": "从这一视角",
+      "pos": "表达",
+      "collocation": "sob essa perspectiva, há avanços",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-295",
+      "pt": "nesse sentido",
+      "zh": "就此而言",
+      "pos": "表达",
+      "collocation": "nesse sentido, cabe agir",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-296",
+      "pt": "sob esse aspecto",
+      "zh": "在这一方面",
+      "pos": "表达",
+      "collocation": "sob esse aspecto, a medida é positiva",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-297",
+      "pt": "diante desse cenário",
+      "zh": "面对这一情景",
+      "pos": "表达",
+      "collocation": "diante desse cenário, recomenda-se a revisão",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-298",
+      "pt": "a princípio",
+      "zh": "起初；最初",
+      "pos": "表达",
+      "collocation": "a princípio, a medida seria temporária",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-299",
+      "pt": "em princípio",
+      "zh": "原则上一般而言",
+      "pos": "表达",
+      "collocation": "em princípio, todos podem participar",
+      "tags": [
+        "论证行动与书面表达"
+      ]
+    },
+    {
+      "id": "pt-avancado-exp-300",
+      "pt": "ao contrário do que",
+      "zh": "与某说法相反",
+      "pos": "表达",
+      "collocation": "ao contrário do que se supõe",
+      "tags": [
+        "论证行动与书面表达"
+      ]
     }
   ]
 }

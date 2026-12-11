@@ -6,7 +6,7 @@
   "title": "Celpe-Bras · 中高级词库",
   "focus": "概括信息、比较方案，说明原因与结果。",
   "curation": "本站按 Celpe-Bras 能力描述整理的备考精选词库，非官方指定词表。",
-  "source_url": "https://www.gov.br/inep/pt-br/relatorio-anual-de-atividades-e-gestao-do-inep-2025/avaliacoes-e-exames-educacionais/avaliacoes-exames-nacionais/celpe-bras",
+  "source_url": "https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes-1/certificado-de-proficiencia-em-lingua-portuguesa-para-estrangeiros-celpe-bras",
   "words": [
     {
       "id": "pt-celpe-intermediario-superior-acesso",
@@ -17,7 +17,8 @@
         "社会议题"
       ],
       "example_pt": "O projeto amplia o acesso à cultura na periferia.",
-      "example_zh": "该项目增加了城市外围居民接触文化的机会。"
+      "example_zh": "该项目增加了城市外围居民接触文化的机会。",
+      "collocation": "O projeto amplia o acesso à cultura na periferia."
     },
     {
       "id": "pt-celpe-intermediario-superior-acessibilidade",
@@ -28,7 +29,8 @@
         "社会议题"
       ],
       "example_pt": "O museu precisa melhorar a acessibilidade.",
-      "example_zh": "这座博物馆需要改善无障碍条件。"
+      "example_zh": "这座博物馆需要改善无障碍条件。",
+      "collocation": "O museu precisa melhorar a acessibilidade."
     },
     {
       "id": "pt-celpe-intermediario-superior-desigualdade",
@@ -39,7 +41,8 @@
         "社会议题"
       ],
       "example_pt": "A desigualdade afeta o acesso à educação.",
-      "example_zh": "不平等影响人们获得教育的机会。"
+      "example_zh": "不平等影响人们获得教育的机会。",
+      "collocation": "A desigualdade afeta o acesso à educação."
     },
     {
       "id": "pt-celpe-intermediario-superior-sustentabilidade",
@@ -50,7 +53,8 @@
         "环境"
       ],
       "example_pt": "A empresa apresentou um plano de sustentabilidade.",
-      "example_zh": "这家公司提出了一项可持续发展计划。"
+      "example_zh": "这家公司提出了一项可持续发展计划。",
+      "collocation": "A empresa apresentou um plano de sustentabilidade."
     },
     {
       "id": "pt-celpe-intermediario-superior-mobilidade-urbana",
@@ -61,7 +65,8 @@
         "城市议题"
       ],
       "example_pt": "As ciclovias ajudam a melhorar a mobilidade urbana.",
-      "example_zh": "自行车道有助于改善城市交通出行。"
+      "example_zh": "自行车道有助于改善城市交通出行。",
+      "collocation": "As ciclovias ajudam a melhorar a mobilidade urbana."
     },
     {
       "id": "pt-celpe-intermediario-superior-saneamento-basico",
@@ -72,7 +77,8 @@
         "城市议题"
       ],
       "example_pt": "O saneamento básico inclui o tratamento de esgoto.",
-      "example_zh": "基本公共卫生设施包括污水处理设施。"
+      "example_zh": "基本公共卫生设施包括污水处理设施。",
+      "collocation": "O saneamento básico inclui o tratamento de esgoto."
     },
     {
       "id": "pt-celpe-intermediario-superior-qualidade-de-vida",
@@ -83,7 +89,8 @@
         "健康与生活"
       ],
       "example_pt": "Áreas verdes contribuem para a qualidade de vida.",
-      "example_zh": "绿地有助于提高生活质量。"
+      "example_zh": "绿地有助于提高生活质量。",
+      "collocation": "Áreas verdes contribuem para a qualidade de vida."
     },
     {
       "id": "pt-celpe-intermediario-superior-bem-estar",
@@ -94,7 +101,8 @@
         "健康与生活"
       ],
       "example_pt": "O descanso é importante para o bem-estar.",
-      "example_zh": "休息对身心健康很重要。"
+      "example_zh": "休息对身心健康很重要。",
+      "collocation": "O descanso é importante para o bem-estar."
     },
     {
       "id": "pt-celpe-intermediario-superior-renda",
@@ -105,7 +113,8 @@
         "经济生活"
       ],
       "example_pt": "O programa atende famílias de baixa renda.",
-      "example_zh": "该计划面向低收入家庭。"
+      "example_zh": "该计划面向低收入家庭。",
+      "collocation": "O programa atende famílias de baixa renda."
     },
     {
       "id": "pt-celpe-intermediario-superior-custo-de-vida",
@@ -116,7 +125,8 @@
         "经济生活"
       ],
       "example_pt": "O custo de vida aumentou nas grandes cidades.",
-      "example_zh": "大城市的生活成本上升了。"
+      "example_zh": "大城市的生活成本上升了。",
+      "collocation": "O custo de vida aumentou nas grandes cidades."
     },
     {
       "id": "pt-celpe-intermediario-superior-empregabilidade",
@@ -127,7 +137,8 @@
         "职场教育"
       ],
       "example_pt": "A formação técnica pode aumentar a empregabilidade.",
-      "example_zh": "技术教育可以提高就业能力。"
+      "example_zh": "技术教育可以提高就业能力。",
+      "collocation": "A formação técnica pode aumentar a empregabilidade."
     },
     {
       "id": "pt-celpe-intermediario-superior-formacao-profissional",
@@ -138,7 +149,8 @@
         "职场教育"
       ],
       "example_pt": "A formação profissional deve acompanhar as mudanças do mercado.",
-      "example_zh": "职业教育应跟上市场变化。"
+      "example_zh": "职业教育应跟上市场变化。",
+      "collocation": "A formação profissional deve acompanhar as mudanças do mercado."
     },
     {
       "id": "pt-celpe-intermediario-superior-capacitacao",
@@ -149,7 +161,8 @@
         "职场教育"
       ],
       "example_pt": "Os funcionários participaram de uma capacitação.",
-      "example_zh": "员工们参加了一次培训。"
+      "example_zh": "员工们参加了一次培训。",
+      "collocation": "Os funcionários participaram de uma capacitação."
     },
     {
       "id": "pt-celpe-intermediario-superior-inclusao",
@@ -160,7 +173,8 @@
         "社会议题"
       ],
       "example_pt": "A inclusão digital depende de acesso e orientação.",
-      "example_zh": "数字融入需要使用条件和指导。"
+      "example_zh": "数字融入需要使用条件和指导。",
+      "collocation": "A inclusão digital depende de acesso e orientação."
     },
     {
       "id": "pt-celpe-intermediario-superior-diversidade",
@@ -171,7 +185,8 @@
         "社会议题"
       ],
       "example_pt": "A escola valoriza a diversidade cultural dos alunos.",
-      "example_zh": "学校重视学生的文化多样性。"
+      "example_zh": "学校重视学生的文化多样性。",
+      "collocation": "A escola valoriza a diversidade cultural dos alunos."
     },
     {
       "id": "pt-celpe-intermediario-superior-preconceito",
@@ -182,7 +197,8 @@
         "社会议题"
       ],
       "example_pt": "A campanha promove o diálogo para combater o preconceito.",
-      "example_zh": "这项宣传活动通过促进对话来反对偏见。"
+      "example_zh": "这项宣传活动通过促进对话来反对偏见。",
+      "collocation": "A campanha promove o diálogo para combater o preconceito."
     },
     {
       "id": "pt-celpe-intermediario-superior-violencia",
@@ -193,7 +209,8 @@
         "社会议题"
       ],
       "example_pt": "O relatório discute formas de prevenir a violência.",
-      "example_zh": "这份报告讨论了预防暴力的方法。"
+      "example_zh": "这份报告讨论了预防暴力的方法。",
+      "collocation": "O relatório discute formas de prevenir a violência."
     },
     {
       "id": "pt-celpe-intermediario-superior-participacao-social",
@@ -204,7 +221,8 @@
         "社会议题"
       ],
       "example_pt": "As reuniões incentivam a participação social.",
-      "example_zh": "这些会议鼓励公众参与。"
+      "example_zh": "这些会议鼓励公众参与。",
+      "collocation": "As reuniões incentivam a participação social."
     },
     {
       "id": "pt-celpe-intermediario-superior-conscientizacao",
@@ -215,7 +233,8 @@
         "环境"
       ],
       "example_pt": "A conscientização ajuda a reduzir o desperdício.",
-      "example_zh": "提高认识有助于减少浪费。"
+      "example_zh": "提高认识有助于减少浪费。",
+      "collocation": "A conscientização ajuda a reduzir o desperdício."
     },
     {
       "id": "pt-celpe-intermediario-superior-iniciativa",
@@ -226,7 +245,8 @@
         "社会行动"
       ],
       "example_pt": "A iniciativa surgiu de uma associação de moradores.",
-      "example_zh": "这项倡议由一个居民协会发起。"
+      "example_zh": "这项倡议由一个居民协会发起。",
+      "collocation": "A iniciativa surgiu de uma associação de moradores."
     },
     {
       "id": "pt-celpe-intermediario-superior-levantamento",
@@ -237,7 +257,8 @@
         "信息概括"
       ],
       "example_pt": "O levantamento reuniu informações sobre o transporte.",
-      "example_zh": "这项调查收集了有关交通的信息。"
+      "example_zh": "这项调查收集了有关交通的信息。",
+      "collocation": "O levantamento reuniu informações sobre o transporte."
     },
     {
       "id": "pt-celpe-intermediario-superior-pesquisa-de-opiniao",
@@ -248,7 +269,8 @@
         "信息概括"
       ],
       "example_pt": "A pesquisa de opinião ouviu moradores de vários bairros.",
-      "example_zh": "这项民意调查采访了多个社区的居民。"
+      "example_zh": "这项民意调查采访了多个社区的居民。",
+      "collocation": "A pesquisa de opinião ouviu moradores de vários bairros."
     },
     {
       "id": "pt-celpe-intermediario-superior-dado",
@@ -259,7 +281,8 @@
         "信息概括"
       ],
       "example_pt": "Os dados mostram uma mudança nos hábitos de consumo.",
-      "example_zh": "数据显示消费习惯发生了变化。"
+      "example_zh": "数据显示消费习惯发生了变化。",
+      "collocation": "Os dados mostram uma mudança nos hábitos de consumo."
     },
     {
       "id": "pt-celpe-intermediario-superior-percentual",
@@ -270,7 +293,8 @@
         "信息概括"
       ],
       "example_pt": "O percentual de usuários aumentou neste ano.",
-      "example_zh": "今年使用者的比例上升了。"
+      "example_zh": "今年使用者的比例上升了。",
+      "collocation": "O percentual de usuários aumentou neste ano."
     },
     {
       "id": "pt-celpe-intermediario-superior-tendencia",
@@ -281,7 +305,8 @@
         "信息概括"
       ],
       "example_pt": "A tendência é que mais pessoas usem a bicicleta.",
-      "example_zh": "趋势是将有更多人骑自行车。"
+      "example_zh": "趋势是将有更多人骑自行车。",
+      "collocation": "A tendência é que mais pessoas usem a bicicleta."
     },
     {
       "id": "pt-celpe-intermediario-superior-aumento",
@@ -292,7 +317,8 @@
         "信息概括"
       ],
       "example_pt": "Houve um aumento na procura por cursos gratuitos.",
-      "example_zh": "对免费课程的需求有所增长。"
+      "example_zh": "对免费课程的需求有所增长。",
+      "collocation": "Houve um aumento na procura por cursos gratuitos."
     },
     {
       "id": "pt-celpe-intermediario-superior-queda",
@@ -303,7 +329,8 @@
         "信息概括"
       ],
       "example_pt": "O gráfico indica uma queda no consumo de água.",
-      "example_zh": "图表显示用水量下降了。"
+      "example_zh": "图表显示用水量下降了。",
+      "collocation": "O gráfico indica uma queda no consumo de água."
     },
     {
       "id": "pt-celpe-intermediario-superior-estimativa",
@@ -314,7 +341,8 @@
         "信息概括"
       ],
       "example_pt": "A estimativa foi calculada com base nos dados disponíveis.",
-      "example_zh": "这项估计根据现有数据计算得出。"
+      "example_zh": "这项估计根据现有数据计算得出。",
+      "collocation": "A estimativa foi calculada com base nos dados disponíveis."
     },
     {
       "id": "pt-celpe-intermediario-superior-alcance",
@@ -325,7 +353,8 @@
         "信息概括"
       ],
       "example_pt": "As redes sociais ampliaram o alcance da campanha.",
-      "example_zh": "社交媒体扩大了宣传活动的覆盖范围。"
+      "example_zh": "社交媒体扩大了宣传活动的覆盖范围。",
+      "collocation": "As redes sociais ampliaram o alcance da campanha."
     },
     {
       "id": "pt-celpe-intermediario-superior-beneficio",
@@ -336,7 +365,8 @@
         "方案比较"
       ],
       "example_pt": "Um dos benefícios da medida é a economia de tempo.",
-      "example_zh": "这项措施的一个好处是节省时间。"
+      "example_zh": "这项措施的一个好处是节省时间。",
+      "collocation": "Um dos benefícios da medida é a economia de tempo."
     },
     {
       "id": "pt-celpe-intermediario-superior-limitacao",
@@ -347,7 +377,8 @@
         "方案比较"
       ],
       "example_pt": "A proposta tem vantagens, mas também apresenta limitações.",
-      "example_zh": "这项提议有优点，但也存在局限。"
+      "example_zh": "这项提议有优点，但也存在局限。",
+      "collocation": "A proposta tem vantagens, mas também apresenta limitações."
     },
     {
       "id": "pt-celpe-intermediario-superior-consequencia",
@@ -358,7 +389,8 @@
         "因果说明"
       ],
       "example_pt": "O atraso foi uma consequência da falta de planejamento.",
-      "example_zh": "延误是缺乏规划造成的结果。"
+      "example_zh": "延误是缺乏规划造成的结果。",
+      "collocation": "O atraso foi uma consequência da falta de planejamento."
     },
     {
       "id": "pt-celpe-intermediario-superior-impacto",
@@ -369,7 +401,8 @@
         "因果说明"
       ],
       "example_pt": "É preciso considerar o impacto da obra no bairro.",
-      "example_zh": "需要考虑工程对社区的影响。"
+      "example_zh": "需要考虑工程对社区的影响。",
+      "collocation": "É preciso considerar o impacto da obra no bairro."
     },
     {
       "id": "pt-celpe-intermediario-superior-prioridade",
@@ -380,7 +413,8 @@
         "方案比较"
       ],
       "example_pt": "A melhoria das escolas deve ser uma prioridade.",
-      "example_zh": "改善学校条件应成为优先事项。"
+      "example_zh": "改善学校条件应成为优先事项。",
+      "collocation": "A melhoria das escolas deve ser uma prioridade."
     },
     {
       "id": "pt-celpe-intermediario-superior-alternativa",
@@ -391,7 +425,8 @@
         "方案比较"
       ],
       "example_pt": "O trabalho remoto pode ser uma alternativa para algumas equipes.",
-      "example_zh": "远程工作可以成为某些团队的一种选择。"
+      "example_zh": "远程工作可以成为某些团队的一种选择。",
+      "collocation": "O trabalho remoto pode ser uma alternativa para algumas equipes."
     },
     {
       "id": "pt-celpe-intermediario-superior-demanda",
@@ -402,7 +437,8 @@
         "方案比较"
       ],
       "example_pt": "A demanda por transporte aumenta nos horários de pico.",
-      "example_zh": "高峰时段的交通需求会增加。"
+      "example_zh": "高峰时段的交通需求会增加。",
+      "collocation": "A demanda por transporte aumenta nos horários de pico."
     },
     {
       "id": "pt-celpe-intermediario-superior-recurso",
@@ -413,7 +449,8 @@
         "方案比较"
       ],
       "example_pt": "A escola precisa de recursos para renovar a biblioteca.",
-      "example_zh": "学校需要资源来更新图书馆。"
+      "example_zh": "学校需要资源来更新图书馆。",
+      "collocation": "A escola precisa de recursos para renovar a biblioteca."
     },
     {
       "id": "pt-celpe-intermediario-superior-incentivo",
@@ -424,7 +461,8 @@
         "社会行动"
       ],
       "example_pt": "O desconto funciona como incentivo ao uso do transporte público.",
-      "example_zh": "折扣可以鼓励使用公共交通。"
+      "example_zh": "折扣可以鼓励使用公共交通。",
+      "collocation": "O desconto funciona como incentivo ao uso do transporte público."
     },
     {
       "id": "pt-celpe-intermediario-superior-ampliar",
@@ -435,7 +473,8 @@
         "方案表达"
       ],
       "example_pt": "A prefeitura pretende ampliar o horário de atendimento.",
-      "example_zh": "市政府打算延长服务时间。"
+      "example_zh": "市政府打算延长服务时间。",
+      "collocation": "A prefeitura pretende ampliar o horário de atendimento."
     },
     {
       "id": "pt-celpe-intermediario-superior-reduzir",
@@ -446,7 +485,8 @@
         "方案表达"
       ],
       "example_pt": "A proposta busca reduzir o tempo de espera.",
-      "example_zh": "这项提议旨在缩短等待时间。"
+      "example_zh": "这项提议旨在缩短等待时间。",
+      "collocation": "A proposta busca reduzir o tempo de espera."
     },
     {
       "id": "pt-celpe-intermediario-superior-incentivar",
@@ -457,7 +497,8 @@
         "方案表达"
       ],
       "example_pt": "A campanha quer incentivar a leitura entre os jovens.",
-      "example_zh": "这项宣传活动希望鼓励年轻人阅读。"
+      "example_zh": "这项宣传活动希望鼓励年轻人阅读。",
+      "collocation": "A campanha quer incentivar a leitura entre os jovens."
     },
     {
       "id": "pt-celpe-intermediario-superior-viabilizar",
@@ -468,7 +509,8 @@
         "方案表达"
       ],
       "example_pt": "A parceria pode viabilizar novas atividades culturais.",
-      "example_zh": "这项合作可能使新的文化活动得以开展。"
+      "example_zh": "这项合作可能使新的文化活动得以开展。",
+      "collocation": "A parceria pode viabilizar novas atividades culturais."
     },
     {
       "id": "pt-celpe-intermediario-superior-destacar",
@@ -479,7 +521,8 @@
         "信息转述"
       ],
       "example_pt": "A autora destaca a importância da participação dos moradores.",
-      "example_zh": "作者强调了居民参与的重要性。"
+      "example_zh": "作者强调了居民参与的重要性。",
+      "collocation": "A autora destaca a importância da participação dos moradores."
     },
     {
       "id": "pt-celpe-intermediario-superior-comparar",
@@ -490,7 +533,8 @@
         "信息转述"
       ],
       "example_pt": "O texto compara duas formas de organizar o trabalho.",
-      "example_zh": "文章比较了两种组织工作的方式。"
+      "example_zh": "文章比较了两种组织工作的方式。",
+      "collocation": "O texto compara duas formas de organizar o trabalho."
     },
     {
       "id": "pt-celpe-intermediario-superior-justificar",
@@ -501,7 +545,8 @@
         "观点表达"
       ],
       "example_pt": "É importante justificar a escolha de uma solução.",
-      "example_zh": "说明选择某个解决方案的理由很重要。"
+      "example_zh": "说明选择某个解决方案的理由很重要。",
+      "collocation": "É importante justificar a escolha de uma solução."
     },
     {
       "id": "pt-celpe-intermediario-superior-propor",
@@ -512,7 +557,8 @@
         "方案表达"
       ],
       "example_pt": "Os estudantes propuseram uma feira de troca de livros.",
-      "example_zh": "学生们提议举办图书交换活动。"
+      "example_zh": "学生们提议举办图书交换活动。",
+      "collocation": "Os estudantes propuseram uma feira de troca de livros."
     },
     {
       "id": "pt-celpe-intermediario-superior-reivindicar",
@@ -523,7 +569,8 @@
         "社会行动"
       ],
       "example_pt": "Os moradores reivindicam melhorias no transporte.",
-      "example_zh": "居民们要求改善交通。"
+      "example_zh": "居民们要求改善交通。",
+      "collocation": "Os moradores reivindicam melhorias no transporte."
     },
     {
       "id": "pt-celpe-intermediario-superior-conciliar",
@@ -534,7 +581,8 @@
         "职场教育"
       ],
       "example_pt": "Muitos estudantes precisam conciliar estudo e trabalho.",
-      "example_zh": "许多学生需要兼顾学习和工作。"
+      "example_zh": "许多学生需要兼顾学习和工作。",
+      "collocation": "Muitos estudantes precisam conciliar estudo e trabalho."
     },
     {
       "id": "pt-celpe-intermediario-superior-contribuir-para",
@@ -545,7 +593,8 @@
         "因果说明"
       ],
       "example_pt": "O diálogo contribui para resolver os conflitos.",
-      "example_zh": "对话有助于解决冲突。"
+      "example_zh": "对话有助于解决冲突。",
+      "collocation": "O diálogo contribui para resolver os conflitos."
     },
     {
       "id": "pt-celpe-intermediario-superior-levar-em-conta",
@@ -556,7 +605,8 @@
         "观点表达"
       ],
       "example_pt": "A decisão deve levar em conta as necessidades dos usuários.",
-      "example_zh": "这项决定应考虑使用者的需求。"
+      "example_zh": "这项决定应考虑使用者的需求。",
+      "collocation": "A decisão deve levar em conta as necessidades dos usuários."
     },
     {
       "id": "pt-celpe-intermediario-superior-por-outro-lado",
@@ -567,7 +617,8 @@
         "方案比较"
       ],
       "example_pt": "A medida reduz custos; por outro lado, exige mais organização.",
-      "example_zh": "这项措施降低了成本，另一方面也要求更好的组织。"
+      "example_zh": "这项措施降低了成本，另一方面也要求更好的组织。",
+      "collocation": "A medida reduz custos; por outro lado, exige mais organização."
     },
     {
       "id": "pt-celpe-intermediario-superior-no-entanto",
@@ -578,7 +629,8 @@
         "方案比较"
       ],
       "example_pt": "O serviço é gratuito; no entanto, há poucas vagas.",
-      "example_zh": "这项服务免费，不过名额很少。"
+      "example_zh": "这项服务免费，不过名额很少。",
+      "collocation": "O serviço é gratuito; no entanto, há poucas vagas."
     },
     {
       "id": "pt-celpe-intermediario-superior-por-exemplo",
@@ -589,7 +641,8 @@
         "观点表达"
       ],
       "example_pt": "Há alternativas simples, por exemplo, compartilhar materiais.",
-      "example_zh": "有一些简单的替代办法，例如共享材料。"
+      "example_zh": "有一些简单的替代办法，例如共享材料。",
+      "collocation": "Há alternativas simples, por exemplo, compartilhar materiais."
     },
     {
       "id": "pt-celpe-intermediario-superior-ou-seja",
@@ -600,7 +653,8 @@
         "信息转述"
       ],
       "example_pt": "O prazo é de duas semanas, ou seja, catorze dias.",
-      "example_zh": "期限是两周，也就是十四天。"
+      "example_zh": "期限是两周，也就是十四天。",
+      "collocation": "O prazo é de duas semanas, ou seja, catorze dias."
     },
     {
       "id": "pt-celpe-intermediario-superior-uma-vez-que",
@@ -611,7 +665,8 @@
         "因果说明"
       ],
       "example_pt": "A reunião foi adiada, uma vez que faltavam informações.",
-      "example_zh": "由于信息不全，会议被推迟了。"
+      "example_zh": "由于信息不全，会议被推迟了。",
+      "collocation": "A reunião foi adiada, uma vez que faltavam informações."
     },
     {
       "id": "pt-celpe-intermediario-superior-a-fim-de",
@@ -622,7 +677,8 @@
         "目的说明"
       ],
       "example_pt": "O formulário foi simplificado a fim de facilitar o cadastro.",
-      "example_zh": "简化表格是为了方便登记。"
+      "example_zh": "简化表格是为了方便登记。",
+      "collocation": "O formulário foi simplificado a fim de facilitar o cadastro."
     },
     {
       "id": "pt-celpe-intermediario-superior-em-relacao-a",
@@ -633,7 +689,8 @@
         "方案比较"
       ],
       "example_pt": "Em relação ao ano passado, houve uma melhora no atendimento.",
-      "example_zh": "与去年相比，服务有所改善。"
+      "example_zh": "与去年相比，服务有所改善。",
+      "collocation": "Em relação ao ano passado, houve uma melhora no atendimento."
     },
     {
       "id": "pt-celpe-intermediario-superior-a-longo-prazo",
@@ -644,7 +701,8 @@
         "方案比较"
       ],
       "example_pt": "A longo prazo, investir em educação beneficia toda a sociedade.",
-      "example_zh": "从长远来看，投资教育会使整个社会受益。"
+      "example_zh": "从长远来看，投资教育会使整个社会受益。",
+      "collocation": "A longo prazo, investir em educação beneficia toda a sociedade."
     },
     {
       "id": "pt-celpe-intermediario-superior-em-geral",
@@ -655,7 +713,8 @@
         "信息概括"
       ],
       "example_pt": "Em geral, os participantes avaliaram bem o projeto.",
-      "example_zh": "总体上，参与者对项目评价良好。"
+      "example_zh": "总体上，参与者对项目评价良好。",
+      "collocation": "Em geral, os participantes avaliaram bem o projeto."
     },
     {
       "id": "pt-celpe-intermediario-superior-ao-contrario-de",
@@ -666,7 +725,2408 @@
         "方案比较"
       ],
       "example_pt": "Ao contrário do que se esperava, a procura aumentou.",
-      "example_zh": "与预期相反，需求增加了。"
+      "example_zh": "与预期相反，需求增加了。",
+      "collocation": "Ao contrário do que se esperava, a procura aumentou."
+    },
+    {
+      "id": "pt-intermediario-superior-exp-061",
+      "pt": "cidadão",
+      "zh": "公民",
+      "pos": "阳性名词",
+      "collocation": "ouvir os cidadãos",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-062",
+      "pt": "morador",
+      "zh": "居民",
+      "pos": "阳性名词",
+      "collocation": "consultar os moradores",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-063",
+      "pt": "comunidade",
+      "zh": "社区",
+      "pos": "阴性名词",
+      "collocation": "fortalecer a comunidade",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-064",
+      "pt": "associação",
+      "zh": "协会",
+      "pos": "阴性名词",
+      "collocation": "criar uma associação",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-065",
+      "pt": "voluntariado",
+      "zh": "志愿服务",
+      "pos": "阳性名词",
+      "collocation": "participar do voluntariado",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-066",
+      "pt": "campanha",
+      "zh": "宣传活动",
+      "pos": "阴性名词",
+      "collocation": "organizar uma campanha",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-067",
+      "pt": "doação",
+      "zh": "捐赠",
+      "pos": "阴性名词",
+      "collocation": "receber doações",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-068",
+      "pt": "mutirão",
+      "zh": "集体协作行动",
+      "pos": "阳性名词",
+      "collocation": "promover um mutirão",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-069",
+      "pt": "prefeitura",
+      "zh": "市政府",
+      "pos": "阴性名词",
+      "collocation": "encaminhar à prefeitura",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-070",
+      "pt": "município",
+      "zh": "市级行政区",
+      "pos": "阳性名词",
+      "collocation": "administrar o município",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-071",
+      "pt": "serviço público",
+      "zh": "公共服务",
+      "pos": "阳性名词",
+      "collocation": "melhorar o serviço público",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-072",
+      "pt": "direito",
+      "zh": "权利",
+      "pos": "阳性名词",
+      "collocation": "garantir um direito",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-073",
+      "pt": "dever",
+      "zh": "义务",
+      "pos": "阳性名词",
+      "collocation": "cumprir um dever",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-074",
+      "pt": "respeito",
+      "zh": "尊重",
+      "pos": "阳性名词",
+      "collocation": "demonstrar respeito",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-075",
+      "pt": "discriminação",
+      "zh": "歧视",
+      "pos": "阴性名词",
+      "collocation": "combater a discriminação",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-076",
+      "pt": "denúncia",
+      "zh": "举报检举",
+      "pos": "阴性名词",
+      "collocation": "registrar uma denúncia",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-077",
+      "pt": "proteção",
+      "zh": "保护",
+      "pos": "阴性名词",
+      "collocation": "oferecer proteção",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-078",
+      "pt": "prevenção",
+      "zh": "预防",
+      "pos": "阴性名词",
+      "collocation": "investir em prevenção",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-079",
+      "pt": "assistência",
+      "zh": "援助服务",
+      "pos": "阴性名词",
+      "collocation": "prestar assistência",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-080",
+      "pt": "convivência comunitária",
+      "zh": "社区共同生活",
+      "pos": "阴性名词",
+      "collocation": "estimular a convivência comunitária",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-081",
+      "pt": "iluminação pública",
+      "zh": "公共照明",
+      "pos": "阴性名词",
+      "collocation": "reparar a iluminação pública",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-082",
+      "pt": "pavimentação",
+      "zh": "道路铺设",
+      "pos": "阴性名词",
+      "collocation": "melhorar a pavimentação",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-083",
+      "pt": "manutenção",
+      "zh": "维护保养",
+      "pos": "阴性名词",
+      "collocation": "realizar manutenção",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-084",
+      "pt": "limpeza urbana",
+      "zh": "市容清洁",
+      "pos": "阴性名词",
+      "collocation": "reforçar a limpeza urbana",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-085",
+      "pt": "moradia digna",
+      "zh": "体面适足的住房",
+      "pos": "阴性名词",
+      "collocation": "defender a moradia digna",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-086",
+      "pt": "abastecimento",
+      "zh": "供应",
+      "pos": "阳性名词",
+      "collocation": "regularizar o abastecimento",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-087",
+      "pt": "coleta de lixo",
+      "zh": "垃圾收运",
+      "pos": "阴性名词",
+      "collocation": "ampliar a coleta de lixo",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-088",
+      "pt": "área de risco",
+      "zh": "风险区域",
+      "pos": "阴性名词",
+      "collocation": "mapear as áreas de risco",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-089",
+      "pt": "abrigo",
+      "zh": "临时收容住所",
+      "pos": "阳性名词",
+      "collocation": "organizar um abrigo",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-090",
+      "pt": "população",
+      "zh": "人口民众",
+      "pos": "阴性名词",
+      "collocation": "atender a população",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-091",
+      "pt": "atender",
+      "zh": "接待满足",
+      "pos": "动词",
+      "collocation": "atender às necessidades",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-092",
+      "pt": "informar",
+      "zh": "告知",
+      "pos": "动词",
+      "collocation": "informar a comunidade",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-093",
+      "pt": "orientar",
+      "zh": "指导",
+      "pos": "动词",
+      "collocation": "orientar os usuários",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-094",
+      "pt": "registrar",
+      "zh": "登记记录",
+      "pos": "动词",
+      "collocation": "registrar uma ocorrência",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-095",
+      "pt": "encaminhar",
+      "zh": "转交引导",
+      "pos": "动词",
+      "collocation": "encaminhar a solicitação",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-096",
+      "pt": "garantir",
+      "zh": "保证保障",
+      "pos": "动词",
+      "collocation": "garantir condições adequadas",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-097",
+      "pt": "respeitar",
+      "zh": "尊重遵守",
+      "pos": "动词",
+      "collocation": "respeitar as diferenças",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-098",
+      "pt": "colaborar",
+      "zh": "协作",
+      "pos": "动词",
+      "collocation": "colaborar com a equipe",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-099",
+      "pt": "gratuito",
+      "zh": "免费的",
+      "pos": "形容词",
+      "collocation": "oferecer atendimento gratuito",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-100",
+      "pt": "obrigatório",
+      "zh": "强制的必需的",
+      "pos": "形容词",
+      "collocation": "tornar o cadastro obrigatório",
+      "tags": [
+        "社区公共服务与权利"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-101",
+      "pt": "aprendizagem",
+      "zh": "学习过程",
+      "pos": "阴性名词",
+      "collocation": "acompanhar a aprendizagem",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-102",
+      "pt": "ensino",
+      "zh": "教学教育",
+      "pos": "阳性名词",
+      "collocation": "melhorar o ensino",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-103",
+      "pt": "educação infantil",
+      "zh": "幼儿教育",
+      "pos": "阴性名词",
+      "collocation": "investir na educação infantil",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-104",
+      "pt": "ensino médio",
+      "zh": "高中阶段",
+      "pos": "阳性名词",
+      "collocation": "concluir o ensino médio",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-105",
+      "pt": "ensino superior",
+      "zh": "高等教育",
+      "pos": "阳性名词",
+      "collocation": "ingressar no ensino superior",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-106",
+      "pt": "graduação",
+      "zh": "本科教育",
+      "pos": "阴性名词",
+      "collocation": "cursar a graduação",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-107",
+      "pt": "pós-graduação",
+      "zh": "研究生教育",
+      "pos": "阴性名词",
+      "collocation": "fazer pós-graduação",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-108",
+      "pt": "alfabetização",
+      "zh": "识字教育",
+      "pos": "阴性名词",
+      "collocation": "promover a alfabetização",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-109",
+      "pt": "evasão escolar",
+      "zh": "辍学现象",
+      "pos": "阴性名词",
+      "collocation": "reduzir a evasão escolar",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-110",
+      "pt": "desempenho",
+      "zh": "表现绩效",
+      "pos": "阳性名词",
+      "collocation": "acompanhar o desempenho",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-111",
+      "pt": "avaliação",
+      "zh": "评估评价",
+      "pos": "阴性名词",
+      "collocation": "receber uma avaliação",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-112",
+      "pt": "aprendizado contínuo",
+      "zh": "持续学习",
+      "pos": "阳性名词",
+      "collocation": "valorizar o aprendizado contínuo",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-113",
+      "pt": "autonomia",
+      "zh": "自主性",
+      "pos": "阴性名词",
+      "collocation": "desenvolver autonomia",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-114",
+      "pt": "disciplina",
+      "zh": "学科纪律",
+      "pos": "阴性名词",
+      "collocation": "manter a disciplina",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-115",
+      "pt": "planejamento",
+      "zh": "规划",
+      "pos": "阳性名词",
+      "collocation": "organizar o planejamento",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-116",
+      "pt": "dedicação",
+      "zh": "投入专注",
+      "pos": "阴性名词",
+      "collocation": "exigir dedicação",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-117",
+      "pt": "qualificação",
+      "zh": "资质专业技能",
+      "pos": "阴性名词",
+      "collocation": "buscar qualificação",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-118",
+      "pt": "competência",
+      "zh": "能力胜任力",
+      "pos": "阴性名词",
+      "collocation": "demonstrar competência",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-119",
+      "pt": "oportunidade",
+      "zh": "机会",
+      "pos": "阴性名词",
+      "collocation": "aproveitar uma oportunidade",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-120",
+      "pt": "carreira",
+      "zh": "职业生涯",
+      "pos": "阴性名词",
+      "collocation": "planejar a carreira",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-121",
+      "pt": "contratação",
+      "zh": "招聘录用",
+      "pos": "阴性名词",
+      "collocation": "formalizar a contratação",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-122",
+      "pt": "demissão",
+      "zh": "解雇离职",
+      "pos": "阴性名词",
+      "collocation": "anunciar a demissão",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-123",
+      "pt": "desemprego",
+      "zh": "失业",
+      "pos": "阳性名词",
+      "collocation": "enfrentar o desemprego",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-124",
+      "pt": "trabalho remoto",
+      "zh": "远程工作",
+      "pos": "阳性名词",
+      "collocation": "adotar o trabalho remoto",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-125",
+      "pt": "carga horária",
+      "zh": "工作或课时总量",
+      "pos": "阴性名词",
+      "collocation": "cumprir a carga horária",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-126",
+      "pt": "remuneração",
+      "zh": "薪酬",
+      "pos": "阴性名词",
+      "collocation": "negociar a remuneração",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-127",
+      "pt": "vínculo empregatício",
+      "zh": "雇佣关系",
+      "pos": "阳性名词",
+      "collocation": "comprovar o vínculo empregatício",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-128",
+      "pt": "processo seletivo",
+      "zh": "选拔招聘流程",
+      "pos": "阳性名词",
+      "collocation": "participar do processo seletivo",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-129",
+      "pt": "promoção",
+      "zh": "晋升促销",
+      "pos": "阴性名词",
+      "collocation": "receber uma promoção",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-130",
+      "pt": "licença",
+      "zh": "休假许可",
+      "pos": "阴性名词",
+      "collocation": "solicitar uma licença",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-131",
+      "pt": "contratar",
+      "zh": "雇用签约",
+      "pos": "动词",
+      "collocation": "contratar profissionais",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-132",
+      "pt": "demitir",
+      "zh": "解雇",
+      "pos": "动词",
+      "collocation": "demitir um funcionário",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-133",
+      "pt": "negociar",
+      "zh": "协商谈判",
+      "pos": "动词",
+      "collocation": "negociar condições de trabalho",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-134",
+      "pt": "desenvolver",
+      "zh": "发展培养",
+      "pos": "动词",
+      "collocation": "desenvolver competências",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-135",
+      "pt": "aproveitar",
+      "zh": "利用把握",
+      "pos": "动词",
+      "collocation": "aproveitar a oportunidade",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-136",
+      "pt": "adaptar-se",
+      "zh": "适应",
+      "pos": "动词",
+      "collocation": "adaptar-se à nova rotina",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-137",
+      "pt": "superar",
+      "zh": "克服超越",
+      "pos": "动词",
+      "collocation": "superar uma dificuldade",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-138",
+      "pt": "flexível",
+      "zh": "灵活的",
+      "pos": "形容词",
+      "collocation": "adotar um horário flexível",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-139",
+      "pt": "presencial",
+      "zh": "到场的线下的",
+      "pos": "形容词",
+      "collocation": "participar de uma atividade presencial",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-140",
+      "pt": "temporário",
+      "zh": "临时的",
+      "pos": "形容词",
+      "collocation": "aceitar um contrato temporário",
+      "tags": [
+        "教育学习与职业发展"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-141",
+      "pt": "meio ambiente",
+      "zh": "环境",
+      "pos": "阳性名词",
+      "collocation": "cuidar do meio ambiente",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-142",
+      "pt": "poluição",
+      "zh": "污染",
+      "pos": "阴性名词",
+      "collocation": "diminuir a poluição",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-143",
+      "pt": "reciclagem",
+      "zh": "回收利用",
+      "pos": "阴性名词",
+      "collocation": "incentivar a reciclagem",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-144",
+      "pt": "reaproveitamento",
+      "zh": "再利用",
+      "pos": "阳性名词",
+      "collocation": "estimular o reaproveitamento",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-145",
+      "pt": "descarte",
+      "zh": "丢弃处置",
+      "pos": "阳性名词",
+      "collocation": "fazer o descarte adequado",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-146",
+      "pt": "economia de água",
+      "zh": "节水",
+      "pos": "阴性名词",
+      "collocation": "promover a economia de água",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-147",
+      "pt": "energia renovável",
+      "zh": "可再生能源",
+      "pos": "阴性名词",
+      "collocation": "usar energia renovável",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-148",
+      "pt": "estiagem",
+      "zh": "干旱期",
+      "pos": "阴性名词",
+      "collocation": "enfrentar a estiagem",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-149",
+      "pt": "enchente",
+      "zh": "洪水",
+      "pos": "阴性名词",
+      "collocation": "prevenir danos de enchentes",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-150",
+      "pt": "desmatamento",
+      "zh": "毁林",
+      "pos": "阳性名词",
+      "collocation": "combater o desmatamento",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-151",
+      "pt": "área verde",
+      "zh": "绿地",
+      "pos": "阴性名词",
+      "collocation": "preservar a área verde",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-152",
+      "pt": "plantio",
+      "zh": "种植",
+      "pos": "阳性名词",
+      "collocation": "organizar o plantio",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-153",
+      "pt": "horta comunitária",
+      "zh": "社区菜园",
+      "pos": "阴性名词",
+      "collocation": "criar uma horta comunitária",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-154",
+      "pt": "qualidade do ar",
+      "zh": "空气质量",
+      "pos": "阴性名词",
+      "collocation": "monitorar a qualidade do ar",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-155",
+      "pt": "aquecimento global",
+      "zh": "全球变暖",
+      "pos": "阳性名词",
+      "collocation": "discutir o aquecimento global",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-156",
+      "pt": "saúde mental",
+      "zh": "心理健康",
+      "pos": "阴性名词",
+      "collocation": "cuidar da saúde mental",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-157",
+      "pt": "ansiedade",
+      "zh": "焦虑",
+      "pos": "阴性名词",
+      "collocation": "lidar com a ansiedade",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-158",
+      "pt": "estresse",
+      "zh": "压力应激",
+      "pos": "阳性名词",
+      "collocation": "reduzir o estresse",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-159",
+      "pt": "sedentarismo",
+      "zh": "缺乏运动",
+      "pos": "阳性名词",
+      "collocation": "combater o sedentarismo",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-160",
+      "pt": "obesidade",
+      "zh": "肥胖",
+      "pos": "阴性名词",
+      "collocation": "prevenir a obesidade",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-161",
+      "pt": "alimentação equilibrada",
+      "zh": "均衡饮食",
+      "pos": "阴性名词",
+      "collocation": "manter uma alimentação equilibrada",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-162",
+      "pt": "hábito",
+      "zh": "习惯",
+      "pos": "阳性名词",
+      "collocation": "mudar um hábito",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-163",
+      "pt": "rotina",
+      "zh": "日常规律",
+      "pos": "阴性名词",
+      "collocation": "reorganizar a rotina",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-164",
+      "pt": "acompanhamento",
+      "zh": "跟进随访",
+      "pos": "阳性名词",
+      "collocation": "receber acompanhamento profissional",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-165",
+      "pt": "diagnóstico",
+      "zh": "诊断",
+      "pos": "阳性名词",
+      "collocation": "confirmar o diagnóstico",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-166",
+      "pt": "tratamento",
+      "zh": "治疗",
+      "pos": "阳性名词",
+      "collocation": "seguir o tratamento",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-167",
+      "pt": "recuperação",
+      "zh": "恢复康复",
+      "pos": "阴性名词",
+      "collocation": "acompanhar a recuperação",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-168",
+      "pt": "cobertura",
+      "zh": "覆盖范围保障",
+      "pos": "阴性名词",
+      "collocation": "ampliar a cobertura do serviço",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-169",
+      "pt": "agendamento",
+      "zh": "预约安排",
+      "pos": "阳性名词",
+      "collocation": "facilitar o agendamento",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-170",
+      "pt": "unidade de saúde",
+      "zh": "医疗卫生机构",
+      "pos": "阴性名词",
+      "collocation": "procurar a unidade de saúde",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-171",
+      "pt": "prevenir",
+      "zh": "预防",
+      "pos": "动词",
+      "collocation": "prevenir doenças",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-172",
+      "pt": "preservar",
+      "zh": "保护保存",
+      "pos": "动词",
+      "collocation": "preservar os recursos naturais",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-173",
+      "pt": "reutilizar",
+      "zh": "重复使用",
+      "pos": "动词",
+      "collocation": "reutilizar embalagens",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-174",
+      "pt": "reciclar",
+      "zh": "回收处理",
+      "pos": "动词",
+      "collocation": "reciclar materiais",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-175",
+      "pt": "separar",
+      "zh": "分开分类",
+      "pos": "动词",
+      "collocation": "separar os resíduos",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-176",
+      "pt": "substituir",
+      "zh": "替换",
+      "pos": "动词",
+      "collocation": "substituir produtos descartáveis",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-177",
+      "pt": "acompanhar",
+      "zh": "跟踪陪同",
+      "pos": "动词",
+      "collocation": "acompanhar a evolução",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-178",
+      "pt": "descartável",
+      "zh": "一次性的",
+      "pos": "形容词",
+      "collocation": "evitar material descartável",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-179",
+      "pt": "durável",
+      "zh": "耐用的",
+      "pos": "形容词",
+      "collocation": "preferir um produto durável",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-180",
+      "pt": "adequado",
+      "zh": "合适的",
+      "pos": "形容词",
+      "collocation": "receber apoio adequado",
+      "tags": [
+        "环境健康与生活方式"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-181",
+      "pt": "despesa",
+      "zh": "支出",
+      "pos": "阴性名词",
+      "collocation": "controlar as despesas",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-182",
+      "pt": "receita financeira",
+      "zh": "收入进项",
+      "pos": "阴性名词",
+      "collocation": "registrar a receita financeira",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-183",
+      "pt": "poupança",
+      "zh": "储蓄",
+      "pos": "阴性名词",
+      "collocation": "formar uma poupança",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-184",
+      "pt": "dívida",
+      "zh": "债务",
+      "pos": "阴性名词",
+      "collocation": "renegociar uma dívida",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-185",
+      "pt": "endividamento",
+      "zh": "负债状况",
+      "pos": "阳性名词",
+      "collocation": "evitar o endividamento",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-186",
+      "pt": "juro",
+      "zh": "利息",
+      "pos": "阳性名词",
+      "collocation": "comparar os juros",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-187",
+      "pt": "crédito",
+      "zh": "信贷信用",
+      "pos": "阳性名词",
+      "collocation": "ter acesso ao crédito",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-188",
+      "pt": "empréstimo",
+      "zh": "贷款借款",
+      "pos": "阳性名词",
+      "collocation": "solicitar um empréstimo",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-189",
+      "pt": "imposto",
+      "zh": "税",
+      "pos": "阳性名词",
+      "collocation": "declarar o imposto",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-190",
+      "pt": "tarifa",
+      "zh": "资费票价",
+      "pos": "阴性名词",
+      "collocation": "consultar a tarifa",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-191",
+      "pt": "reajuste",
+      "zh": "价格或薪资调整",
+      "pos": "阳性名词",
+      "collocation": "acompanhar o reajuste",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-192",
+      "pt": "inflação",
+      "zh": "通货膨胀",
+      "pos": "阴性名词",
+      "collocation": "sentir os efeitos da inflação",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-193",
+      "pt": "poder de compra",
+      "zh": "购买力",
+      "pos": "阳性名词",
+      "collocation": "preservar o poder de compra",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-194",
+      "pt": "cesta básica",
+      "zh": "基本食品生活篮",
+      "pos": "阴性名词",
+      "collocation": "comparar o preço da cesta básica",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-195",
+      "pt": "gasto fixo",
+      "zh": "固定开支",
+      "pos": "阳性名词",
+      "collocation": "reduzir os gastos fixos",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-196",
+      "pt": "compra por impulso",
+      "zh": "冲动购物",
+      "pos": "阴性名词",
+      "collocation": "evitar compras por impulso",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-197",
+      "pt": "consumo consciente",
+      "zh": "理性负责的消费",
+      "pos": "阳性名词",
+      "collocation": "promover o consumo consciente",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-198",
+      "pt": "publicidade",
+      "zh": "广告宣传",
+      "pos": "阴性名词",
+      "collocation": "analisar a publicidade",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-199",
+      "pt": "oferta",
+      "zh": "报价供给优惠",
+      "pos": "阴性名词",
+      "collocation": "verificar a oferta",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-200",
+      "pt": "procura",
+      "zh": "需求寻找",
+      "pos": "阴性名词",
+      "collocation": "aumentar a procura",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-201",
+      "pt": "concorrência",
+      "zh": "竞争",
+      "pos": "阴性名词",
+      "collocation": "estimular a concorrência",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-202",
+      "pt": "qualidade",
+      "zh": "质量",
+      "pos": "阴性名词",
+      "collocation": "avaliar a qualidade",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-203",
+      "pt": "durabilidade",
+      "zh": "耐用性",
+      "pos": "阴性名词",
+      "collocation": "verificar a durabilidade",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-204",
+      "pt": "procedência",
+      "zh": "来源产地",
+      "pos": "阴性名词",
+      "collocation": "conferir a procedência",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-205",
+      "pt": "segurança alimentar",
+      "zh": "粮食和食品保障",
+      "pos": "阴性名词",
+      "collocation": "promover a segurança alimentar",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-206",
+      "pt": "pequeno negócio",
+      "zh": "小生意小企业",
+      "pos": "阳性名词",
+      "collocation": "abrir um pequeno negócio",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-207",
+      "pt": "empreendedor",
+      "zh": "创业者",
+      "pos": "阳性名词",
+      "collocation": "apoiar o empreendedor",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-208",
+      "pt": "fornecedor",
+      "zh": "供应商",
+      "pos": "阳性名词",
+      "collocation": "negociar com fornecedores",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-209",
+      "pt": "cliente",
+      "zh": "客户",
+      "pos": "阳性名词",
+      "collocation": "ouvir o cliente",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-210",
+      "pt": "prestação de serviço",
+      "zh": "提供服务",
+      "pos": "阴性名词",
+      "collocation": "contratar a prestação de serviço",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-211",
+      "pt": "planejar",
+      "zh": "规划",
+      "pos": "动词",
+      "collocation": "planejar as despesas",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-212",
+      "pt": "calcular",
+      "zh": "计算",
+      "pos": "动词",
+      "collocation": "calcular o custo total",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-213",
+      "pt": "parcelar",
+      "zh": "分期付款",
+      "pos": "动词",
+      "collocation": "parcelar a compra",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-214",
+      "pt": "quitar",
+      "zh": "结清",
+      "pos": "动词",
+      "collocation": "quitar a dívida",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-215",
+      "pt": "investir",
+      "zh": "投资投入",
+      "pos": "动词",
+      "collocation": "investir em formação",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-216",
+      "pt": "emprestar",
+      "zh": "借出",
+      "pos": "动词",
+      "collocation": "emprestar dinheiro",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-217",
+      "pt": "cobrar",
+      "zh": "收费催要",
+      "pos": "动词",
+      "collocation": "cobrar uma taxa",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-218",
+      "pt": "acessível",
+      "zh": "可负担或可到达的",
+      "pos": "形容词",
+      "collocation": "manter um preço acessível",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-219",
+      "pt": "necessário",
+      "zh": "必要的",
+      "pos": "形容词",
+      "collocation": "comprar apenas o necessário",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-220",
+      "pt": "supérfluo",
+      "zh": "非必需的",
+      "pos": "形容词",
+      "collocation": "cortar gastos supérfluos",
+      "tags": [
+        "消费收入与家庭规划"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-221",
+      "pt": "notícia",
+      "zh": "新闻",
+      "pos": "阴性名词",
+      "collocation": "acompanhar as notícias",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-222",
+      "pt": "reportagem",
+      "zh": "报道",
+      "pos": "阴性名词",
+      "collocation": "produzir uma reportagem",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-223",
+      "pt": "manchete",
+      "zh": "新闻标题",
+      "pos": "阴性名词",
+      "collocation": "ler a manchete",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-224",
+      "pt": "entrevista",
+      "zh": "访谈",
+      "pos": "阴性名词",
+      "collocation": "conceder uma entrevista",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-225",
+      "pt": "fonte",
+      "zh": "信息来源",
+      "pos": "阴性名词",
+      "collocation": "verificar a fonte",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-226",
+      "pt": "boato",
+      "zh": "传闻",
+      "pos": "阳性名词",
+      "collocation": "desmentir um boato",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-227",
+      "pt": "rede social",
+      "zh": "社交网络",
+      "pos": "阴性名词",
+      "collocation": "publicar na rede social",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-228",
+      "pt": "postagem",
+      "zh": "网络帖子",
+      "pos": "阴性名词",
+      "collocation": "comentar uma postagem",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-229",
+      "pt": "comentário",
+      "zh": "评论",
+      "pos": "阳性名词",
+      "collocation": "responder a um comentário",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-230",
+      "pt": "compartilhamento",
+      "zh": "分享传播",
+      "pos": "阳性名词",
+      "collocation": "evitar compartilhamento sem checagem",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-231",
+      "pt": "audiência",
+      "zh": "受众收视或听证",
+      "pos": "阴性名词",
+      "collocation": "conhecer a audiência",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-232",
+      "pt": "público-alvo",
+      "zh": "目标受众",
+      "pos": "阳性名词",
+      "collocation": "definir o público-alvo",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-233",
+      "pt": "divulgação",
+      "zh": "传播发布",
+      "pos": "阴性名词",
+      "collocation": "ampliar a divulgação",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-234",
+      "pt": "comunicado",
+      "zh": "公告",
+      "pos": "阳性名词",
+      "collocation": "divulgar um comunicado",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-235",
+      "pt": "atualização",
+      "zh": "更新",
+      "pos": "阴性名词",
+      "collocation": "acompanhar a atualização",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-236",
+      "pt": "resultado",
+      "zh": "结果",
+      "pos": "阳性名词",
+      "collocation": "apresentar o resultado",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-237",
+      "pt": "média",
+      "zh": "平均值",
+      "pos": "阴性名词",
+      "collocation": "calcular a média",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-238",
+      "pt": "maioria",
+      "zh": "多数",
+      "pos": "阴性名词",
+      "collocation": "representar a maioria",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-239",
+      "pt": "minoria",
+      "zh": "少数",
+      "pos": "阴性名词",
+      "collocation": "ouvir a minoria",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-240",
+      "pt": "diferença",
+      "zh": "差异",
+      "pos": "阴性名词",
+      "collocation": "explicar a diferença",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-241",
+      "pt": "proporção",
+      "zh": "比例",
+      "pos": "阴性名词",
+      "collocation": "comparar a proporção",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-242",
+      "pt": "frequência de uso",
+      "zh": "使用频率",
+      "pos": "阴性名词",
+      "collocation": "medir a frequência de uso",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-243",
+      "pt": "crescimento",
+      "zh": "增长",
+      "pos": "阳性名词",
+      "collocation": "observar o crescimento",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-244",
+      "pt": "diminuição",
+      "zh": "减少",
+      "pos": "阴性名词",
+      "collocation": "registrar a diminuição",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-245",
+      "pt": "comparação",
+      "zh": "比较",
+      "pos": "阴性名词",
+      "collocation": "fazer uma comparação",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-246",
+      "pt": "explicação",
+      "zh": "解释说明",
+      "pos": "阴性名词",
+      "collocation": "dar uma explicação",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-247",
+      "pt": "resumo",
+      "zh": "摘要总结",
+      "pos": "阳性名词",
+      "collocation": "preparar um resumo",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-248",
+      "pt": "síntese",
+      "zh": "综合概述",
+      "pos": "阴性名词",
+      "collocation": "elaborar uma síntese",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-249",
+      "pt": "conclusão",
+      "zh": "结论",
+      "pos": "阴性名词",
+      "collocation": "apresentar a conclusão",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-250",
+      "pt": "opinião",
+      "zh": "观点意见",
+      "pos": "阴性名词",
+      "collocation": "expressar uma opinião",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-251",
+      "pt": "divulgar",
+      "zh": "发布宣传",
+      "pos": "动词",
+      "collocation": "divulgar os resultados",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-252",
+      "pt": "publicar",
+      "zh": "发表发布",
+      "pos": "动词",
+      "collocation": "publicar um aviso",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-253",
+      "pt": "verificar",
+      "zh": "核实",
+      "pos": "动词",
+      "collocation": "verificar a informação",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-254",
+      "pt": "consultar",
+      "zh": "查阅咨询",
+      "pos": "动词",
+      "collocation": "consultar diferentes fontes",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-255",
+      "pt": "resumir",
+      "zh": "概括",
+      "pos": "动词",
+      "collocation": "resumir as ideias principais",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-256",
+      "pt": "descrever",
+      "zh": "描述",
+      "pos": "动词",
+      "collocation": "descrever uma tendência",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-257",
+      "pt": "relatar",
+      "zh": "叙述报告",
+      "pos": "动词",
+      "collocation": "relatar uma experiência",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-258",
+      "pt": "interpretar",
+      "zh": "解释解读",
+      "pos": "动词",
+      "collocation": "interpretar um gráfico",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-259",
+      "pt": "confiável",
+      "zh": "可信赖的",
+      "pos": "形容词",
+      "collocation": "buscar uma fonte confiável",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-260",
+      "pt": "atualizado",
+      "zh": "已更新的",
+      "pos": "形容词",
+      "collocation": "usar dados atualizados",
+      "tags": [
+        "媒体信息与调查表达"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-261",
+      "pt": "proposta",
+      "zh": "提议方案",
+      "pos": "阴性名词",
+      "collocation": "apresentar uma proposta",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-262",
+      "pt": "solução",
+      "zh": "解决办法",
+      "pos": "阴性名词",
+      "collocation": "buscar uma solução",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-263",
+      "pt": "sugestão",
+      "zh": "建议",
+      "pos": "阴性名词",
+      "collocation": "acolher uma sugestão",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-264",
+      "pt": "vantagem",
+      "zh": "优势",
+      "pos": "阴性名词",
+      "collocation": "reconhecer uma vantagem",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-265",
+      "pt": "desvantagem",
+      "zh": "劣势",
+      "pos": "阴性名词",
+      "collocation": "considerar a desvantagem",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-266",
+      "pt": "problema",
+      "zh": "问题",
+      "pos": "阳性名词",
+      "collocation": "identificar o problema",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-267",
+      "pt": "dificuldade",
+      "zh": "困难",
+      "pos": "阴性名词",
+      "collocation": "enfrentar uma dificuldade",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-268",
+      "pt": "necessidade",
+      "zh": "需要",
+      "pos": "阴性名词",
+      "collocation": "atender a uma necessidade",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-269",
+      "pt": "objetivo",
+      "zh": "目标",
+      "pos": "阳性名词",
+      "collocation": "definir um objetivo",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-270",
+      "pt": "meta",
+      "zh": "具体目标",
+      "pos": "阴性名词",
+      "collocation": "atingir uma meta",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-271",
+      "pt": "motivo",
+      "zh": "理由",
+      "pos": "阳性名词",
+      "collocation": "explicar o motivo",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-272",
+      "pt": "causa",
+      "zh": "原因",
+      "pos": "阴性名词",
+      "collocation": "identificar a causa",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-273",
+      "pt": "efeito",
+      "zh": "效果影响",
+      "pos": "阳性名词",
+      "collocation": "observar os efeitos",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-274",
+      "pt": "condição",
+      "zh": "条件",
+      "pos": "阴性名词",
+      "collocation": "estabelecer uma condição",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-275",
+      "pt": "acordo",
+      "zh": "协议共识",
+      "pos": "阳性名词",
+      "collocation": "chegar a um acordo",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-276",
+      "pt": "desacordo",
+      "zh": "分歧",
+      "pos": "阳性名词",
+      "collocation": "manifestar desacordo",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-277",
+      "pt": "interesse",
+      "zh": "兴趣利益",
+      "pos": "阳性名词",
+      "collocation": "conciliar interesses",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-278",
+      "pt": "preferência",
+      "zh": "偏好",
+      "pos": "阴性名词",
+      "collocation": "indicar uma preferência",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-279",
+      "pt": "ponto de vista",
+      "zh": "观点立场",
+      "pos": "阳性名词",
+      "collocation": "defender um ponto de vista",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-280",
+      "pt": "possibilidade",
+      "zh": "可能性",
+      "pos": "阴性名词",
+      "collocation": "considerar a possibilidade",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-281",
+      "pt": "sugerir",
+      "zh": "建议",
+      "pos": "动词",
+      "collocation": "sugerir uma mudança",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-282",
+      "pt": "recomendar",
+      "zh": "推荐建议",
+      "pos": "动词",
+      "collocation": "recomendar uma medida",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-283",
+      "pt": "concordar com",
+      "zh": "同意",
+      "pos": "动词",
+      "collocation": "concordar com a proposta",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-284",
+      "pt": "discordar de",
+      "zh": "不同意",
+      "pos": "动词",
+      "collocation": "discordar da conclusão",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-285",
+      "pt": "defender",
+      "zh": "捍卫主张",
+      "pos": "动词",
+      "collocation": "defender uma ideia",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-286",
+      "pt": "argumentar",
+      "zh": "论证",
+      "pos": "动词",
+      "collocation": "argumentar com clareza",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-287",
+      "pt": "esclarecer",
+      "zh": "澄清说明",
+      "pos": "动词",
+      "collocation": "esclarecer uma dúvida",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-288",
+      "pt": "organizar",
+      "zh": "组织整理",
+      "pos": "动词",
+      "collocation": "organizar as informações",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-289",
+      "pt": "priorizar",
+      "zh": "优先处理",
+      "pos": "动词",
+      "collocation": "priorizar o atendimento",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-290",
+      "pt": "possibilitar",
+      "zh": "使成为可能",
+      "pos": "动词",
+      "collocation": "possibilitar a participação",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-291",
+      "pt": "além de",
+      "zh": "除了还",
+      "pos": "表达",
+      "collocation": "além de melhorar o acesso",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-292",
+      "pt": "mesmo assim",
+      "zh": "即便如此",
+      "pos": "表达",
+      "collocation": "mesmo assim, vale tentar",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-293",
+      "pt": "por enquanto",
+      "zh": "目前暂时",
+      "pos": "表达",
+      "collocation": "por enquanto, não há mudança",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-294",
+      "pt": "em primeiro lugar",
+      "zh": "首先",
+      "pos": "表达",
+      "collocation": "em primeiro lugar, precisamos ouvir",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-295",
+      "pt": "em segundo lugar",
+      "zh": "其次",
+      "pos": "表达",
+      "collocation": "em segundo lugar, faltam recursos",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-296",
+      "pt": "por fim",
+      "zh": "最后",
+      "pos": "表达",
+      "collocation": "por fim, apresentamos a proposta",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-297",
+      "pt": "em resumo",
+      "zh": "总的来说",
+      "pos": "表达",
+      "collocation": "em resumo, há duas opções",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-298",
+      "pt": "na prática",
+      "zh": "在实际中",
+      "pos": "表达",
+      "collocation": "na prática, o serviço funciona",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-299",
+      "pt": "quanto a",
+      "zh": "关于至于",
+      "pos": "表达",
+      "collocation": "quanto ao prazo de entrega",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-superior-exp-300",
+      "pt": "no caso de",
+      "zh": "在某种情况下",
+      "pos": "表达",
+      "collocation": "no caso de cancelamento",
+      "tags": [
+        "协商建议与观点衔接"
+      ]
     }
   ]
 }

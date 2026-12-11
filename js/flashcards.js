@@ -169,8 +169,9 @@ export function createFlashcards({ data, root, onExit }) {
             state.flipped
               ? `<div class="flash-extra">
                   <p><strong lang="${lang}">${escapeHtml(word[lang])}</strong> · ${escapeHtml(word.zh)}</p>
-                  <p class="entry-example" lang="${lang}">${escapeHtml(word[`example_${lang}`] || "")}</p>
-                  <p class="entry-example">${escapeHtml(word.example_zh || "")}</p>
+                  ${word[`example_${lang}`] ? `<p class="entry-example" lang="${lang}">${escapeHtml(word[`example_${lang}`])}</p>`
+                    : word.collocation ? `<p class="flash-label">常用搭配</p><p class="entry-example" lang="${lang}">${escapeHtml(word.collocation)}</p>` : ""}
+                  ${word.example_zh ? `<p class="entry-example">${escapeHtml(word.example_zh)}</p>` : ""}
                 </div>`
               : `<p class="hint">点击卡片显示答案</p>`
           }

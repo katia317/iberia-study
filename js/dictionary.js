@@ -10,6 +10,26 @@ import {
 import { conjugateEs, recognizeEs, renderConjugationEs, indexDictionaryVerbsEs } from "./conjugate-es.js";
 import { conjugatePt, recognizePt, renderConjugationPt, indexDictionaryVerbsPt } from "./conjugate-pt.js";
 import { renderDefinitionPt } from "./definition-pt.js";
+import { searchBrazil, normalizeBrazil, renderBrazilEntry } from "./brasil-dictionary.js?v=2";
+
+// Attach contemporary senses to an existing headword without replacing the original dictionary.
+// Keep accents in this key: pô and pó, for example, must remain distinct headwords.
+export function mergePortugueseDictionary(entries, brazil) {
+  const merged = entries.map((entry) => ({ ...entry }));
+  const key = (head) => String(head).normalize("NFC").toLowerCase().trim();
+  const heads = new Map(merged.filter((entry) => entry.h != null).map((entry) => [key(entry.h), entry]));
+  for (const supplement of brazil.entries) {
+    let entry = heads.get(key(supplement.head));
+    if (!entry) {
+      entry = { h: supplement.head, d: "" };
+      merged.push(entry);
+      heads.set(key(supplement.head), entry);
+    }
+    entry.brazilEntries = [...(entry.brazilEntries || []), supplement];
+    entry.brazilSources = brazil.sources;
+  }
+  return merged;
+}
 
 function normalize(text) {
   return String(text || "")
@@ -34,6 +54,8 @@ export function searchDictionary(entries, query, lang, options = {}) {
 
   const { verbHits = [] } = options;
   const preferredInfinitives = new Set(verbHits.map((v) => v.infinitive));
+  const brazilQuery = normalizeBrazil(query);
+  const brazilMatches = lang === "pt" ? new Set(searchBrazil(entries.flatMap((entry) => entry.brazilEntries || []), { query })) : new Set();
 
   const scored = [];
   for (const entry of entries) {
@@ -61,6 +83,11 @@ export function searchDictionary(entries, query, lang, options = {}) {
     else if (h.startsWith(q)) score = 85;
     else if (h.includes(q)) score = 65;
     else if (q.length >= 2 && d.includes(q)) score = 35;
+    if (lang === "pt" && entry.brazilEntries?.some((item) => brazilMatches.has(item))) {
+      const exactHead = entry.brazilEntries.some((item) => normalizeBrazil(item.head) === brazilQuery);
+      const exactAlias = entry.brazilEntries.some((item) => item.aliases.some((alias) => normalizeBrazil(alias) === brazilQuery));
+      score = Math.max(score, exactHead ? 100 : exactAlias ? 98 : 45);
+    }
     if (score > 0) scored.push({ entry, score });
   }
 
@@ -178,7 +205,7 @@ export function renderEntry(entry, lang, index = null) {
         : "";
 
     return `
-      <article class="entry ${lang === "pt" ? "entry-pt" : ""}" data-head="${escapeHtml(entry.h)}">
+      <article class="entry ${lang === "pt" ? "entry-pt" : ""} ${!entry.d && entry.brazilEntries?.length ? "entry-brazil-only" : ""}" data-head="${escapeHtml(entry.h)}">
         <div class="entry-head">
           <h2 class="entry-word" lang="${lang}">${escapeHtml(entry.h)}</h2>
           ${genderBadge(morph)}
@@ -193,7 +220,8 @@ export function renderEntry(entry, lang, index = null) {
           }
           <span>数：<strong>${morph.numberLabel}</strong></span>
         </div>` : ""}
-        ${lang === "pt" ? renderDefinitionPt(entry) : `<p class="entry-def">${escapeHtml(entry.d || "")}</p>`}
+        ${lang === "pt" ? (entry.d ? renderDefinitionPt(entry) : "") : `<p class="entry-def">${escapeHtml(entry.d || "")}</p>`}
+        ${lang === "pt" ? (entry.brazilEntries || []).map((item) => renderBrazilEntry(item, entry.brazilSources, { embedded: true })).join("") : ""}
         ${relatedHtml ? `<div class="related-row">${relatedHtml}</div>` : ""}
         ${conjBtn}
         <div class="conj-slot" hidden></div>

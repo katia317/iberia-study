@@ -3,11 +3,12 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { searchBrazil, renderBrazilEntry, brazilRegions, brazilCategories } from '../js/brasil-dictionary.js';
 import { resolveRoute } from '../js/routes.js';
+import { mergePortugueseDictionary, searchDictionary, renderEntry } from '../js/dictionary.js';
 
 const data = JSON.parse(readFileSync(new URL('../data/dictionary-pt-brasil.json', import.meta.url), 'utf8'));
 
 test('Brazilian entries have unique ids, sourced senses and bilingual examples', () => {
-  assert.ok(data.entries.length >= 60);
+  assert.equal(data.entries.length, 200);
   assert.equal(new Set(data.entries.map(e => e.id)).size, data.entries.length);
   assert.equal(new Set(data.entries.map(e => e.head)).size, data.entries.length);
   for (const entry of data.entries) {
@@ -59,9 +60,37 @@ test('entry rendering escapes authored text and rejects non-HTTPS references', (
   assert.match(html, /&lt;img/);
 });
 
-test('new dictionary has a Portuguese-only deep link and preserves existing dictionary routes', () => {
-  assert.deepEqual(resolveRoute('#/pt/dict/brasil'), { lang: 'pt', view: 'dict', level: 'brasil', path: '/pt/dict/brasil' });
+test('old slang bookmarks open the merged Portuguese dictionary', () => {
+  assert.deepEqual(resolveRoute('#/pt/dict/brasil'), { lang: 'pt', view: 'dict', level: null, path: '/pt/dict' });
   assert.equal(resolveRoute('#/es/dict/brasil').path, '/es/dict');
   assert.equal(resolveRoute('#/pt/dict').path, '/pt/dict');
   assert.equal(resolveRoute('#/pt/dict/unknown').path, '/pt/dict');
+});
+
+test('merging preserves the full dictionary and attaches contemporary senses to the same headword', () => {
+  const original = [{ h: 'trem', d: 's.m. 火车' }, { h: 'pô', d: '叹词' }, { h: 'pó', d: 's.m. 粉末' }];
+  const merged = mergePortugueseDictionary(original, data);
+  assert.equal(original[0].brazilEntries, undefined, 'the source dictionary is not mutated');
+  assert.equal(merged.filter(e => e.h === 'trem').length, 1);
+  const trem = searchDictionary(merged, 'trem', 'pt')[0];
+  assert.equal(trem.d, original[0].d);
+  assert.equal(trem.brazilEntries[0].head, 'trem');
+  assert.equal(merged.find(e => e.h === 'pô').brazilEntries[0].head, 'pô');
+  assert.equal(merged.find(e => e.h === 'pó').brazilEntries, undefined, 'accents distinguish dictionary entries');
+  const html = renderEntry(trem, 'pt');
+  assert.match(html, /火车/);
+  assert.match(html, /东西/);
+  assert.match(html, /巴西口语与新词/);
+  assert.match(html, /Me passa aquele trem/);
+  assert.equal((html.match(/<article\b/g) || []).length, 1);
+});
+
+test('one dictionary search includes slang aliases, Chinese meanings, regions and new headwords', () => {
+  const merged = mergePortugueseDictionary([{ h: 'trem', d: 's.m. 火车' }], data);
+  for (const [query, head] of [['porra!', 'porra'], ['oxe', 'oxente'], ['paidegua', "pai d'égua"], ['hitar', 'hitar'], ['截图', 'printar']]) {
+    assert.equal(searchDictionary(merged, query, 'pt')[0]?.h, head, query);
+  }
+  assert.ok(searchDictionary(merged, '米纳斯', 'pt').some(e => e.h === 'trem'));
+  assert.ok(searchDictionary(merged, 'deepfake', 'pt').some(e => e.h === 'deepfake'));
+  assert.equal(searchDictionary(merged, '截图', 'es').length, 0, 'Spanish does not search Brazilian senses');
 });

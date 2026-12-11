@@ -16,7 +16,7 @@ export function resolveRoute(hash) {
   const lang = match[1].toLowerCase();
   const view = match[2]?.toLowerCase() || "dict";
   const level = match[3] ? (lang === "pt" ? match[3].toLowerCase() : match[3].toUpperCase()) : null;
-  const valid = view === "dict" ? !level || (lang === "pt" && level === "brasil")
+  const valid = view === "dict" ? !level
     : view === "dele" ? lang === "es" && (!level || ["B2", "C1"].includes(level))
       : !level || (lang === "es" ? ["B2", "C1", "C2"].includes(level) : ["basic", ...portugueseLevels.map((item) => item.id)].includes(level));
   if (!valid) return { lang, view: "dict", level: null, path: `/${lang}/dict` };
@@ -26,5 +26,5 @@ export function resolveRoute(hash) {
 export function switchLanguagePath(route, lang) {
   return `/${lang}/${route.view === "vocab" ? "vocab" : "dict"}`;
 }
-import { portugueseLevels } from "./vocab-pt.js";
+import { portugueseLevels } from "./vocab-pt.js?v=2";
 

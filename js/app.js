@@ -7,12 +7,12 @@ import {
   conjugatePt,
   renderConjugationEs,
   renderConjugationPt,
-} from "./dictionary.js?v=4";
+  mergePortugueseDictionary,
+} from "./dictionary.js?v=5";
 import { createDeleController } from "./dele.js";
-import { createFlashcards } from "./flashcards.js?v=6";
-import { languages, resolveRoute, switchLanguagePath } from "./routes.js?v=7";
-import { portugueseLevels, celpeBrasSource } from "./vocab-pt.js";
-import { mountBrazilDictionary, renderPortugueseSources } from "./brasil-dictionary.js?v=1";
+import { createFlashcards } from "./flashcards.js?v=7";
+import { languages, resolveRoute, switchLanguagePath } from "./routes.js?v=8";
+import { portugueseLevels, celpeBrasSource } from "./vocab-pt.js?v=2";
 
 const app = document.getElementById("app");
 const nav = document.querySelector(".nav");
@@ -25,7 +25,6 @@ const cache = {
   ptDecks: {},
   mdxEs: null,
   mdxPt: null,
-  brasil: null,
   deleB2: null,
   deleC1: null,
   vocabB2: null,
@@ -47,7 +46,11 @@ async function getDict(lang) {
     cache.mdxEs ??= await loadJson("data/mdx-zh-es.json");
     return cache.mdxEs;
   }
-  cache.mdxPt ??= await loadJson("data/mdx-pt-zh.json?v=4");
+  cache.mdxPt ??= Promise.all([
+    loadJson("data/mdx-pt-zh.json?v=4"),
+    loadJson("data/dictionary-pt-brasil.json?v=2"),
+  ]).then(([entries, brazil]) => mergePortugueseDictionary(entries, brazil))
+    .catch((error) => { cache.mdxPt = null; throw error; });
   return cache.mdxPt;
 }
 
@@ -65,7 +68,7 @@ async function getVocab(lang, level) {
     if (level !== "basic") {
       const info = portugueseLevels.find((item) => item.id === level);
       if (!info) throw new Error("未找到该葡语词库");
-      cache.ptDecks[level] ??= await loadJson(`data/vocab-pt-${level}.json`);
+      cache.ptDecks[level] ??= await loadJson(`data/vocab-pt-${level}.json?v=2`);
       return cache.ptDecks[level];
     }
     cache.vocabPt ??= await loadJson("data/dictionary-zh-pt.json");
@@ -163,13 +166,14 @@ function renderDictShell(lang) {
       </label>
       <p>识别${info.name}阴阳性与单复数；输入变位形式（如 ${lang === "es" ? "habló" : "falou"}）可回到不定式并显示变位表。</p>
     </div>
-    ${lang === "pt" ? renderPortugueseSources(false) : ""}
     <div class="toolbar">
       <label class="search-box">
         <span aria-hidden="true">⌕</span>
         <input id="dict-q" type="search" aria-label="搜索${info.name}词典" placeholder="试：${info.example}" autocomplete="off" />
       </label>
     </div>
+    ${lang === "pt" ? `<div class="brasil-suggestions"><span>已合并巴西口语与新词，试着查</span>${["porra", "trem", "égua", "oxente", "tankar"].map((word) => `<button type="button" data-dict-query="${word}" lang="pt-BR">${word}</button>`).join("")}</div>
+    <details class="brasil-editor-note"><summary>关于口语、地域与新词</summary><p>词典包含 200 条巴西口语、地域表达和当代词汇，保留语气说明、双语例句与参考来源。地区表示代表性用法，也可能跨地区流通；教学例句不是剧集台词，当代词包含已流行多年的词和旧词新义。</p></details>` : ""}
     <p class="hint" id="dict-hint" role="status">正在加载完整词典…</p>
     <div id="dict-analysis"></div>
     <div class="results" id="dict-results"></div>
@@ -208,7 +212,7 @@ async function mountDictionary(lang, isCurrent) {
       const matched = searchDictionary(entries, query, lang, { verbHits: analysisResult.verbHits });
       const label = customEntries
         ? "已导入"
-        : lang === "es" ? "简明西汉汉西" : "红葡汉";
+        : lang === "es" ? "简明西汉汉西" : "葡汉词典 · 红葡汉与巴西口语新词";
       hint.textContent = query
         ? `${label} · 找到 ${matched.length} 条（最多显示 60）`
         : `${label} · 共 ${entries.length.toLocaleString()} 条 · 支持变位识别与阴阳性/单复数`;
@@ -256,6 +260,15 @@ async function mountDictionary(lang, isCurrent) {
     scheduleRefresh();
   });
 
+  app.querySelectorAll("[data-dict-query]").forEach((button) => {
+    button.addEventListener("click", () => {
+      input.value = query = button.dataset.dictQuery;
+      clearTimeout(timer);
+      refresh();
+      input.focus();
+    });
+  });
+
   results.addEventListener("click", (e) => {
     const jump = e.target.closest("[data-jump]");
     if (jump) {
@@ -297,14 +310,14 @@ function renderVocabPicker(lang) {
       <div class="page-head"><p class="eyebrow">CELPE-BRAS · PORTUGUÊS BRASILEIRO</p><h1>葡语分级背单词</h1><p>从日常沟通到精确论证，选择目标等级，积累词汇与搭配。</p></div>
       <div class="celpe-level-grid">
         ${portugueseLevels.map((level, i) => `<a class="celpe-level-card" href="#/pt/vocab/${level.id}">
-          <div class="celpe-card-top"><span class="celpe-level-number">0${i + 1}</span><span>60 词与搭配</span></div>
+          <div class="celpe-card-top"><span class="celpe-level-number">0${i + 1}</span><span>${level.count} 词与搭配</span></div>
           <h2>${level.label}</h2><p class="celpe-level-name" lang="pt-BR">${level.name}</p>
           <p class="celpe-level-focus">${level.focus}</p>
           <div class="language-features">${level.topics.map((topic) => `<span>${topic}</span>`).join("")}</div>
           <span class="language-enter">开始学习 <span aria-hidden="true">→</span></span>
         </a>`).join("")}
       </div>
-      <div class="celpe-picker-footer"><p>词汇与例句由本站按等级能力描述编排。<a href="${celpeBrasSource}" target="_blank" rel="noopener noreferrer">查看官方等级说明 ↗</a></p><a class="btn btn-secondary" href="#/pt/vocab/basic">继续原基础词库 · 127 词</a></div>`;
+      <div class="celpe-picker-footer"><p>四级共 1,200 条词汇与搭配，由本站按能力描述编排，非官方指定词表。<a href="${celpeBrasSource}" target="_blank" rel="noopener noreferrer">查看官方等级说明 ↗</a></p><a class="btn btn-secondary" href="#/pt/vocab/basic">继续原基础词库 · 127 词</a></div>`;
     return;
   }
   app.innerHTML = `
@@ -408,12 +421,6 @@ async function router() {
   renderNavigation(route);
   const { lang, view, level } = route;
   if (!lang) renderHome();
-  else if (view === "dict" && lang === "pt" && level === "brasil") {
-    dictController = mountBrazilDictionary({ root: app, isCurrent, loadData: () => {
-      cache.brasil ??= loadJson("data/dictionary-pt-brasil.json?v=1").catch((error) => { cache.brasil = null; throw error; });
-      return cache.brasil;
-    } });
-  }
   else if (view === "dict") await mountDictionary(lang, isCurrent);
   else if (view === "vocab" && level) await mountVocab(lang, level, isCurrent);
   else if (view === "vocab") renderVocabPicker(lang);

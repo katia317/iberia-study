@@ -1108,6 +1108,9 @@ a.level-pick { color: var(--ink); text-decoration: none; }
 .brasil-results > .empty { grid-column: 1 / -1; }
 .brasil-entry { display: block; padding: 1.35rem 1.45rem 1rem; min-width: 0; overflow-wrap: anywhere; background: rgba(255,255,255,0.85); }
 .brasil-entry:hover { transform: none; }
+.entry .brasil-supplement { padding: 1.1rem 0 0; margin-top: 1rem; border-top: 1px solid var(--line); background: transparent; }
+.entry-brazil-only .brasil-supplement:first-of-type { padding-top: 0; margin-top: 0; border-top: 0; }
+.brasil-entry-title h3 { margin: 0; font-size: 1rem; color: var(--sea-deep); }
 .brasil-entry-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; font-size: 0.73rem; margin-bottom: 0.6rem; }
 .brasil-category { color: var(--sea); letter-spacing: 0.06em; }
 .brasil-register { color: var(--ink-soft); border: 1px solid var(--line); padding: 0.15rem 0.55rem; border-radius: 999px; }

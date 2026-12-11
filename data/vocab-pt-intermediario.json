@@ -6,7 +6,7 @@
   "title": "Celpe-Bras · 中级词库",
   "focus": "处理日常事务，描述经历与需求，表达简单观点。",
   "curation": "本站按 Celpe-Bras 能力描述整理的备考精选词库，非官方指定词表。",
-  "source_url": "https://www.gov.br/inep/pt-br/relatorio-anual-de-atividades-e-gestao-do-inep-2025/avaliacoes-e-exames-educacionais/avaliacoes-exames-nacionais/celpe-bras",
+  "source_url": "https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes-1/certificado-de-proficiencia-em-lingua-portuguesa-para-estrangeiros-celpe-bras",
   "words": [
     {
       "id": "pt-celpe-intermediario-agendar",
@@ -17,7 +17,8 @@
         "日常办事"
       ],
       "example_pt": "Preciso agendar uma consulta para a próxima semana.",
-      "example_zh": "我需要预约下周的就诊。"
+      "example_zh": "我需要预约下周的就诊。",
+      "collocation": "Preciso agendar uma consulta para a próxima semana."
     },
     {
       "id": "pt-celpe-intermediario-cadastro",
@@ -28,7 +29,8 @@
         "日常办事"
       ],
       "example_pt": "Atualize seu cadastro antes de enviar o formulário.",
-      "example_zh": "提交表格前请更新注册资料。"
+      "example_zh": "提交表格前请更新注册资料。",
+      "collocation": "Atualize seu cadastro antes de enviar o formulário."
     },
     {
       "id": "pt-celpe-intermediario-comprovante",
@@ -39,7 +41,8 @@
         "日常办事"
       ],
       "example_pt": "Leve um comprovante de residência ao atendimento.",
-      "example_zh": "办理时请带上居住证明。"
+      "example_zh": "办理时请带上居住证明。",
+      "collocation": "Leve um comprovante de residência ao atendimento."
     },
     {
       "id": "pt-celpe-intermediario-atendimento",
@@ -50,7 +53,8 @@
         "公共服务"
       ],
       "example_pt": "O atendimento ao público começa às oito horas.",
-      "example_zh": "公众服务从八点开始。"
+      "example_zh": "公众服务从八点开始。",
+      "collocation": "O atendimento ao público começa às oito horas."
     },
     {
       "id": "pt-celpe-intermediario-matricula",
@@ -61,7 +65,8 @@
         "教育"
       ],
       "example_pt": "A matrícula no curso pode ser feita pela internet.",
-      "example_zh": "可以在网上办理课程注册。"
+      "example_zh": "可以在网上办理课程注册。",
+      "collocation": "A matrícula no curso pode ser feita pela internet."
     },
     {
       "id": "pt-celpe-intermediario-mensalidade",
@@ -72,7 +77,8 @@
         "教育"
       ],
       "example_pt": "A mensalidade inclui o material do curso.",
-      "example_zh": "每月学费包含课程材料。"
+      "example_zh": "每月学费包含课程材料。",
+      "collocation": "A mensalidade inclui o material do curso."
     },
     {
       "id": "pt-celpe-intermediario-bolsa-de-estudos",
@@ -83,7 +89,8 @@
         "教育"
       ],
       "example_pt": "Ela conseguiu uma bolsa de estudos na universidade.",
-      "example_zh": "她获得了大学的奖学金。"
+      "example_zh": "她获得了大学的奖学金。",
+      "collocation": "Ela conseguiu uma bolsa de estudos na universidade."
     },
     {
       "id": "pt-celpe-intermediario-estagio",
@@ -94,7 +101,8 @@
         "职场"
       ],
       "example_pt": "O estágio me ajudou a conhecer a profissão.",
-      "example_zh": "实习帮助我了解了这个职业。"
+      "example_zh": "实习帮助我了解了这个职业。",
+      "collocation": "O estágio me ajudou a conhecer a profissão."
     },
     {
       "id": "pt-celpe-intermediario-vaga",
@@ -105,7 +113,8 @@
         "职场"
       ],
       "example_pt": "A empresa abriu uma vaga para assistente.",
-      "example_zh": "公司新设了一个助理职位。"
+      "example_zh": "公司新设了一个助理职位。",
+      "collocation": "A empresa abriu uma vaga para assistente."
     },
     {
       "id": "pt-celpe-intermediario-salario",
@@ -116,7 +125,8 @@
         "职场"
       ],
       "example_pt": "O salário é pago no início de cada mês.",
-      "example_zh": "工资在每月月初发放。"
+      "example_zh": "工资在每月月初发放。",
+      "collocation": "O salário é pago no início de cada mês."
     },
     {
       "id": "pt-celpe-intermediario-jornada-de-trabalho",
@@ -127,7 +137,8 @@
         "职场"
       ],
       "example_pt": "Minha jornada de trabalho termina às seis.",
-      "example_zh": "我的工作日程到六点结束。"
+      "example_zh": "我的工作日程到六点结束。",
+      "collocation": "Minha jornada de trabalho termina às seis."
     },
     {
       "id": "pt-celpe-intermediario-entrevista-de-emprego",
@@ -138,7 +149,8 @@
         "职场"
       ],
       "example_pt": "Vou participar de uma entrevista de emprego amanhã.",
-      "example_zh": "我明天要参加求职面试。"
+      "example_zh": "我明天要参加求职面试。",
+      "collocation": "Vou participar de uma entrevista de emprego amanhã."
     },
     {
       "id": "pt-celpe-intermediario-aluguel",
@@ -149,7 +161,8 @@
         "居住"
       ],
       "example_pt": "O aluguel deste apartamento inclui o condomínio.",
-      "example_zh": "这套公寓的租金包含物业费。"
+      "example_zh": "这套公寓的租金包含物业费。",
+      "collocation": "O aluguel deste apartamento inclui o condomínio."
     },
     {
       "id": "pt-celpe-intermediario-conta-de-luz",
@@ -160,7 +173,8 @@
         "居住"
       ],
       "example_pt": "A conta de luz ficou mais alta neste mês.",
-      "example_zh": "这个月的电费账单变高了。"
+      "example_zh": "这个月的电费账单变高了。",
+      "collocation": "A conta de luz ficou mais alta neste mês."
     },
     {
       "id": "pt-celpe-intermediario-taxa",
@@ -171,7 +185,8 @@
         "日常办事"
       ],
       "example_pt": "É necessário pagar uma taxa de inscrição.",
-      "example_zh": "需要缴纳报名费。"
+      "example_zh": "需要缴纳报名费。",
+      "collocation": "É necessário pagar uma taxa de inscrição."
     },
     {
       "id": "pt-celpe-intermediario-orcamento",
@@ -182,7 +197,8 @@
         "消费"
       ],
       "example_pt": "Pedimos um orçamento antes de iniciar a reforma.",
-      "example_zh": "开始装修前我们索取了一份报价。"
+      "example_zh": "开始装修前我们索取了一份报价。",
+      "collocation": "Pedimos um orçamento antes de iniciar a reforma."
     },
     {
       "id": "pt-celpe-intermediario-parcela",
@@ -193,7 +209,8 @@
         "消费"
       ],
       "example_pt": "A última parcela vence na sexta-feira.",
-      "example_zh": "最后一期付款周五到期。"
+      "example_zh": "最后一期付款周五到期。",
+      "collocation": "A última parcela vence na sexta-feira."
     },
     {
       "id": "pt-celpe-intermediario-desconto",
@@ -204,7 +221,8 @@
         "消费"
       ],
       "example_pt": "A loja oferece desconto para estudantes.",
-      "example_zh": "这家店为学生提供折扣。"
+      "example_zh": "这家店为学生提供折扣。",
+      "collocation": "A loja oferece desconto para estudantes."
     },
     {
       "id": "pt-celpe-intermediario-troca",
@@ -215,7 +233,8 @@
         "消费"
       ],
       "example_pt": "Gostaria de pedir a troca deste produto.",
-      "example_zh": "我想申请更换这件商品。"
+      "example_zh": "我想申请更换这件商品。",
+      "collocation": "Gostaria de pedir a troca deste produto."
     },
     {
       "id": "pt-celpe-intermediario-prazo-de-entrega",
@@ -226,7 +245,8 @@
         "消费"
       ],
       "example_pt": "Qual é o prazo de entrega do pedido?",
-      "example_zh": "这份订单的送达时限是多久？"
+      "example_zh": "这份订单的送达时限是多久？",
+      "collocation": "Qual é o prazo de entrega do pedido?"
     },
     {
       "id": "pt-celpe-intermediario-transporte-publico",
@@ -237,7 +257,8 @@
         "出行"
       ],
       "example_pt": "Uso transporte público para ir ao trabalho.",
-      "example_zh": "我乘坐公共交通去上班。"
+      "example_zh": "我乘坐公共交通去上班。",
+      "collocation": "Uso transporte público para ir ao trabalho."
     },
     {
       "id": "pt-celpe-intermediario-ponto-de-onibus",
@@ -248,7 +269,8 @@
         "出行"
       ],
       "example_pt": "O ponto de ônibus fica em frente à escola.",
-      "example_zh": "公交车站在学校对面。"
+      "example_zh": "公交车站在学校对面。",
+      "collocation": "O ponto de ônibus fica em frente à escola."
     },
     {
       "id": "pt-celpe-intermediario-trajeto",
@@ -259,7 +281,8 @@
         "出行"
       ],
       "example_pt": "O trajeto até o centro leva meia hora.",
-      "example_zh": "到市中心的路程需要半小时。"
+      "example_zh": "到市中心的路程需要半小时。",
+      "collocation": "O trajeto até o centro leva meia hora."
     },
     {
       "id": "pt-celpe-intermediario-engarrafamento",
@@ -270,7 +293,8 @@
         "出行"
       ],
       "example_pt": "Cheguei atrasado por causa do engarrafamento.",
-      "example_zh": "因为堵车，我迟到了。"
+      "example_zh": "因为堵车，我迟到了。",
+      "collocation": "Cheguei atrasado por causa do engarrafamento."
     },
     {
       "id": "pt-celpe-intermediario-consulta",
@@ -281,7 +305,8 @@
         "健康"
       ],
       "example_pt": "A consulta foi marcada para terça-feira.",
-      "example_zh": "问诊安排在周二。"
+      "example_zh": "问诊安排在周二。",
+      "collocation": "A consulta foi marcada para terça-feira."
     },
     {
       "id": "pt-celpe-intermediario-receita-medica",
@@ -292,7 +317,8 @@
         "健康"
       ],
       "example_pt": "A farmácia pediu a receita médica.",
-      "example_zh": "药店要求出示医生处方。"
+      "example_zh": "药店要求出示医生处方。",
+      "collocation": "A farmácia pediu a receita médica."
     },
     {
       "id": "pt-celpe-intermediario-sintoma",
@@ -303,7 +329,8 @@
         "健康"
       ],
       "example_pt": "Descreva os sintomas que você sentiu.",
-      "example_zh": "请描述你感受到的症状。"
+      "example_zh": "请描述你感受到的症状。",
+      "collocation": "Descreva os sintomas que você sentiu."
     },
     {
       "id": "pt-celpe-intermediario-exame-medico",
@@ -314,7 +341,8 @@
         "健康"
       ],
       "example_pt": "Preciso levar o resultado do exame médico.",
-      "example_zh": "我需要带上医学检查结果。"
+      "example_zh": "我需要带上医学检查结果。",
+      "collocation": "Preciso levar o resultado do exame médico."
     },
     {
       "id": "pt-celpe-intermediario-posto-de-saude",
@@ -325,7 +353,8 @@
         "健康"
       ],
       "example_pt": "Há um posto de saúde perto da minha casa.",
-      "example_zh": "我家附近有一家社区卫生服务站。"
+      "example_zh": "我家附近有一家社区卫生服务站。",
+      "collocation": "Há um posto de saúde perto da minha casa."
     },
     {
       "id": "pt-celpe-intermediario-alimentacao",
@@ -336,7 +365,8 @@
         "健康"
       ],
       "example_pt": "A escola promove atividades sobre alimentação saudável.",
-      "example_zh": "学校开展有关健康饮食的活动。"
+      "example_zh": "学校开展有关健康饮食的活动。",
+      "collocation": "A escola promove atividades sobre alimentação saudável."
     },
     {
       "id": "pt-celpe-intermediario-coleta-seletiva",
@@ -347,7 +377,8 @@
         "环境"
       ],
       "example_pt": "A coleta seletiva acontece às quartas-feiras.",
-      "example_zh": "每周三进行垃圾分类收集。"
+      "example_zh": "每周三进行垃圾分类收集。",
+      "collocation": "A coleta seletiva acontece às quartas-feiras."
     },
     {
       "id": "pt-celpe-intermediario-desperdicio",
@@ -358,7 +389,8 @@
         "环境"
       ],
       "example_pt": "A campanha busca evitar o desperdício de água.",
-      "example_zh": "这项宣传活动旨在避免浪费水。"
+      "example_zh": "这项宣传活动旨在避免浪费水。",
+      "collocation": "A campanha busca evitar o desperdício de água."
     },
     {
       "id": "pt-celpe-intermediario-consumo",
@@ -369,7 +401,8 @@
         "环境"
       ],
       "example_pt": "Reduzimos o consumo de energia em casa.",
-      "example_zh": "我们减少了家里的能源消耗。"
+      "example_zh": "我们减少了家里的能源消耗。",
+      "collocation": "Reduzimos o consumo de energia em casa."
     },
     {
       "id": "pt-celpe-intermediario-moradia",
@@ -380,7 +413,8 @@
         "城市生活"
       ],
       "example_pt": "O projeto oferece opções de moradia para estudantes.",
-      "example_zh": "这个项目为学生提供住房选择。"
+      "example_zh": "这个项目为学生提供住房选择。",
+      "collocation": "O projeto oferece opções de moradia para estudantes."
     },
     {
       "id": "pt-celpe-intermediario-seguranca",
@@ -391,7 +425,8 @@
         "城市生活"
       ],
       "example_pt": "Os moradores pediram mais segurança no bairro.",
-      "example_zh": "居民们要求提高社区安全水平。"
+      "example_zh": "居民们要求提高社区安全水平。",
+      "collocation": "Os moradores pediram mais segurança no bairro."
     },
     {
       "id": "pt-celpe-intermediario-lazer",
@@ -402,7 +437,8 @@
         "城市生活"
       ],
       "example_pt": "A praça é um espaço de lazer para as famílias.",
-      "example_zh": "这个广场是家庭休闲的场所。"
+      "example_zh": "这个广场是家庭休闲的场所。",
+      "collocation": "A praça é um espaço de lazer para as famílias."
     },
     {
       "id": "pt-celpe-intermediario-convivencia",
@@ -413,7 +449,8 @@
         "人际交往"
       ],
       "example_pt": "O diálogo melhora a convivência entre vizinhos.",
-      "example_zh": "对话有助于改善邻里相处。"
+      "example_zh": "对话有助于改善邻里相处。",
+      "collocation": "O diálogo melhora a convivência entre vizinhos."
     },
     {
       "id": "pt-celpe-intermediario-compromisso",
@@ -424,7 +461,8 @@
         "人际交往"
       ],
       "example_pt": "Não posso ir porque já tenho um compromisso.",
-      "example_zh": "我不能去，因为已经有安排了。"
+      "example_zh": "我不能去，因为已经有安排了。",
+      "collocation": "Não posso ir porque já tenho um compromisso."
     },
     {
       "id": "pt-celpe-intermediario-imprevisto",
@@ -435,7 +473,8 @@
         "人际交往"
       ],
       "example_pt": "Tive um imprevisto e precisei mudar os planos.",
-      "example_zh": "我遇到了突发情况，不得不改变计划。"
+      "example_zh": "我遇到了突发情况，不得不改变计划。",
+      "collocation": "Tive um imprevisto e precisei mudar os planos."
     },
     {
       "id": "pt-celpe-intermediario-reclamacao",
@@ -446,7 +485,8 @@
         "公共服务"
       ],
       "example_pt": "Enviei uma reclamação sobre o atraso na entrega.",
-      "example_zh": "我就送货延误提出了投诉。"
+      "example_zh": "我就送货延误提出了投诉。",
+      "collocation": "Enviei uma reclamação sobre o atraso na entrega."
     },
     {
       "id": "pt-celpe-intermediario-solicitar",
@@ -457,7 +497,8 @@
         "公共服务"
       ],
       "example_pt": "Você pode solicitar o documento pelo site.",
-      "example_zh": "你可以在网站上申请这份文件。"
+      "example_zh": "你可以在网站上申请这份文件。",
+      "collocation": "Você pode solicitar o documento pelo site."
     },
     {
       "id": "pt-celpe-intermediario-confirmar",
@@ -468,7 +509,8 @@
         "公共服务"
       ],
       "example_pt": "Por favor, confirme sua presença até amanhã.",
-      "example_zh": "请在明天之前确认是否出席。"
+      "example_zh": "请在明天之前确认是否出席。",
+      "collocation": "Por favor, confirme sua presença até amanhã."
     },
     {
       "id": "pt-celpe-intermediario-cancelar",
@@ -479,7 +521,8 @@
         "公共服务"
       ],
       "example_pt": "Preciso cancelar a reserva do hotel.",
-      "example_zh": "我需要取消酒店预订。"
+      "example_zh": "我需要取消酒店预订。",
+      "collocation": "Preciso cancelar a reserva do hotel."
     },
     {
       "id": "pt-celpe-intermediario-devolver",
@@ -490,7 +533,8 @@
         "消费"
       ],
       "example_pt": "Vou devolver o livro à biblioteca.",
-      "example_zh": "我要把书还给图书馆。"
+      "example_zh": "我要把书还给图书馆。",
+      "collocation": "Vou devolver o livro à biblioteca."
     },
     {
       "id": "pt-celpe-intermediario-economizar",
@@ -501,7 +545,8 @@
         "消费"
       ],
       "example_pt": "Podemos economizar dinheiro levando comida de casa.",
-      "example_zh": "自带饭菜可以节省开支。"
+      "example_zh": "自带饭菜可以节省开支。",
+      "collocation": "Podemos economizar dinheiro levando comida de casa."
     },
     {
       "id": "pt-celpe-intermediario-compartilhar",
@@ -512,7 +557,8 @@
         "人际交往"
       ],
       "example_pt": "Vamos compartilhar as informações com a turma.",
-      "example_zh": "我们把这些信息分享给全班吧。"
+      "example_zh": "我们把这些信息分享给全班吧。",
+      "collocation": "Vamos compartilhar as informações com a turma."
     },
     {
       "id": "pt-celpe-intermediario-participar",
@@ -523,7 +569,8 @@
         "人际交往"
       ],
       "example_pt": "Quero participar da reunião de moradores.",
-      "example_zh": "我想参加居民会议。"
+      "example_zh": "我想参加居民会议。",
+      "collocation": "Quero participar da reunião de moradores."
     },
     {
       "id": "pt-celpe-intermediario-resolver",
@@ -534,7 +581,8 @@
         "日常办事"
       ],
       "example_pt": "Precisamos resolver esse problema ainda hoje.",
-      "example_zh": "我们需要在今天之内解决这个问题。"
+      "example_zh": "我们需要在今天之内解决这个问题。",
+      "collocation": "Precisamos resolver esse problema ainda hoje."
     },
     {
       "id": "pt-celpe-intermediario-acontecer",
@@ -545,7 +593,8 @@
         "日常表达"
       ],
       "example_pt": "A feira acontece no último domingo do mês.",
-      "example_zh": "集市在每月最后一个周日举行。"
+      "example_zh": "集市在每月最后一个周日举行。",
+      "collocation": "A feira acontece no último domingo do mês."
     },
     {
       "id": "pt-celpe-intermediario-pretender",
@@ -556,7 +605,8 @@
         "日常表达"
       ],
       "example_pt": "Pretendo fazer um curso de português no Brasil.",
-      "example_zh": "我打算在巴西上葡语课。"
+      "example_zh": "我打算在巴西上葡语课。",
+      "collocation": "Pretendo fazer um curso de português no Brasil."
     },
     {
       "id": "pt-celpe-intermediario-por-isso",
@@ -567,7 +617,8 @@
         "观点表达"
       ],
       "example_pt": "O ônibus atrasou, por isso cheguei depois do horário.",
-      "example_zh": "公交车晚点了，所以我迟到了。"
+      "example_zh": "公交车晚点了，所以我迟到了。",
+      "collocation": "O ônibus atrasou, por isso cheguei depois do horário."
     },
     {
       "id": "pt-celpe-intermediario-alem-disso",
@@ -578,7 +629,8 @@
         "观点表达"
       ],
       "example_pt": "O curso é gratuito e, além disso, oferece certificado.",
-      "example_zh": "课程免费，而且还提供证书。"
+      "example_zh": "课程免费，而且还提供证书。",
+      "collocation": "O curso é gratuito e, além disso, oferece certificado."
     },
     {
       "id": "pt-celpe-intermediario-apesar-de",
@@ -589,7 +641,8 @@
         "观点表达"
       ],
       "example_pt": "Apesar da chuva, muitas pessoas foram ao evento.",
-      "example_zh": "尽管下雨，还是有很多人参加了活动。"
+      "example_zh": "尽管下雨，还是有很多人参加了活动。",
+      "collocation": "Apesar da chuva, muitas pessoas foram ao evento."
     },
     {
       "id": "pt-celpe-intermediario-na-minha-opiniao",
@@ -600,7 +653,8 @@
         "观点表达"
       ],
       "example_pt": "Na minha opinião, a cidade precisa de mais parques.",
-      "example_zh": "在我看来，这座城市需要更多公园。"
+      "example_zh": "在我看来，这座城市需要更多公园。",
+      "collocation": "Na minha opinião, a cidade precisa de mais parques."
     },
     {
       "id": "pt-celpe-intermediario-de-acordo-com",
@@ -611,7 +665,8 @@
         "信息转述"
       ],
       "example_pt": "De acordo com o aviso, a biblioteca fechará mais cedo.",
-      "example_zh": "根据通知，图书馆将提早闭馆。"
+      "example_zh": "根据通知，图书馆将提早闭馆。",
+      "collocation": "De acordo com o aviso, a biblioteca fechará mais cedo."
     },
     {
       "id": "pt-celpe-intermediario-em-vez-de",
@@ -622,7 +677,8 @@
         "观点表达"
       ],
       "example_pt": "Vou caminhar em vez de pegar o carro.",
-      "example_zh": "我打算步行，而不是开车。"
+      "example_zh": "我打算步行，而不是开车。",
+      "collocation": "Vou caminhar em vez de pegar o carro."
     },
     {
       "id": "pt-celpe-intermediario-por-causa-de",
@@ -633,7 +689,8 @@
         "经历叙述"
       ],
       "example_pt": "A aula foi adiada por causa de um problema técnico.",
-      "example_zh": "由于技术问题，课程被推迟了。"
+      "example_zh": "由于技术问题，课程被推迟了。",
+      "collocation": "A aula foi adiada por causa de um problema técnico."
     },
     {
       "id": "pt-celpe-intermediario-desde-que",
@@ -644,7 +701,8 @@
         "条件表达"
       ],
       "example_pt": "Você pode usar a sala, desde que faça a reserva.",
-      "example_zh": "只要预约，就可以使用这个房间。"
+      "example_zh": "只要预约，就可以使用这个房间。",
+      "collocation": "Você pode usar a sala, desde que faça a reserva."
     },
     {
       "id": "pt-celpe-intermediario-vale-a-pena",
@@ -655,7 +713,8 @@
         "观点表达"
       ],
       "example_pt": "Vale a pena conhecer a biblioteca do bairro.",
-      "example_zh": "这家社区图书馆值得一去。"
+      "example_zh": "这家社区图书馆值得一去。",
+      "collocation": "Vale a pena conhecer a biblioteca do bairro."
     },
     {
       "id": "pt-celpe-intermediario-estar-disponivel",
@@ -666,7 +725,2408 @@
         "日常办事"
       ],
       "example_pt": "A sala está disponível para reuniões à tarde.",
-      "example_zh": "这个房间下午可用于开会。"
+      "example_zh": "这个房间下午可用于开会。",
+      "collocation": "A sala está disponível para reuniões à tarde."
+    },
+    {
+      "id": "pt-intermediario-exp-061",
+      "pt": "sobrenome",
+      "zh": "姓氏",
+      "pos": "阳性名词",
+      "collocation": "informar o sobrenome",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-062",
+      "pt": "endereço",
+      "zh": "地址",
+      "pos": "阳性名词",
+      "collocation": "atualizar o endereço",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-063",
+      "pt": "CEP",
+      "zh": "邮政编码",
+      "pos": "阳性名词",
+      "collocation": "consultar o CEP",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-064",
+      "pt": "nacionalidade",
+      "zh": "国籍",
+      "pos": "阴性名词",
+      "collocation": "declarar a nacionalidade",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-065",
+      "pt": "profissão",
+      "zh": "职业",
+      "pos": "阴性名词",
+      "collocation": "exercer uma profissão",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-066",
+      "pt": "documento de identidade",
+      "zh": "身份证件",
+      "pos": "阳性名词",
+      "collocation": "apresentar um documento de identidade",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-067",
+      "pt": "passaporte",
+      "zh": "护照",
+      "pos": "阳性名词",
+      "collocation": "renovar o passaporte",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-068",
+      "pt": "CPF",
+      "zh": "巴西个人税号",
+      "pos": "阳性名词",
+      "collocation": "informar o CPF",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-069",
+      "pt": "assinatura",
+      "zh": "签名",
+      "pos": "阴性名词",
+      "collocation": "conferir a assinatura",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-070",
+      "pt": "formulário",
+      "zh": "表格",
+      "pos": "阳性名词",
+      "collocation": "preencher um formulário",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-071",
+      "pt": "autorização",
+      "zh": "许可授权",
+      "pos": "阴性名词",
+      "collocation": "pedir autorização",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-072",
+      "pt": "cópia",
+      "zh": "副本复印件",
+      "pos": "阴性名词",
+      "collocation": "tirar uma cópia",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-073",
+      "pt": "original",
+      "zh": "原件",
+      "pos": "阳性名词",
+      "collocation": "apresentar o original",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-074",
+      "pt": "senha",
+      "zh": "密码或排队号",
+      "pos": "阴性名词",
+      "collocation": "retirar uma senha",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-075",
+      "pt": "balcão",
+      "zh": "服务柜台",
+      "pos": "阳性名词",
+      "collocation": "dirigir-se ao balcão",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-076",
+      "pt": "fila",
+      "zh": "队伍",
+      "pos": "阴性名词",
+      "collocation": "entrar na fila",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-077",
+      "pt": "horário de funcionamento",
+      "zh": "营业时间",
+      "pos": "阳性名词",
+      "collocation": "verificar o horário de funcionamento",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-078",
+      "pt": "abertura",
+      "zh": "开放开业",
+      "pos": "阴性名词",
+      "collocation": "aguardar a abertura",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-079",
+      "pt": "fechamento",
+      "zh": "关闭打烊",
+      "pos": "阳性名词",
+      "collocation": "antes do fechamento",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-080",
+      "pt": "pedido",
+      "zh": "请求或订单",
+      "pos": "阳性名词",
+      "collocation": "acompanhar um pedido",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-081",
+      "pt": "resposta",
+      "zh": "答复",
+      "pos": "阴性名词",
+      "collocation": "aguardar uma resposta",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-082",
+      "pt": "aviso",
+      "zh": "通知提醒",
+      "pos": "阳性名词",
+      "collocation": "ler um aviso",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-083",
+      "pt": "recado",
+      "zh": "口信留言",
+      "pos": "阳性名词",
+      "collocation": "deixar um recado",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-084",
+      "pt": "ligação",
+      "zh": "电话通话",
+      "pos": "阴性名词",
+      "collocation": "retornar uma ligação",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-085",
+      "pt": "mensagem",
+      "zh": "消息",
+      "pos": "阴性名词",
+      "collocation": "enviar uma mensagem",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-086",
+      "pt": "contato",
+      "zh": "联系方式联系人",
+      "pos": "阳性名词",
+      "collocation": "manter contato",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-087",
+      "pt": "informação",
+      "zh": "信息",
+      "pos": "阴性名词",
+      "collocation": "pedir uma informação",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-088",
+      "pt": "dúvida",
+      "zh": "疑问",
+      "pos": "阴性名词",
+      "collocation": "tirar uma dúvida",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-089",
+      "pt": "orientação",
+      "zh": "指导说明",
+      "pos": "阴性名词",
+      "collocation": "seguir uma orientação",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-090",
+      "pt": "erro",
+      "zh": "错误",
+      "pos": "阳性名词",
+      "collocation": "corrigir um erro",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-091",
+      "pt": "preencher",
+      "zh": "填写",
+      "pos": "动词",
+      "collocation": "preencher os campos obrigatórios",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-092",
+      "pt": "assinar",
+      "zh": "签字",
+      "pos": "动词",
+      "collocation": "assinar o contrato",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-093",
+      "pt": "apresentar",
+      "zh": "出示介绍",
+      "pos": "动词",
+      "collocation": "apresentar os documentos",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-094",
+      "pt": "avisar",
+      "zh": "告知提醒",
+      "pos": "动词",
+      "collocation": "avisar com antecedência",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-095",
+      "pt": "esperar",
+      "zh": "等待期望",
+      "pos": "动词",
+      "collocation": "esperar na recepção",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-096",
+      "pt": "explicar",
+      "zh": "解释",
+      "pos": "动词",
+      "collocation": "explicar a situação",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-097",
+      "pt": "entender",
+      "zh": "理解",
+      "pos": "动词",
+      "collocation": "entender as instruções",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-098",
+      "pt": "perguntar",
+      "zh": "询问",
+      "pos": "动词",
+      "collocation": "perguntar ao atendente",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-099",
+      "pt": "responder",
+      "zh": "回答",
+      "pos": "动词",
+      "collocation": "responder à mensagem",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-100",
+      "pt": "precisar de",
+      "zh": "需要",
+      "pos": "动词",
+      "collocation": "precisar de ajuda",
+      "tags": [
+        "身份沟通与办事"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-101",
+      "pt": "apartamento",
+      "zh": "公寓",
+      "pos": "阳性名词",
+      "collocation": "procurar um apartamento",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-102",
+      "pt": "casa",
+      "zh": "房屋家",
+      "pos": "阴性名词",
+      "collocation": "voltar para casa",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-103",
+      "pt": "quarto",
+      "zh": "房间卧室",
+      "pos": "阳性名词",
+      "collocation": "dividir o quarto",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-104",
+      "pt": "cozinha",
+      "zh": "厨房",
+      "pos": "阴性名词",
+      "collocation": "limpar a cozinha",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-105",
+      "pt": "banheiro",
+      "zh": "卫生间",
+      "pos": "阳性名词",
+      "collocation": "usar o banheiro",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-106",
+      "pt": "sala",
+      "zh": "客厅房间",
+      "pos": "阴性名词",
+      "collocation": "organizar a sala",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-107",
+      "pt": "condomínio",
+      "zh": "共管公寓及管理费",
+      "pos": "阳性名词",
+      "collocation": "pagar o condomínio",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-108",
+      "pt": "vizinho",
+      "zh": "邻居",
+      "pos": "阳性名词",
+      "collocation": "conversar com o vizinho",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-109",
+      "pt": "mudança",
+      "zh": "搬家变化",
+      "pos": "阴性名词",
+      "collocation": "organizar a mudança",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-110",
+      "pt": "contrato",
+      "zh": "合同",
+      "pos": "阳性名词",
+      "collocation": "ler o contrato",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-111",
+      "pt": "chave",
+      "zh": "钥匙",
+      "pos": "阴性名词",
+      "collocation": "pegar a chave",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-112",
+      "pt": "fechadura",
+      "zh": "门锁",
+      "pos": "阴性名词",
+      "collocation": "trocar a fechadura",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-113",
+      "pt": "conserto",
+      "zh": "修理",
+      "pos": "阳性名词",
+      "collocation": "pedir um conserto",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-114",
+      "pt": "vazamento",
+      "zh": "漏水泄漏",
+      "pos": "阳性名词",
+      "collocation": "identificar um vazamento",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-115",
+      "pt": "chuveiro",
+      "zh": "淋浴喷头",
+      "pos": "阳性名词",
+      "collocation": "consertar o chuveiro",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-116",
+      "pt": "tomada",
+      "zh": "电源插座",
+      "pos": "阴性名词",
+      "collocation": "verificar a tomada",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-117",
+      "pt": "lâmpada",
+      "zh": "灯泡",
+      "pos": "阴性名词",
+      "collocation": "trocar a lâmpada",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-118",
+      "pt": "geladeira",
+      "zh": "冰箱",
+      "pos": "阴性名词",
+      "collocation": "guardar na geladeira",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-119",
+      "pt": "fogão",
+      "zh": "炉灶",
+      "pos": "阳性名词",
+      "collocation": "desligar o fogão",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-120",
+      "pt": "lixo",
+      "zh": "垃圾",
+      "pos": "阳性名词",
+      "collocation": "separar o lixo",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-121",
+      "pt": "rua",
+      "zh": "街道",
+      "pos": "阴性名词",
+      "collocation": "atravessar a rua",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-122",
+      "pt": "bairro",
+      "zh": "街区",
+      "pos": "阳性名词",
+      "collocation": "conhecer o bairro",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-123",
+      "pt": "esquina",
+      "zh": "街角",
+      "pos": "阴性名词",
+      "collocation": "virar na esquina",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-124",
+      "pt": "calçada",
+      "zh": "人行道",
+      "pos": "阴性名词",
+      "collocation": "andar pela calçada",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-125",
+      "pt": "praça",
+      "zh": "广场",
+      "pos": "阴性名词",
+      "collocation": "encontrar-se na praça",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-126",
+      "pt": "estação",
+      "zh": "车站季节",
+      "pos": "阴性名词",
+      "collocation": "chegar à estação",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-127",
+      "pt": "metrô",
+      "zh": "地铁",
+      "pos": "阳性名词",
+      "collocation": "pegar o metrô",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-128",
+      "pt": "passagem",
+      "zh": "车票通行",
+      "pos": "阴性名词",
+      "collocation": "comprar a passagem",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-129",
+      "pt": "bilhete",
+      "zh": "票据便条",
+      "pos": "阳性名词",
+      "collocation": "validar o bilhete",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-130",
+      "pt": "mapa",
+      "zh": "地图",
+      "pos": "阳性名词",
+      "collocation": "consultar o mapa",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-131",
+      "pt": "distância",
+      "zh": "距离",
+      "pos": "阴性名词",
+      "collocation": "calcular a distância",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-132",
+      "pt": "direção",
+      "zh": "方向",
+      "pos": "阴性名词",
+      "collocation": "seguir a direção indicada",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-133",
+      "pt": "alugar",
+      "zh": "租用出租",
+      "pos": "动词",
+      "collocation": "alugar um imóvel",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-134",
+      "pt": "mudar-se",
+      "zh": "搬家",
+      "pos": "动词",
+      "collocation": "mudar-se de cidade",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-135",
+      "pt": "ligar",
+      "zh": "开启打电话",
+      "pos": "动词",
+      "collocation": "ligar a luz",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-136",
+      "pt": "desligar",
+      "zh": "关闭挂断",
+      "pos": "动词",
+      "collocation": "desligar o aparelho",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-137",
+      "pt": "quebrar",
+      "zh": "弄坏破裂",
+      "pos": "动词",
+      "collocation": "quebrar um copo",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-138",
+      "pt": "funcionar",
+      "zh": "运行奏效",
+      "pos": "动词",
+      "collocation": "funcionar corretamente",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-139",
+      "pt": "atravessar",
+      "zh": "穿过",
+      "pos": "动词",
+      "collocation": "atravessar na faixa",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-140",
+      "pt": "virar",
+      "zh": "转弯变成",
+      "pos": "动词",
+      "collocation": "virar à direita",
+      "tags": [
+        "居住与城市生活"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-141",
+      "pt": "preço",
+      "zh": "价格",
+      "pos": "阳性名词",
+      "collocation": "comparar os preços",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-142",
+      "pt": "valor",
+      "zh": "金额价值",
+      "pos": "阳性名词",
+      "collocation": "conferir o valor",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-143",
+      "pt": "dinheiro",
+      "zh": "钱现金",
+      "pos": "阳性名词",
+      "collocation": "pagar em dinheiro",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-144",
+      "pt": "cartão de débito",
+      "zh": "借记卡",
+      "pos": "阳性名词",
+      "collocation": "usar o cartão de débito",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-145",
+      "pt": "cartão de crédito",
+      "zh": "信用卡",
+      "pos": "阳性名词",
+      "collocation": "pagar com cartão de crédito",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-146",
+      "pt": "troco",
+      "zh": "找零",
+      "pos": "阳性名词",
+      "collocation": "conferir o troco",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-147",
+      "pt": "nota fiscal",
+      "zh": "税务发票",
+      "pos": "阴性名词",
+      "collocation": "pedir a nota fiscal",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-148",
+      "pt": "recibo",
+      "zh": "收据",
+      "pos": "阳性名词",
+      "collocation": "guardar o recibo",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-149",
+      "pt": "pagamento",
+      "zh": "支付",
+      "pos": "阳性名词",
+      "collocation": "confirmar o pagamento",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-150",
+      "pt": "boleto",
+      "zh": "巴西付款单",
+      "pos": "阳性名词",
+      "collocation": "pagar um boleto",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-151",
+      "pt": "transferência",
+      "zh": "转账转移",
+      "pos": "阴性名词",
+      "collocation": "fazer uma transferência",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-152",
+      "pt": "saldo",
+      "zh": "余额",
+      "pos": "阳性名词",
+      "collocation": "consultar o saldo",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-153",
+      "pt": "conta bancária",
+      "zh": "银行账户",
+      "pos": "阴性名词",
+      "collocation": "abrir uma conta bancária",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-154",
+      "pt": "agência bancária",
+      "zh": "银行网点",
+      "pos": "阴性名词",
+      "collocation": "ir à agência bancária",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-155",
+      "pt": "caixa eletrônico",
+      "zh": "自动取款机",
+      "pos": "阳性名词",
+      "collocation": "usar o caixa eletrônico",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-156",
+      "pt": "compra",
+      "zh": "购买购物",
+      "pos": "阴性名词",
+      "collocation": "finalizar a compra",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-157",
+      "pt": "venda",
+      "zh": "销售",
+      "pos": "阴性名词",
+      "collocation": "anunciar a venda",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-158",
+      "pt": "produto",
+      "zh": "产品",
+      "pos": "阳性名词",
+      "collocation": "escolher um produto",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-159",
+      "pt": "tamanho",
+      "zh": "尺码大小",
+      "pos": "阳性名词",
+      "collocation": "pedir outro tamanho",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-160",
+      "pt": "cor",
+      "zh": "颜色",
+      "pos": "阴性名词",
+      "collocation": "escolher a cor",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-161",
+      "pt": "etiqueta",
+      "zh": "标签",
+      "pos": "阴性名词",
+      "collocation": "ler a etiqueta",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-162",
+      "pt": "embalagem",
+      "zh": "包装",
+      "pos": "阴性名词",
+      "collocation": "abrir a embalagem",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-163",
+      "pt": "garantia",
+      "zh": "保修保证",
+      "pos": "阴性名词",
+      "collocation": "verificar a garantia",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-164",
+      "pt": "defeito",
+      "zh": "缺陷故障",
+      "pos": "阳性名词",
+      "collocation": "apontar um defeito",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-165",
+      "pt": "entrega",
+      "zh": "交付配送",
+      "pos": "阴性名词",
+      "collocation": "acompanhar a entrega",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-166",
+      "pt": "retirada",
+      "zh": "自提领取",
+      "pos": "阴性名词",
+      "collocation": "combinar a retirada",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-167",
+      "pt": "frete",
+      "zh": "运费",
+      "pos": "阳性名词",
+      "collocation": "calcular o frete",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-168",
+      "pt": "devolução",
+      "zh": "退货归还",
+      "pos": "阴性名词",
+      "collocation": "pedir a devolução",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-169",
+      "pt": "reembolso",
+      "zh": "退款报销",
+      "pos": "阳性名词",
+      "collocation": "solicitar reembolso",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-170",
+      "pt": "atendimento ao cliente",
+      "zh": "客户服务",
+      "pos": "阳性名词",
+      "collocation": "ligar para o atendimento ao cliente",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-171",
+      "pt": "comprar",
+      "zh": "购买",
+      "pos": "动词",
+      "collocation": "comprar pela internet",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-172",
+      "pt": "pagar",
+      "zh": "付款",
+      "pos": "动词",
+      "collocation": "pagar no vencimento",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-173",
+      "pt": "receber",
+      "zh": "收到接收",
+      "pos": "动词",
+      "collocation": "receber o pedido",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-174",
+      "pt": "escolher",
+      "zh": "选择",
+      "pos": "动词",
+      "collocation": "escolher a melhor opção",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-175",
+      "pt": "experimentar",
+      "zh": "试穿尝试",
+      "pos": "动词",
+      "collocation": "experimentar uma roupa",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-176",
+      "pt": "trocar",
+      "zh": "更换交换",
+      "pos": "动词",
+      "collocation": "trocar por outro tamanho",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-177",
+      "pt": "guardar",
+      "zh": "保存收好",
+      "pos": "动词",
+      "collocation": "guardar o comprovante",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-178",
+      "pt": "gastar",
+      "zh": "花费",
+      "pos": "动词",
+      "collocation": "gastar menos dinheiro",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-179",
+      "pt": "barato",
+      "zh": "便宜的",
+      "pos": "形容词",
+      "collocation": "ficar mais barato",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-180",
+      "pt": "caro",
+      "zh": "昂贵的",
+      "pos": "形容词",
+      "collocation": "achar caro demais",
+      "tags": [
+        "购物支付与服务"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-181",
+      "pt": "dor",
+      "zh": "疼痛",
+      "pos": "阴性名词",
+      "collocation": "sentir dor de cabeça",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-182",
+      "pt": "febre",
+      "zh": "发热",
+      "pos": "阴性名词",
+      "collocation": "medir a febre",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-183",
+      "pt": "tosse",
+      "zh": "咳嗽",
+      "pos": "阴性名词",
+      "collocation": "ter tosse seca",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-184",
+      "pt": "gripe",
+      "zh": "流感",
+      "pos": "阴性名词",
+      "collocation": "pegar uma gripe",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-185",
+      "pt": "alergia",
+      "zh": "过敏",
+      "pos": "阴性名词",
+      "collocation": "ter alergia a poeira",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-186",
+      "pt": "remédio",
+      "zh": "药物",
+      "pos": "阳性名词",
+      "collocation": "tomar o remédio",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-187",
+      "pt": "farmácia",
+      "zh": "药房",
+      "pos": "阴性名词",
+      "collocation": "passar na farmácia",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-188",
+      "pt": "emergência",
+      "zh": "紧急情况急诊",
+      "pos": "阴性名词",
+      "collocation": "procurar a emergência",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-189",
+      "pt": "hospital",
+      "zh": "医院",
+      "pos": "阳性名词",
+      "collocation": "ir ao hospital",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-190",
+      "pt": "vacina",
+      "zh": "疫苗",
+      "pos": "阴性名词",
+      "collocation": "tomar a vacina",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-191",
+      "pt": "cartão de vacinação",
+      "zh": "接种记录",
+      "pos": "阳性名词",
+      "collocation": "levar o cartão de vacinação",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-192",
+      "pt": "curativo",
+      "zh": "伤口敷料包扎",
+      "pos": "阳性名词",
+      "collocation": "trocar o curativo",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-193",
+      "pt": "pressão arterial",
+      "zh": "血压",
+      "pos": "阴性名词",
+      "collocation": "medir a pressão arterial",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-194",
+      "pt": "descanso",
+      "zh": "休息",
+      "pos": "阳性名词",
+      "collocation": "precisar de descanso",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-195",
+      "pt": "sono",
+      "zh": "睡眠困意",
+      "pos": "阳性名词",
+      "collocation": "regular o sono",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-196",
+      "pt": "exercício físico",
+      "zh": "体育锻炼",
+      "pos": "阳性名词",
+      "collocation": "fazer exercício físico",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-197",
+      "pt": "caminhada",
+      "zh": "步行散步",
+      "pos": "阴性名词",
+      "collocation": "fazer uma caminhada",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-198",
+      "pt": "refeição",
+      "zh": "一餐饭",
+      "pos": "阴性名词",
+      "collocation": "preparar a refeição",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-199",
+      "pt": "café da manhã",
+      "zh": "早餐",
+      "pos": "阳性名词",
+      "collocation": "tomar café da manhã",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-200",
+      "pt": "almoço",
+      "zh": "午餐",
+      "pos": "阳性名词",
+      "collocation": "levar o almoço",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-201",
+      "pt": "jantar",
+      "zh": "晚餐",
+      "pos": "阳性名词",
+      "collocation": "preparar o jantar",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-202",
+      "pt": "lanche",
+      "zh": "点心便餐",
+      "pos": "阳性名词",
+      "collocation": "fazer um lanche",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-203",
+      "pt": "fruta",
+      "zh": "水果",
+      "pos": "阴性名词",
+      "collocation": "lavar a fruta",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-204",
+      "pt": "verdura",
+      "zh": "叶菜蔬菜",
+      "pos": "阴性名词",
+      "collocation": "comprar verduras",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-205",
+      "pt": "legume",
+      "zh": "蔬菜",
+      "pos": "阳性名词",
+      "collocation": "cozinhar os legumes",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-206",
+      "pt": "arroz",
+      "zh": "米饭大米",
+      "pos": "阳性名词",
+      "collocation": "cozinhar o arroz",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-207",
+      "pt": "feijão",
+      "zh": "豆子豆类菜肴",
+      "pos": "阳性名词",
+      "collocation": "temperar o feijão",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-208",
+      "pt": "carne",
+      "zh": "肉",
+      "pos": "阴性名词",
+      "collocation": "assar a carne",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-209",
+      "pt": "peixe",
+      "zh": "鱼",
+      "pos": "阳性名词",
+      "collocation": "grelhar o peixe",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-210",
+      "pt": "leite",
+      "zh": "牛奶",
+      "pos": "阳性名词",
+      "collocation": "comprar leite sem lactose",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-211",
+      "pt": "água potável",
+      "zh": "饮用水",
+      "pos": "阴性名词",
+      "collocation": "beber água potável",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-212",
+      "pt": "validade",
+      "zh": "有效期",
+      "pos": "阴性名词",
+      "collocation": "verificar a validade",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-213",
+      "pt": "melhorar",
+      "zh": "好转改善",
+      "pos": "动词",
+      "collocation": "melhorar aos poucos",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-214",
+      "pt": "piorar",
+      "zh": "恶化变糟",
+      "pos": "动词",
+      "collocation": "piorar durante a noite",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-215",
+      "pt": "sentir",
+      "zh": "感觉",
+      "pos": "动词",
+      "collocation": "sentir falta de ar",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-216",
+      "pt": "descansar",
+      "zh": "休息",
+      "pos": "动词",
+      "collocation": "descansar depois do trabalho",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-217",
+      "pt": "cozinhar",
+      "zh": "做饭烹煮",
+      "pos": "动词",
+      "collocation": "cozinhar em casa",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-218",
+      "pt": "evitar",
+      "zh": "避免",
+      "pos": "动词",
+      "collocation": "evitar o desperdício",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-219",
+      "pt": "saudável",
+      "zh": "健康的",
+      "pos": "形容词",
+      "collocation": "manter uma rotina saudável",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-220",
+      "pt": "cansado",
+      "zh": "疲惫的",
+      "pos": "形容词",
+      "collocation": "chegar cansado do trabalho",
+      "tags": [
+        "健康饮食与日常安排"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-221",
+      "pt": "aula",
+      "zh": "课程课堂",
+      "pos": "阴性名词",
+      "collocation": "assistir à aula",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-222",
+      "pt": "curso",
+      "zh": "课程培训",
+      "pos": "阳性名词",
+      "collocation": "fazer um curso",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-223",
+      "pt": "turma",
+      "zh": "班级小组",
+      "pos": "阴性名词",
+      "collocation": "conhecer a turma",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-224",
+      "pt": "professor",
+      "zh": "教师",
+      "pos": "阳性名词",
+      "collocation": "conversar com o professor",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-225",
+      "pt": "aluno",
+      "zh": "学生",
+      "pos": "阳性名词",
+      "collocation": "acompanhar o aluno",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-226",
+      "pt": "prova",
+      "zh": "考试",
+      "pos": "阴性名词",
+      "collocation": "estudar para a prova",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-227",
+      "pt": "tarefa",
+      "zh": "任务作业",
+      "pos": "阴性名词",
+      "collocation": "entregar a tarefa",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-228",
+      "pt": "caderno",
+      "zh": "笔记本",
+      "pos": "阳性名词",
+      "collocation": "anotar no caderno",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-229",
+      "pt": "biblioteca",
+      "zh": "图书馆",
+      "pos": "阴性名词",
+      "collocation": "estudar na biblioteca",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-230",
+      "pt": "certificado",
+      "zh": "证书",
+      "pos": "阳性名词",
+      "collocation": "emitir o certificado",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-231",
+      "pt": "diploma",
+      "zh": "毕业证书",
+      "pos": "阳性名词",
+      "collocation": "apresentar o diploma",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-232",
+      "pt": "frequência",
+      "zh": "出勤率频率",
+      "pos": "阴性名词",
+      "collocation": "controlar a frequência",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-233",
+      "pt": "falta",
+      "zh": "缺席缺少",
+      "pos": "阴性名词",
+      "collocation": "justificar a falta",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-234",
+      "pt": "atraso",
+      "zh": "迟到延误",
+      "pos": "阳性名词",
+      "collocation": "avisar sobre o atraso",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-235",
+      "pt": "reunião",
+      "zh": "会议",
+      "pos": "阴性名词",
+      "collocation": "marcar uma reunião",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-236",
+      "pt": "empresa",
+      "zh": "企业",
+      "pos": "阴性名词",
+      "collocation": "trabalhar na empresa",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-237",
+      "pt": "emprego",
+      "zh": "工作职位",
+      "pos": "阳性名词",
+      "collocation": "procurar emprego",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-238",
+      "pt": "chefe",
+      "zh": "上司",
+      "pos": "阳性名词",
+      "collocation": "falar com o chefe",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-239",
+      "pt": "colega",
+      "zh": "同事同学",
+      "pos": "阳性名词",
+      "collocation": "ajudar um colega",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-240",
+      "pt": "equipe",
+      "zh": "团队",
+      "pos": "阴性名词",
+      "collocation": "trabalhar em equipe",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-241",
+      "pt": "currículo",
+      "zh": "简历",
+      "pos": "阳性名词",
+      "collocation": "enviar o currículo",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-242",
+      "pt": "experiência",
+      "zh": "经验经历",
+      "pos": "阴性名词",
+      "collocation": "adquirir experiência",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-243",
+      "pt": "habilidade",
+      "zh": "技能",
+      "pos": "阴性名词",
+      "collocation": "desenvolver uma habilidade",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-244",
+      "pt": "folga",
+      "zh": "休息日",
+      "pos": "阴性名词",
+      "collocation": "pedir uma folga",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-245",
+      "pt": "férias",
+      "zh": "假期",
+      "pos": "阴性复数名词",
+      "collocation": "planejar as férias",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-246",
+      "pt": "convite",
+      "zh": "邀请",
+      "pos": "阳性名词",
+      "collocation": "aceitar o convite",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-247",
+      "pt": "encontro",
+      "zh": "见面约会",
+      "pos": "阳性名词",
+      "collocation": "combinar um encontro",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-248",
+      "pt": "amizade",
+      "zh": "友谊",
+      "pos": "阴性名词",
+      "collocation": "fazer uma amizade",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-249",
+      "pt": "apoio",
+      "zh": "支持",
+      "pos": "阳性名词",
+      "collocation": "pedir apoio",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-250",
+      "pt": "ajuda",
+      "zh": "帮助",
+      "pos": "阴性名词",
+      "collocation": "oferecer ajuda",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-251",
+      "pt": "aprender",
+      "zh": "学习掌握",
+      "pos": "动词",
+      "collocation": "aprender com a prática",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-252",
+      "pt": "ensinar",
+      "zh": "教",
+      "pos": "动词",
+      "collocation": "ensinar uma técnica",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-253",
+      "pt": "estudar",
+      "zh": "学习读书",
+      "pos": "动词",
+      "collocation": "estudar todos os dias",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-254",
+      "pt": "anotar",
+      "zh": "记下",
+      "pos": "动词",
+      "collocation": "anotar as informações",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-255",
+      "pt": "convidar",
+      "zh": "邀请",
+      "pos": "动词",
+      "collocation": "convidar para a reunião",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-256",
+      "pt": "aceitar",
+      "zh": "接受",
+      "pos": "动词",
+      "collocation": "aceitar uma proposta",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-257",
+      "pt": "recusar",
+      "zh": "拒绝",
+      "pos": "动词",
+      "collocation": "recusar com educação",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-258",
+      "pt": "combinar",
+      "zh": "约定协调",
+      "pos": "动词",
+      "collocation": "combinar um horário",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-259",
+      "pt": "conversar",
+      "zh": "交谈",
+      "pos": "动词",
+      "collocation": "conversar sobre os planos",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-260",
+      "pt": "pontual",
+      "zh": "守时的",
+      "pos": "形容词",
+      "collocation": "ser pontual no trabalho",
+      "tags": [
+        "学习工作与人际交往"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-261",
+      "pt": "viagem",
+      "zh": "旅行",
+      "pos": "阴性名词",
+      "collocation": "organizar a viagem",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-262",
+      "pt": "reserva",
+      "zh": "预订",
+      "pos": "阴性名词",
+      "collocation": "confirmar a reserva",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-263",
+      "pt": "hospedagem",
+      "zh": "住宿",
+      "pos": "阴性名词",
+      "collocation": "reservar a hospedagem",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-264",
+      "pt": "bagagem",
+      "zh": "行李",
+      "pos": "阴性名词",
+      "collocation": "despachar a bagagem",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-265",
+      "pt": "embarque",
+      "zh": "登机上车",
+      "pos": "阳性名词",
+      "collocation": "aguardar o embarque",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-266",
+      "pt": "desembarque",
+      "zh": "下机下车",
+      "pos": "阳性名词",
+      "collocation": "seguir para o desembarque",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-267",
+      "pt": "portão",
+      "zh": "大门登机口",
+      "pos": "阳性名词",
+      "collocation": "consultar o portão de embarque",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-268",
+      "pt": "voo",
+      "zh": "航班飞行",
+      "pos": "阳性名词",
+      "collocation": "remarcar o voo",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-269",
+      "pt": "rodoviária",
+      "zh": "长途汽车站",
+      "pos": "阴性名词",
+      "collocation": "chegar à rodoviária",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-270",
+      "pt": "destino",
+      "zh": "目的地",
+      "pos": "阳性名词",
+      "collocation": "escolher o destino",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-271",
+      "pt": "ida",
+      "zh": "去程",
+      "pos": "阴性名词",
+      "collocation": "comprar a ida",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-272",
+      "pt": "volta",
+      "zh": "回程返回",
+      "pos": "阴性名词",
+      "collocation": "marcar a volta",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-273",
+      "pt": "previsão do tempo",
+      "zh": "天气预报",
+      "pos": "阴性名词",
+      "collocation": "consultar a previsão do tempo",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-274",
+      "pt": "chuva",
+      "zh": "雨",
+      "pos": "阴性名词",
+      "collocation": "esperar a chuva passar",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-275",
+      "pt": "calor",
+      "zh": "炎热热量",
+      "pos": "阳性名词",
+      "collocation": "sentir muito calor",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-276",
+      "pt": "frio",
+      "zh": "寒冷",
+      "pos": "阳性名词",
+      "collocation": "levar roupa de frio",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-277",
+      "pt": "vento",
+      "zh": "风",
+      "pos": "阳性名词",
+      "collocation": "proteger-se do vento",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-278",
+      "pt": "praia",
+      "zh": "海滩",
+      "pos": "阴性名词",
+      "collocation": "ir à praia",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-279",
+      "pt": "passeio",
+      "zh": "游览散步",
+      "pos": "阳性名词",
+      "collocation": "fazer um passeio",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-280",
+      "pt": "entrada",
+      "zh": "门票入口",
+      "pos": "阴性名词",
+      "collocation": "comprar a entrada",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-281",
+      "pt": "viajar",
+      "zh": "旅行",
+      "pos": "动词",
+      "collocation": "viajar de ônibus",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-282",
+      "pt": "visitar",
+      "zh": "参观拜访",
+      "pos": "动词",
+      "collocation": "visitar um museu",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-283",
+      "pt": "chegar",
+      "zh": "到达",
+      "pos": "动词",
+      "collocation": "chegar a tempo",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-284",
+      "pt": "sair",
+      "zh": "出去离开",
+      "pos": "动词",
+      "collocation": "sair mais cedo",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-285",
+      "pt": "voltar",
+      "zh": "回来返回",
+      "pos": "动词",
+      "collocation": "voltar amanhã",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-286",
+      "pt": "perder",
+      "zh": "错过失去",
+      "pos": "动词",
+      "collocation": "perder o ônibus",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-287",
+      "pt": "encontrar",
+      "zh": "找到遇见",
+      "pos": "动词",
+      "collocation": "encontrar o caminho",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-288",
+      "pt": "procurar",
+      "zh": "寻找",
+      "pos": "动词",
+      "collocation": "procurar uma informação",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-289",
+      "pt": "hoje",
+      "zh": "今天",
+      "pos": "副词",
+      "collocation": "resolver isso hoje",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-290",
+      "pt": "amanhã",
+      "zh": "明天",
+      "pos": "副词",
+      "collocation": "retornar amanhã",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-291",
+      "pt": "ontem",
+      "zh": "昨天",
+      "pos": "副词",
+      "collocation": "desde ontem",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-292",
+      "pt": "sempre",
+      "zh": "总是",
+      "pos": "副词",
+      "collocation": "sempre que possível",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-293",
+      "pt": "às vezes",
+      "zh": "有时候",
+      "pos": "副词",
+      "collocation": "às vezes acontece",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-294",
+      "pt": "ainda",
+      "zh": "还仍然",
+      "pos": "副词",
+      "collocation": "ainda não chegou",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-295",
+      "pt": "já",
+      "zh": "已经",
+      "pos": "副词",
+      "collocation": "já está pronto",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-296",
+      "pt": "primeiro",
+      "zh": "首先",
+      "pos": "表达",
+      "collocation": "primeiro, confira os dados",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-297",
+      "pt": "depois",
+      "zh": "之后",
+      "pos": "表达",
+      "collocation": "depois da reunião",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-298",
+      "pt": "então",
+      "zh": "那么于是",
+      "pos": "表达",
+      "collocation": "então, vamos começar",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-299",
+      "pt": "porque",
+      "zh": "因为",
+      "pos": "表达",
+      "collocation": "porque preciso trabalhar",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
+    },
+    {
+      "id": "pt-intermediario-exp-300",
+      "pt": "mas",
+      "zh": "但是",
+      "pos": "表达",
+      "collocation": "mas há outra opção",
+      "tags": [
+        "旅行天气与表达衔接"
+      ]
     }
   ]
 }

@@ -11,7 +11,7 @@ test('legacy bookmarks resolve to Spanish and preserve levels', () => {
 });
 
 test('Portuguese routes stay in their language and reject Spanish courses', () => {
-  assert.deepEqual(resolveRoute('#/pt/vocab/basic'), { lang: 'pt', view: 'vocab', level: 'basic', path: '/pt/vocab/basic' });
+  assert.deepEqual(resolveRoute('#/pt/vocab/basic'), { lang: 'pt', view: 'vocab', level: null, path: '/pt/vocab' });
   for (const path of ['#/pt/dele', '#/pt/dele/B2', '#/pt/vocab/C1', '#/pt/unknown']) {
     assert.equal(resolveRoute(path).path, '/pt/dict');
   }

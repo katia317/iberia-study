@@ -27,7 +27,7 @@ python3 -m http.server 5173
 
 - **巴西口语与新词**：200 条教学词条已合并到葡汉大词典的同一个搜索入口，覆盖五大地区、日常口语、粗口和网络新词。同词头的补充义项直接附在红葡汉原释义下，保留原词典内容；新增词头也可直接检索。支持中文／葡语、无重音拼写、常见变体与地区关键词搜索。每条有简体释义、语气和地区说明、原创双语例句及可展开的参考链接，共 215 个双语例句。地区是代表性分布，不代表专属；当代词包括流行多年的词及旧词新义。数据在 `data/dictionary-pt-brasil.json`，来源登记在 `sources` 字段中，中文与教学例句为本站编写，非影视台词。两份数据并行加载，在内存中合并，不改写红葡汉原文件。
 - **西语**：完整西汉 / 汉西词典、动词变位、B2 / C1 / C2 分级背词，以及 DELE B2 / C1 阅读、语法词汇、写作与口语提示。
-- **葡语**：完整葡汉词典、动词变位，以及 Celpe-Bras 中级（Intermediário）、中高级（Intermediário Superior）、高级（Avançado）、超高级（Avançado Superior）四级背词。每级 300 条，共 1,200 条词汇与搭配，含简体释义、词性、主题和葡语用法。保留原有双语例句，新增词条主要提供常用搭配；翻开词卡即可查看。词表由本站参照[官方等级与能力描述](https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes-1/certificado-de-proficiencia-em-lingua-portuguesa-para-estrangeiros-celpe-bras)编排，非官方指定词表。原有词条 ID 保持不变，复习记录继续生效；原有 127 词基础词库仍可从页面下方进入。
+- **葡语**：完整葡汉词典、动词变位，以及 Celpe-Bras 中级（Intermediário）、中高级（Intermediário Superior）、高级（Avançado）、超高级（Avançado Superior）四级背词。每级 300 条，共 1,200 条词汇与搭配，含简体释义、词性、主题和葡语用法。保留原有双语例句，新增词条主要提供常用搭配；翻开词卡即可查看。词表由本站参照[官方等级与能力描述](https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes-1/certificado-de-proficiencia-em-lingua-portuguesa-para-estrangeiros-celpe-bras)编排，非官方指定词表。原有词条 ID 保持不变，复习记录继续生效。
 - **记忆反馈**：翻开答案后选择“不认识”“认识”“简单”。不认识的词当日再练，认识和简单的词按间隔复习；首次选择认识间隔 1 天，简单间隔 3 天。未到期的卡片不会提前进入复习队列。
 - **词典界面**：仅使用完整词典，导入入口在页面右上角；搜索识别出的动词变位默认显示为一行，点击展开或收起完整变位表。
 - **葡汉释义**：内置词库使用简体中文；按词性与编号义项分组，葡语例句和中文翻译配对展示。原始词库可能包含 OCR 错字或截断，排版不会自动改写这些释义。

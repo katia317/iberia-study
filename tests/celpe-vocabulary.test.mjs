@@ -34,11 +34,12 @@ test('all four Celpe-Bras levels have complete, distinct Brazilian Portuguese de
   assert.equal(ids.size, 1200);
 });
 
-test('Celpe-Bras deep links and the original basic deck stay reachable', () => {
-  for (const level of [...portugueseLevels.map((l) => l.id), 'basic']) {
+test('Celpe-Bras deep links stay reachable and the retired basic deck redirects', () => {
+  for (const level of portugueseLevels.map((l) => l.id)) {
     assert.deepEqual(resolveRoute(`#/pt/vocab/${level}`), { lang: 'pt', view: 'vocab', level, path: `/pt/vocab/${level}` });
-    if (level !== 'basic') assert.equal(resolveRoute(`#/es/vocab/${level}`).path, '/es/dict');
+    assert.equal(resolveRoute(`#/es/vocab/${level}`).path, '/es/dict');
   }
+  assert.deepEqual(resolveRoute('#/pt/vocab/basic'), { lang: 'pt', view: 'vocab', level: null, path: '/pt/vocab' });
   assert.equal(resolveRoute('#/pt/vocab/AVANCADO-SUPERIOR').level, 'avancado-superior');
   assert.equal(resolveRoute('#/pt/vocab/b2').path, '/pt/dict');
 });

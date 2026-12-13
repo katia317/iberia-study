@@ -11,7 +11,7 @@ import {
 } from "./dictionary.js?v=5";
 import { createDeleController } from "./dele.js";
 import { createFlashcards } from "./flashcards.js?v=7";
-import { languages, resolveRoute, switchLanguagePath } from "./routes.js?v=8";
+import { languages, resolveRoute, switchLanguagePath } from "./routes.js?v=9";
 import { portugueseLevels, celpeBrasSource } from "./vocab-pt.js?v=2";
 
 const app = document.getElementById("app");
@@ -21,7 +21,6 @@ let routeVersion = 0;
 let dictController = null;
 
 const cache = {
-  vocabPt: null,
   ptDecks: {},
   mdxEs: null,
   mdxPt: null,
@@ -65,19 +64,10 @@ async function getDele(level) {
 
 async function getVocab(lang, level) {
   if (lang === "pt") {
-    if (level !== "basic") {
-      const info = portugueseLevels.find((item) => item.id === level);
-      if (!info) throw new Error("未找到该葡语词库");
-      cache.ptDecks[level] ??= await loadJson(`data/vocab-pt-${level}.json?v=2`);
-      return cache.ptDecks[level];
-    }
-    cache.vocabPt ??= await loadJson("data/dictionary-zh-pt.json");
-    const entries = cache.vocabPt;
-    return {
-      lang: "pt",
-      title: "葡语基础词库",
-      words: entries.map((entry) => ({ ...entry, id: `pt-basic-${entry.pt}` })),
-    };
+    const info = portugueseLevels.find((item) => item.id === level);
+    if (!info) throw new Error("未找到该葡语词库");
+    cache.ptDecks[level] ??= await loadJson(`data/vocab-pt-${level}.json?v=2`);
+    return cache.ptDecks[level];
   }
   if (level === "B2") {
     cache.vocabB2 ??= await loadJson("data/vocab-b2.json");
@@ -172,8 +162,7 @@ function renderDictShell(lang) {
         <input id="dict-q" type="search" aria-label="搜索${info.name}词典" placeholder="试：${info.example}" autocomplete="off" />
       </label>
     </div>
-    ${lang === "pt" ? `<div class="brasil-suggestions"><span>已合并巴西口语与新词，试着查</span>${["porra", "trem", "égua", "oxente", "tankar"].map((word) => `<button type="button" data-dict-query="${word}" lang="pt-BR">${word}</button>`).join("")}</div>
-    <details class="brasil-editor-note"><summary>关于口语、地域与新词</summary><p>词典包含 200 条巴西口语、地域表达和当代词汇，保留语气说明、双语例句与参考来源。地区表示代表性用法，也可能跨地区流通；教学例句不是剧集台词，当代词包含已流行多年的词和旧词新义。</p></details>` : ""}
+    ${lang === "pt" ? `<div class="brasil-suggestions"><span>已合并巴西口语与新词，试着查</span>${["porra", "trem", "égua", "oxente", "tankar"].map((word) => `<button type="button" data-dict-query="${word}" lang="pt-BR">${word}</button>`).join("")}</div>` : ""}
     <p class="hint" id="dict-hint" role="status">正在加载完整词典…</p>
     <div id="dict-analysis"></div>
     <div class="results" id="dict-results"></div>
@@ -317,7 +306,7 @@ function renderVocabPicker(lang) {
           <span class="language-enter">开始学习 <span aria-hidden="true">→</span></span>
         </a>`).join("")}
       </div>
-      <div class="celpe-picker-footer"><p>四级共 1,200 条词汇与搭配，由本站按能力描述编排，非官方指定词表。<a href="${celpeBrasSource}" target="_blank" rel="noopener noreferrer">查看官方等级说明 ↗</a></p><a class="btn btn-secondary" href="#/pt/vocab/basic">继续原基础词库 · 127 词</a></div>`;
+      <div class="celpe-picker-footer"><p>四级共 1,200 条词汇与搭配，由本站按能力描述编排，非官方指定词表。<a href="${celpeBrasSource}" target="_blank" rel="noopener noreferrer">查看官方等级说明 ↗</a></p></div>`;
     return;
   }
   app.innerHTML = `

@@ -1095,9 +1095,6 @@ a.level-pick { color: var(--ink); text-decoration: none; }
 .brasil-toolbar .search-box { min-width: 0; border-radius: 12px; box-shadow: none; min-height: 50px; }
 .brasil-filter { display: grid; gap: 0.3rem; color: var(--ink-soft); font-size: 0.78rem; }
 .brasil-filter select { min-width: 0; width: 100%; min-height: 50px; padding: 0.6rem; border: 1px solid var(--line); border-radius: 12px; color: var(--ink); background: rgba(255,255,255,0.8); font: inherit; font-size: 0.95rem; }
-.brasil-suggestions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin: 0.8rem 0; font-size: 0.8rem; color: var(--ink-soft); }
-.brasil-suggestions button { font: inherit; color: var(--sea-deep); border: 1px solid var(--line); background: rgba(255,255,255,0.6); border-radius: 7px; padding: 0.25rem 0.65rem; cursor: pointer; }
-.brasil-suggestions button:hover { background: white; border-color: var(--sea); }
 .brasil-status-row { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin: 1rem 0 0.7rem; }
 .brasil-status-row .hint { margin: 0; font-size: 0.85rem; }
 .brasil-clear { border: 0; background: transparent; font: inherit; font-size: 0.85rem; color: var(--sea); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }

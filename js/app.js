@@ -162,7 +162,6 @@ function renderDictShell(lang) {
         <input id="dict-q" type="search" aria-label="搜索${info.name}词典" placeholder="试：${info.example}" autocomplete="off" />
       </label>
     </div>
-    ${lang === "pt" ? `<div class="brasil-suggestions"><span>已合并巴西口语与新词，试着查</span>${["porra", "trem", "égua", "oxente", "tankar"].map((word) => `<button type="button" data-dict-query="${word}" lang="pt-BR">${word}</button>`).join("")}</div>` : ""}
     <p class="hint" id="dict-hint" role="status">正在加载完整词典…</p>
     <div id="dict-analysis"></div>
     <div class="results" id="dict-results"></div>
@@ -247,15 +246,6 @@ async function mountDictionary(lang, isCurrent) {
   input.addEventListener("input", () => {
     query = input.value;
     scheduleRefresh();
-  });
-
-  app.querySelectorAll("[data-dict-query]").forEach((button) => {
-    button.addEventListener("click", () => {
-      input.value = query = button.dataset.dictQuery;
-      clearTimeout(timer);
-      refresh();
-      input.focus();
-    });
   });
 
   results.addEventListener("click", (e) => {
